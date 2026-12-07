@@ -1,0 +1,101 @@
+{
+  "captured_at": "2026-12-07T23:19:15+08:00",
+  "source": "ima-mcp connector, get_knowledge_base_list + get_knowledge_list",
+  "accounts": {
+    "personal": {
+      "kbs": [
+        {
+          "id": "ima_kb_EFwY3ECn",
+          "name": "荣港的知识库",
+          "type": "我的",
+          "items": 2,
+          "size_bytes": 0,
+          "can_add": true
+        }
+      ]
+    },
+    "joined": {
+      "kbs": [
+        {
+          "id": "ima_kb_PWvDvSNO",
+          "name": "紫微斗数知识汇集",
+          "items": 102,
+          "size_bytes": 1840437501,
+          "can_add": false
+        },
+        {
+          "id": "ima_kb_29z0Ir8n",
+          "name": "AI+IMA +智能体+工作流+Skills",
+          "items": 2175,
+          "size_bytes": 120067954,
+          "can_add": false
+        },
+        {
+          "id": "ima_kb_suLSCPgr",
+          "name": "免费电子书库",
+          "items": 5539,
+          "size_bytes": 32188442767,
+          "can_add": false
+        },
+        {
+          "id": "ima_kb_kWeGfLVE",
+          "name": "AI+副业收集",
+          "items": 177,
+          "size_bytes": 367005416,
+          "can_add": false
+        },
+        {
+          "id": "ima_kb_PaSqkKXv",
+          "name": "王阳明心学",
+          "items": 3235,
+          "size_bytes": 7019192071,
+          "can_add": false
+        },
+        {
+          "id": "ima_kb_ZXqIMut2",
+          "name": "A股证券知识库(每日更新)",
+          "items": 36368,
+          "size_bytes": 8207121627,
+          "can_add": false
+        },
+        {
+          "id": "ima_kb_5uJf6gb3",
+          "name": "国家法律知识库",
+          "items": 382293,
+          "size_bytes": 43693065214,
+          "can_add": false
+        },
+        {
+          "id": "ima_kb_bG5vkbO3",
+          "name": "深证信（巨潮）公告库",
+          "items": 999999,
+          "size_bytes": 885319157284,
+          "can_add": false
+        },
+        {
+          "id": "ima_kb_Ac5Mloiq",
+          "name": "最全研报知识库（持续更新）",
+          "items": 1403812,
+          "size_bytes": 2241988434884,
+          "can_add": false
+        }
+      ]
+    }
+  },
+  "personal_items": [
+    {
+      "media_id": "wechatarticle_cls1_ba7b5749f9879a24532a96d17b384c83_24de4a45dd38927a7a99aaa12e4a58d9",
+      "title": "郑南宁院士给中央政治局讲《机器行为与具身智能》 | 报告全文",
+      "media_type": "公众号",
+      "state": "解析成功",
+      "created": "2026-11-28"
+    },
+    {
+      "media_id": "pdf_cls1_ba7b5749f9879a24532a96d17b384c83_1cfe8ec7a412e8c3da64c7ce2683ead8001abd673dc03635",
+      "title": "ima 知识库使用指南.pdf",
+      "media_type": "PDF",
+      "state": "解析成功",
+      "created": "2026-11-12"
+    }
+  ]
+}
