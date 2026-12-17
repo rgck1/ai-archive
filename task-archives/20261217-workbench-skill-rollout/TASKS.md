@@ -2,12 +2,11 @@
 
 ## 用户本人操作
 
-- [ ] 到 GitHub Settings → Developer settings → Personal access tokens 撤销本轮 fine-grained PAT
-- [ ] 删除本地令牌文件 `D:/Software/gh_token.txt`
 - [ ] 完全重启 WorkBuddy，使新装/更新的 Skill 可被真实触发
 - [ ] 核对 `self-growing-kb` 的 9 条种子规则，批准或删除候选
 - [ ] 在 GitHub 网页创建 `.github/workflows/` 文件（或给令牌补 `Workflows: write`）
 - [ ] 在 GitHub 网页一次性创建 GitHub App（若采用方案 B）
+- [ ] 长期备份 PAT（`D:/Software/gh_token.txt`）已确认保留，到期前更换即可，无需撤销
 
 ## 可继续验证
 
