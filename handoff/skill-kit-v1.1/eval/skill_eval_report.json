@@ -1,0 +1,391 @@
+{
+  "generated_by": "eval/run_skill_checks.py",
+  "scripts": [
+    {
+      "script": "announcement-event-risk/scripts/scan.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=2"
+        }
+      ]
+    },
+    {
+      "script": "announcement-financial-digest/scripts/extract_financials.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=1"
+        }
+      ]
+    },
+    {
+      "script": "compliance-output-guard/scripts/scan_text.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=2"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=2"
+        }
+      ]
+    },
+    {
+      "script": "daily-research-brief/scripts/render_brief.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "malformed_file",
+          "pass": true,
+          "detail": "exit=1"
+        }
+      ]
+    },
+    {
+      "script": "etf-comparison-screen/scripts/compare.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=2"
+        },
+        {
+          "name": "malformed_file",
+          "pass": true,
+          "detail": "exit=2"
+        }
+      ]
+    },
+    {
+      "script": "etf-nav-premium/scripts/fetch_nav.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        }
+      ]
+    },
+    {
+      "script": "event-attribution/scripts/attribute.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=2"
+        },
+        {
+          "name": "malformed_file",
+          "pass": true,
+          "detail": "exit=2"
+        }
+      ]
+    },
+    {
+      "script": "execution-algo-planner/scripts/plan.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=2"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=2"
+        },
+        {
+          "name": "malformed_file",
+          "pass": true,
+          "detail": "exit=2"
+        }
+      ]
+    },
+    {
+      "script": "market-quote-snapshot/scripts/fetch_quotes.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        }
+      ]
+    },
+    {
+      "script": "multi-factor-scoring/scripts/score.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "malformed_file",
+          "pass": true,
+          "detail": "exit=1"
+        }
+      ]
+    },
+    {
+      "script": "multi-timeframe-technicals/scripts/compute_indicators.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "malformed_file",
+          "pass": true,
+          "detail": "exit=1"
+        }
+      ]
+    },
+    {
+      "script": "nl-stock-screener/scripts/screen.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=2"
+        },
+        {
+          "name": "malformed_file",
+          "pass": true,
+          "detail": "exit=2"
+        }
+      ]
+    },
+    {
+      "script": "nl-strategy-to-backtest/scripts/translate.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "malformed_file",
+          "pass": true,
+          "detail": "exit=1"
+        }
+      ]
+    },
+    {
+      "script": "paper-trading-simulator/scripts/paper.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=2"
+        },
+        {
+          "name": "malformed_file",
+          "pass": true,
+          "detail": "exit=2"
+        }
+      ]
+    },
+    {
+      "script": "portfolio-health-check/scripts/check.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "malformed_file",
+          "pass": true,
+          "detail": "exit=1"
+        }
+      ]
+    },
+    {
+      "script": "portfolio-optimizer/scripts/optimize.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=2"
+        },
+        {
+          "name": "malformed_file",
+          "pass": true,
+          "detail": "exit=2"
+        }
+      ]
+    },
+    {
+      "script": "strategy-attribution/scripts/attribute.py",
+      "checks": [
+        {
+          "name": "help",
+          "pass": true,
+          "detail": "exit=0"
+        },
+        {
+          "name": "missing_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "empty_file",
+          "pass": true,
+          "detail": "exit=1"
+        },
+        {
+          "name": "malformed_file",
+          "pass": true,
+          "detail": "exit=1"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "scripts": 17,
+    "checks_total": 59,
+    "checks_passed": 59,
+    "failed": []
+  }
+}
