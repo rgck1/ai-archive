@@ -1,0 +1,64 @@
+# 方案 B：GitHub App 安装令牌（独立配额，跨仓库）
+# 放到目标仓库：.github/workflows/sync_with_app.yml
+# 依赖：仓库 Variables 里配 APP_CLIENT_ID；Secrets 里配 APP_PRIVATE_KEY
+# 用官方 actions/create-github-app-token@v3（MIT，GitHub 官方维护）
+# 额度：安装令牌 5000/hr 起（可扩至 12500/hr），1 小时自动轮换
+
+name: Sync With GitHub App Token
+
+on:
+  workflow_dispatch:
+  # 也可让 27 个自动化任务通过 workflow_call 复用本工作流
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 生成 GitHub App 安装令牌
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.APP_CLIENT_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          # 只授权本仓库（最小权限）；跨仓加 owner/repositories
+          # owner: rgck1
+          # repositories: ai-archive
+          permission-contents: write
+
+      - name: Checkout（用 App 令牌）
+        uses: actions/checkout@v4
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+          persist-credentials: false
+
+      - name: 取 App 机器人身份（安装令牌访问 /user 返回机器人账号）
+        id: bot
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          LOGIN=$(gh api user --jq .login)
+          UID_NUM=$(gh api user --jq .id)
+          echo "login=$LOGIN" >> "$GITHUB_OUTPUT"
+          echo "id=$UID_NUM" >> "$GITHUB_OUTPUT"
+
+      - name: 示例：生成清单并用 App 令牌推送
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          git config user.name "${{ steps.bot.outputs.login }}"
+          git config user.email "${{ steps.bot.outputs.id }}+${{ steps.bot.outputs.login }}@users.noreply.github.com"
+          cd handoff/skill-kit-v1.1
+          find . -type f ! -path './.git/*' ! -name 'SHA256SUMS.txt' -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS.txt
+          cd ../..
+          git add handoff/skill-kit-v1.1/SHA256SUMS.txt
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore: refresh checksum via app token"
+            git push
+          fi
+
+      - name: 额度状态（App 独立配额，不与个人 PAT 共享）
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: gh api /rate_limit --jq '.resources.core | "剩余 \(.remaining)/\(.limit)"'
