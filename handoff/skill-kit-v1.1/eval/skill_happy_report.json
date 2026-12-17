@@ -1,0 +1,230 @@
+{
+  "generated_by": "eval/run_happy_tests.py",
+  "summary": {
+    "cases": 17,
+    "passed": 17,
+    "deterministic": 17
+  },
+  "results": [
+    {
+      "skill": "market-quote-snapshot",
+      "script": "market-quote-snapshot/fetch_quotes.py",
+      "kind": "network",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "66f4c993c52f",
+      "sample": [
+        "代码\t名称\t状态\t现价\t涨跌幅%\t成交量(手)\t成交额(万)\t换手%\t量比\t数据时间",
+        "sh600000\t浦发银行\t正常\t10.40\t0.78\t441482\t45728\t0.13\t0.73\t20261216161456"
+      ]
+    },
+    {
+      "skill": "multi-timeframe-technicals",
+      "script": "multi-timeframe-technicals/compute_indicators.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "24504a735cfc",
+      "sample": [
+        "date\tclose\tMA5\tMA10\tMA20\tMA60\tEMA12\tEMA26\tDIF\tDEA\tMACD_HIST\tRSI14\tBOLL_MID\tBOLL_UP\tBOLL_LOW\tATR14\tfreq\tadjust",
+        "2026-01-01\t10.1500\t-\t-\t-\t-\t10.1500\t10.1500\t0.0000\t0.0000\t0.0000\t-\t-\t-\t-\t-\tdaily\tqfq"
+      ]
+    },
+    {
+      "skill": "etf-nav-premium",
+      "script": "etf-nav-premium/fetch_nav.py",
+      "kind": "network",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "d243da9d01e5",
+      "sample": [
+        "代码\t名称\t净值日期\t单位净值\t累计净值\t场内价\t折溢价%\t对齐\t状态",
+        "510300\t沪深300ETF华泰柏瑞\t2026-12-15\t4.0711\t1.8366\t4.0710\t-0.0025\t跨日近似（净值T+1）\t正常"
+      ]
+    },
+    {
+      "skill": "announcement-financial-digest",
+      "script": "announcement-financial-digest/extract_financials.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "05b3f342c44c",
+      "sample": [
+        "字段\t候选值\t单位\t行号\t状态\t原文片段",
+        "营业收入\t12.34\t亿元\t1\t候选-待核实\t公司2026年半年报：营业收入 12.34亿元，同比增长5%。归属于上市公司股东的净利润 2.10亿元，扣除非经常性损益后的净利润 1.85亿元，毛利率 31.5%。 公司于近日收到交易所关注函，要求说明应收账款增长原因。 公告日期 202"
+      ]
+    },
+    {
+      "skill": "announcement-event-risk",
+      "script": "announcement-event-risk/scan.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "7f7c548fd37b",
+      "sample": [
+        "code\tcategory\tkeyword\tann_date\tline\tcontext\tsource\turl\tstatus",
+        "\t监管函件\t关注函\t2026-12-10\t2\t上市公司股东的净利润 2.10亿元，扣除非经常性损益后的净利润 1.85亿元，毛利率 31.5%。 公司于近日收到交易所关注函，要求说明应收账款增长原因。 公告日期 2026-12-10。\tC:\\Users\\Administrator\\AppData\\Local\\Temp\\tmpjh51j7yd\\ann.txt\t待补充\t候选-待核实"
+      ]
+    },
+    {
+      "skill": "compliance-output-guard",
+      "script": "compliance-output-guard/scan_text.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "8e5e22aba5e7",
+      "sample": [
+        "级别: review ｜ 命中: 4 ｜ block: 0 ｜ review: 4",
+        "级别\t类别\t命中词\t行:列\t上下文"
+      ]
+    },
+    {
+      "skill": "daily-research-brief",
+      "script": "daily-research-brief/render_brief.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "d46e724b9a77",
+      "sample": [
+        "已生成 C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\tmpjh51j7yd\\brief.html"
+      ]
+    },
+    {
+      "skill": "nl-stock-screener",
+      "script": "nl-stock-screener/screen.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "b163ca36c6ad",
+      "sample": [
+        "code\tname\tpe_ttm\troe_pct",
+        "000301\t东方盛虹\t13.26342642\t12.73"
+      ]
+    },
+    {
+      "skill": "etf-comparison-screen",
+      "script": "etf-comparison-screen/compare.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "662befd475da",
+      "sample": [
+        "# 排序字段: 20日均成交额（vol_avg_20d）；总行数 25；排序字段缺失 0 只",
+        "rank\tcode\tname\tsort_value\tnet_asset_yi\tvol_avg_20d\tpremium_pct\tann_vol_pct\tfee_rate\tmissing_fields\tnav_date"
+      ]
+    },
+    {
+      "skill": "portfolio-health-check",
+      "script": "portfolio-health-check/check.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "3444e6bcbe9b",
+      "sample": [
+        "# 持仓 3 只，总市值 24465.00，HHI 0.3501，有效持仓 2.86",
+        "第一大: 浦发银行 42.51%；前三权重 100.00%"
+      ]
+    },
+    {
+      "skill": "event-attribution",
+      "script": "event-attribution/attribute.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "93496f784ca5",
+      "sample": [
+        "code\tquote_date\tpct_chg\tevent_date\tevent_time\tevent_title\tevent_source\turl\tconfidence\tnote",
+        "600000\t2026-12-16\t4.2\t2026-12-16\t10:30\t公司发布重大合同公告\t巨潮\thttp://example.com\t中\t时间接近，可能相关；归因属推测，需核实原文"
+      ]
+    },
+    {
+      "skill": "nl-strategy-to-backtest",
+      "script": "nl-strategy-to-backtest/translate.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "9cba9f9d2a4a",
+      "sample": [
+        "匹配预设: dual_ma",
+        "复核项: 7 条；警告: 2 条"
+      ]
+    },
+    {
+      "skill": "strategy-attribution",
+      "script": "strategy-attribution/attribute.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "8d906060dcb9",
+      "sample": [
+        "# 样本 3 笔；口径 return_pct（收益率之和近似）",
+        "by_source: selection=2.0000; timing=0.5000"
+      ]
+    },
+    {
+      "skill": "multi-factor-scoring",
+      "script": "multi-factor-scoring/score.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "09d887c5527f",
+      "sample": [
+        "rank\tcode\tname\tscore\tmissing_count\tz_pe_ttm\tz_roe_pct",
+        "1\t600000\t浦发银行\t0.031374808509955\t0\t-0.049937616943892205\t0.1126872339638022"
+      ]
+    },
+    {
+      "skill": "portfolio-optimizer",
+      "script": "portfolio-optimizer/optimize.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "ffc614196721",
+      "sample": [
+        "# 方法 target_vol；资产 3 只；现金比例 0.00%",
+        "600000\t浦发银行\t27.91%\t波动 20.0"
+      ]
+    },
+    {
+      "skill": "paper-trading-simulator",
+      "script": "paper-trading-simulator/paper.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "efcd9624d12e",
+      "sample": [
+        "date\tcode\tside\tstatus\tprice\tshares\tamount\tfee\treason\tcash_after",
+        "2026-01-01\t600000\tBUY\tFILL\t10.005\t1000\t10005.0\t2.5\t成交\t9992.5"
+      ]
+    },
+    {
+      "skill": "execution-algo-planner",
+      "script": "execution-algo-planner/plan.py",
+      "kind": "local",
+      "exit": 0,
+      "pass": true,
+      "deterministic": true,
+      "output_md5": "ad30b9ba7882",
+      "sample": [
+        "day\tslice\ttime\tweight_pct\tshares\tlimit_low\tlimit_high\tnote",
+        "1\t1\t09:45\t33.33\t8300\t9.99\t10.01\t限价区间仅为参考带，非报价建议"
+      ]
+    }
+  ]
+}
