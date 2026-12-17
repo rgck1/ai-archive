@@ -1,0 +1,41 @@
+{
+  "$schema": "策略规则标准结构 v1.0",
+  "fields": {
+    "id": "策略唯一标识，如 P12_DRAWDOWN_REVERSE",
+    "name": "策略中文名",
+    "buy": "买入条件 DSL，如 'close > ma20 and macd_dif > macd_dea'",
+    "sell": "卖出条件 DSL",
+    "stop_loss": "止损比例，如 0.08；null 表示无",
+    "take_profit": "止盈比例或移动止盈配置；null 表示无",
+    "max_hold_bars": "最大持有 bar 数；null 表示不限",
+    "sizing": "仓位方法：fixed | atr_risk | requires_state_machine",
+    "position_pct": "固定仓位比例，如 0.95",
+    "applicable": "适用标的/周期说明",
+    "sources": ["来源数组：标题/URL/日期"],
+    "testable": "是否可回测：true | false",
+    "untestable_reason": "不可回测原因（testable=false 时必填）"
+  },
+  "dsl_keywords": {
+    "compare": [">", "<", ">=", "<=", "cross_up", "cross_down"],
+    "logic": ["and", "or", "not"],
+    "indicators": ["ma5","ma10","ma20","ma60","ema12","ema26","macd_dif","macd_dea","macd_hist",
+                   "kdj_k","kdj_d","kdj_j","rsi6","rsi12","rsi24","boll_up","boll_mid","boll_low","boll_width",
+                   "atr14","adx","wr10","cci14","roc","vol_ma5","vol_ma10","turn",
+                   "hh20_prev","ll10_prev","hh55_prev","ma_squeeze"],
+    "prev_compare": "用 _prev 后缀或 prev_compare 引用前一日值，避免未来函数"
+  },
+  "example": {
+    "id": "P01_MA_TREND",
+    "name": "双均线趋势",
+    "buy": "ma20 > ma60 and close > ma20",
+    "sell": "close < ma20",
+    "stop_loss": 0.08,
+    "take_profit": null,
+    "max_hold_bars": null,
+    "sizing": "fixed",
+    "position_pct": 0.95,
+    "applicable": "日线，趋势品种",
+    "sources": ["示例来源，非真实引用"],
+    "testable": true
+  }
+}
