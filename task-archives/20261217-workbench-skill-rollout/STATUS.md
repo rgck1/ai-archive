@@ -20,12 +20,17 @@
 
 ## 未完成 / 待用户处理
 
-1. 撤销本轮使用的 fine-grained PAT，并删除 `D:/Software/gh_token.txt`。
-2. 刷新/重启 WorkBuddy 会话，使新 Skill 按 description 真实触发。
-3. `.github/workflows/` 文件本体需网页创建或补 `Workflows: write` 权限。
-4. GitHub App 需网页一次性创建（脚本与 JWT 已验证）。
-5. 规则库 9 条种子规则需用户首次核对。
-6. 2 条负向触发误判需刷新后真实对话复测。
+1. 刷新/重启 WorkBuddy 会话，使新 Skill 按 description 真实触发。
+2. `.github/workflows/` 文件本体需网页创建或补 `Workflows: write` 权限。
+3. GitHub App 需网页一次性创建（脚本与 JWT 已验证）。
+4. 规则库 9 条种子规则需用户首次核对。
+5. 2 条负向触发误判需刷新后真实对话复测。
+
+## 凭据决策（2026-12-18 用户确认）
+
+- 本地 `D:/Software/gh_token.txt` 中的 fine-grained PAT **保留**作为长期 GitHub 备份凭据，不撤销（用户 2026-12-18 明确确认）。
+- 仅在账号产出上传备份时经 stdin 读入进程内存，不写入交付物、报告或日志；到期前需更换。
+- 凭据文件所在环境应有访问保护，不应随产出物一起上传。
 
 ## 已知限制
 
