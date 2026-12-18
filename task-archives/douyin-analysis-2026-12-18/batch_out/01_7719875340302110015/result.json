@@ -1,0 +1,61 @@
+{
+  "id": "7719875340302110015",
+  "source_url": "https://v.douyin.com/SGILdFMZiaw/",
+  "normalized_url": "https://www.douyin.com/video/7719875340302110015",
+  "type": "video",
+  "status": "success",
+  "author": {
+    "name": "孔不惑AIko",
+    "sec_uid": null,
+    "url": null
+  },
+  "title": "WorkBuddy｜一个工具每天白拿 5000 积分",
+  "publish_time": "2026-12-16",
+  "duration_sec": 98,
+  "stats": {
+    "digg_count": 464,
+    "comment_count": 107,
+    "share_count": 136,
+    "collect_count": 530
+  },
+  "tags": [],
+  "topics": [
+    "科技/AI"
+  ],
+  "content": {
+    "asr_text": "",
+    "ocr_text": "",
+    "title_copy": "WorkBuddy｜一个工具每天白拿 5000 积分",
+    "summary": "WorkBuddy 自定义模型走 OpenAI 协议，一个 URL+Key 即可接入。作者写了安装包把讯飞办公 Agent「LoomY」接上（每天送 5000 积分，官方流量包 19.9 元），装完自定义模型多一排 LoomY 前缀，点一下切换。"
+  },
+  "classification": {
+    "theme": "T2",
+    "purpose": [
+      "U2",
+      "U3"
+    ],
+    "rationale": "用户是 WorkBuddy 重度用户且长期关注省积分/省成本；这是直接可落地的免费积分方案，与用户的核心关注点高度吻合。"
+  },
+  "media": {
+    "video_path": "video.mp4",
+    "audio_path": "audio.m4a",
+    "merged_path": null,
+    "images_dir": null
+  },
+  "analysis_focus": [
+    "自定义模型走 OpenAI 协议，一个 URL+Key 接入",
+    "LoomY（讯飞办公 Agent）每天上线送 5000 积分",
+    "作者做了安装包，一键切换前缀模型"
+  ],
+  "user_value": {
+    "grade": "A",
+    "reason": "你是 WorkBuddy 重度用户且长期关注省积分/省成本；这是直接可落地的免费积分方案，与你的核心关注点高度吻合。"
+  },
+  "limitations": [
+    "免费积分来源的可靠性与账号安全",
+    "是否为官方合作/有无封号风险",
+    "音频转写服务超时，video 内容基于作者发布文案（非口播逐字稿）"
+  ],
+  "evidence_source": "metadata",
+  "generated_at": "2026-12-18 22:50:42"
+}
