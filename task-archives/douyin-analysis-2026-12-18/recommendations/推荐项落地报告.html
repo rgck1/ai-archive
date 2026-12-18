@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>强烈推荐项 · 落地报告</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1f2329;--sub:#6b7280;--line:#e5e7eb;--red:#c0392b;--redbg:#fdecea;--green:#0f766e;--greenbg:#e7f5f2;--blue:#1d4ed8;--bluebg:#e8efff;--amber:#b45309;--amberbg:#fdf3e3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7;font-size:14px}
+.wrap{max-width:1000px;margin:0 auto;padding:28px 20px 60px}h1{font-size:25px;margin:0 0 4px}h2{font-size:18px;margin:30px 0 12px;padding-left:10px;border-left:4px solid var(--blue)}
+.meta{color:var(--sub);font-size:13px;margin-bottom:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.alert{background:var(--redbg);border:1px solid #f5c6c0;border-left:4px solid var(--red);border-radius:12px;padding:16px 20px;margin:14px 0}
+.ok{background:var(--greenbg);border:1px solid #bfe3dc;border-left:4px solid var(--green);border-radius:12px;padding:16px 20px;margin:14px 0}
+.info{background:var(--bluebg);border:1px solid #c7d7f5;border-left:4px solid var(--blue);border-radius:12px;padding:16px 20px;margin:14px 0}
+.warn{background:var(--amberbg);border:1px solid #f0dcae;border-left:4px solid var(--amber);border-radius:12px;padding:16px 20px;margin:14px 0}
+.tag{display:inline-block;padding:2px 10px;border-radius:20px;font-size:12px;font-weight:600;margin-right:6px}
+.t-red{color:var(--red);background:#fbd9d3}.t-green{color:var(--green);background:#cfece5}.t-blue{color:var(--blue);background:#d7e3fb}.t-amber{color:var(--amber);background:#f7e6c4}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}th{background:#f0f2f5;text-align:left;padding:9px 11px;font-weight:600;color:#374151;border-bottom:1px solid var(--line)}td{padding:9px 11px;border-bottom:1px solid #f0f1f3;vertical-align:top}
+code{background:#f0f2f5;padding:1px 6px;border-radius:5px;font-family:Consolas,monospace;font-size:12px}
+ul{margin:8px 0;padding-left:22px}li{margin:5px 0}.small{font-size:12px;color:var(--sub)}a{color:var(--blue);text-decoration:none}
+.step{display:flex;gap:12px;margin:10px 0}.step-no{background:var(--blue);color:#fff;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+.q{background:#fff;border:2px dashed var(--blue);border-radius:12px;padding:16px 20px;margin:14px 0}
+</style></head><body><div class="wrap">
+<h1>强烈推荐项 · 落地报告</h1>
+<div class="meta">对应原报告 #1 / #10 · 生成于 2026-12-18 23:10 · 用户选定执行：配 #1、落地 #10</div>
+
+<h2>一、#1「每天白拿 5000 积分」— 查证结果</h2>
+<div class="alert">
+<b><span class="tag t-red">结论</span>视频说法不成立，无法照做。</b><br>
+视频文案称「WorkBuddy 自定义模型走 OpenAI 协议，一个 URL + Key 接上讯飞 LoomY，每天白拿 5000 积分」。经查证：<b>Loomy 是讯飞推出的桌面 AI 客户端（竞品），不是模型服务商，官方不提供任何对外 OpenAI 兼容 API 端点或可签发的 API Key</b>。它的自定义模型文档只讲「把别人的模型接进 Loomy」，方向正好相反。因此「把 Loomy 接进 WorkBuddy 自定义模型」这条路不存在。
+</div>
+<div class="card">
+<b>视频里说的"安装包"是什么？</b>
+<p>网上流传的所谓安装包（如 GitHub 上的 <code>magpie-loomy-auth</code> 类工具）是导入本机登录态、自动领积分的第三方脚本，属于<b>绕过平台条款的灰区</b>，有封号风险，且需要你的讯飞账号登录态——这类我不会替你装。</p>
+<b>「每天 5000 积分」本身是真的吗？</b>
+<ul>
+<li>每日签到赠送 5000 积分属实，但<b>当日有效、不用作废、不累加</b>；注册另送约 5000 永久积分，新手任务最高约 1 万。</li>
+<li>这些积分<b>只能在 Loomy 客户端里抵扣它自己的模型调用</b>，不能变成 API 凭据，也不能转到 WorkBuddy 使用。</li>
+<li>官网下载页当前写的是「下载即享 3000 体验积分」，与视频的 5000 口径不一致，规则随时在改。</li>
+</ul>
+<p class="small">来源：Loomy 官方积分页 / 自定义模型页 / 下载页；WorkBuddy 官方文档「模型配置」；多篇第三方实测（什么值得买等）。</p>
+</div>
+<div class="info">
+<b><span class="tag t-blue">真正可行的替代</span>如果你想要「免费模型额度」，其实你本机已经配好了。</b>
+<p>我检查了 <code>models.json</code>，你已配置 4 个自定义模型，其中 3 个是免费档：</p>
+<table><thead><tr><th>模型</th><th>厂商</th><th>上下文</th><th>能力</th></tr></thead><tbody>
+<tr><td>智谱 GLM-4.5-Flash（免费）</td><td>智谱</td><td>128K</td><td>工具调用</td></tr>
+<tr><td>智谱 GLM-4.7-Flash（免费·200K）</td><td>智谱</td><td>200K</td><td>工具调用</td></tr>
+<tr><td>火山方舟 GLM-5.3-Flash（免费档）</td><td>火山引擎</td><td>1M</td><td>工具调用/图片/推理</td></tr>
+<tr><td>火山方舟 Kimi-K3.1-Pro</td><td>火山引擎</td><td>1M</td><td>工具调用/图片/推理</td></tr>
+</tbody></table>
+<p>其中火山方舟 GLM-5.3-Flash 免费档有 1M 上下文且支持推理，能力相当强。<b>建议：日常把主力模型固定在免费档，重活再切 Kimi-K3.1-Pro</b>——这正是 #10 第 ❶ 招的核心，你已经具备条件，只差固化习惯。</p>
+</div>
+
+<h2>二、#10「9 招省积分」— 落地检查</h2>
+<div class="card">
+<table><thead><tr><th style="width:30%">招数</th><th style="width:38%">你的现状</th><th>落地状态 / 建议</th></tr></thead><tbody>
+<tr><td>❶ 锁低倍率主力模型 + 默认思考/上下文，大活切旗舰</td><td>已配 3 个免费档模型</td><td><span class="tag t-green">已具备条件</span>需你在模型选择器里把免费档设为日常默认（我无法改 UI 默认选择）</td></tr>
+<tr><td>❷ 切「高效务实」；关 14 天未用闲置 Skill/连接器</td><td>62 个 Skill，40 个有使用记录；6 个连接器全开</td><td><span class="tag t-amber">待你确认</span>闲置清单见下节，确认后我可批量关闭</td></tr>
+<tr><td>❸ 换任务新开窗口；长活分阶段 /compact</td><td>使用习惯</td><td><span class="tag t-blue">习惯项</span>需你执行，我无法代劳</td></tr>
+<tr><td>❹ Ask / 默认 / Plan 分级用模型</td><td>使用习惯</td><td><span class="tag t-blue">习惯项</span>纯问思路用 Ask、大工程先 Plan</td></tr>
+<tr><td>❺ 连错 2 次即停；高频重复 3 次以上打包成 Skill</td><td>你的长期记忆里已有「连错即停」类似规则</td><td><span class="tag t-green">部分已落地</span>高频任务打包成 Skill 可继续</td></tr>
+</tbody></table>
+<p class="small">注：视频标题说 9 招，但作者公开文案只列出 5 招骨架，其余需看视频口播（本次音频转写失败未取得）。</p>
+</div>
+
+<h2>三、闲置 Skill 清单（近 14 天未触发 / 从未使用）</h2>
+<div class="warn">
+基于 <code>audit-log</code>（覆盖 2026-09-21 至今）的真实调用记录统计。以下项目近 14 天无调用或从未触发，按第 ❷ 招属于可关闭对象。<b>我不会擅自关闭</b>，需你勾选确认。
+</div>
+<div class="card">
+<b>A. 从未被触发过（22 个）</b>
+<p class="small">docx · frontend-design · grill-me · grilling · h3-prompt-writing · human-writing · humanizer · ima-skills · implement · knowledge-card · knowledge-card-generator · kouzi-buddy-points · minimax-docx · minimax-xlsx · obsidian · pdf-image-text-extractor · pptx · reverse-engineer-anything · skill-router · tapd-openapi · tradebee · xlsx</p>
+<b>B. 有记录但最近使用已超 14 天</b>
+<p class="small">pdf（最后 11-07）——注意：pdf 是内置能力，可能不走 skill 记录，谨慎关闭</p>
+<b>C. 连接器（6 个全部启用）</b>
+<p class="small">通达信 · ima · 乐享知识库 · 腾讯文档 · GitHub · Canva可画 —— 这些你近期都在用（GitHub 备份、通达信行情、腾讯文档等），建议全部保留。</p>
+</div>
+<div class="q">
+<b>请确认下一步：</b>
+<ul>
+<li>是否需要我批量关闭 A 组「从未触发」的 22 个 Skill？（关闭后可在技能设置里重新开启，不会卸载）</li>
+<li>是否把「日常固定免费档模型 + 大工程先 Plan」写入你的长期规则？</li>
+</ul>
+<p class="small">注：部分 Skill 虽未在日志中出现，但可能通过内置通道调用或被其他 Skill 引用（如 docx/pdf 被 Office 路由使用），关闭前请知悉。</p>
+</div>
+
+<div class="meta" style="margin-top:30px;border-top:1px solid var(--line);padding-top:14px">
+本报告仅作信息整理与配置检查，不构成投资建议。模型与积分规则以各产品当期官方说明为准。
+</div>
+</div></body></html>
