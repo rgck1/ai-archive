@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>免费模型不可用 — 故障诊断与修复报告</title>
+<style>
+  :root{--bg:#f7f8fa;--card:#fff;--text:#1f2329;--sub:#646a73;--line:#e5e6eb;--red:#d92e20;--green:#1a9b4a;--amber:#d97706;--blue:#1664ff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7;padding:32px 20px}
+  .wrap{max-width:1080px;margin:0 auto}
+  h1{font-size:28px;margin:0 0 6px}
+  .meta{color:var(--sub);font-size:14px;margin-bottom:26px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 28px;margin-bottom:18px;box-shadow:0 1px 3px rgba(0,0,0,.03)}
+  h2{font-size:19px;margin:0 0 14px;padding-left:11px;border-left:4px solid var(--blue)}
+  h3{font-size:15px;margin:20px 0 8px;color:var(--sub)}
+  p{margin:8px 0}
+  code{background:#f2f3f5;padding:2px 6px;border-radius:4px;font-family:Consolas,Monaco,monospace;font-size:13px;color:#c7254e}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:#f7f8fa;font-weight:600}
+  .bad{color:var(--red);font-weight:600}
+  .good{color:var(--green);font-weight:600}
+  .warn{color:var(--amber);font-weight:600}
+  .tag{display:inline-block;padding:2px 9px;border-radius:10px;font-size:12px;font-weight:600;color:#fff}
+  .tag.err{background:var(--red)} .tag.ok{background:var(--green)} .tag.warn{background:var(--amber)}
+  ul{margin:8px 0;padding-left:22px}
+  li{margin:5px 0}
+  .note{background:#fff7e6;border-left:4px solid var(--amber);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0}
+  .success{background:#e8ffea;border-left:4px solid var(--green);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0}
+  .small{font-size:13px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>免费模型不可用 — 故障诊断与修复报告</h1>
+  <div class="meta">诊断时间：2026-12-18 23:20 ｜ 配置文件：<code>C:\Users\Administrator\.workbuddy\models.json</code></div>
+
+  <div class="card">
+    <h2>一、结论</h2>
+    <p><strong>不是额度用完，也不是 Key 失效，而是配置文件里 4 个模型的「模型代码（id）」全部写错了。</strong>
+    这些 id 是臆造的拼接名（如 <code>zhipu-glm-4.5-flash</code>、<code>ark-glm-5-3-flash</code>），
+    官方 API 根本不认识，所以每一次调用都被直接拒绝。API Key 本身经实测完全有效。</p>
+    <div class="success"><strong>已修复</strong>：4 个模型 id 全部改为官方真实代码，改完实测 3 个立即恢复可用（第 4 个仅因免费档限流超时）。</div>
+  </div>
+
+  <div class="card">
+    <h2>二、故障证据（修复前实测）</h2>
+    <table>
+      <tr><th>原配置 id</th><th>API 返回</th><th>报错内容</th></tr>
+      <tr><td><code>zhipu-glm-4.5-flash</code></td><td class="bad">HTTP 400</td><td>{"code":"1211","message":"模型不存在，请检查模型代码。"}</td></tr>
+      <tr><td><code>zhipu-glm-4.7-flash</code></td><td class="bad">HTTP 400</td><td>同上（1211 模型不存在）</td></tr>
+      <tr><td><code>ark-glm-5-3-flash</code></td><td class="bad">HTTP 404</td><td>InvalidEndpointOrModel.NotFound — model or endpoint does not exist</td></tr>
+      <tr><td><code>ark-kimi-k3-1-pro</code></td><td class="bad">HTTP 404</td><td>同上 InvalidEndpointOrModel.NotFound</td></tr>
+    </table>
+    <p class="small">诊断方法：直接读取 models.json 中的 url + apiKey + id，向官方 API 发最小 chat/completions 请求，复现用户侧报错。4 个全部复现。</p>
+  </div>
+
+  <div class="card">
+    <h2>三、修复对照</h2>
+    <table>
+      <tr><th>模型名称</th><th>错误 id</th><th>修正 id</th><th>依据</th></tr>
+      <tr><td>智谱 GLM-4.5-Flash（免费）</td><td class="bad">zhipu-glm-4.5-flash</td><td class="good">glm-4.5-flash</td><td>智谱官方模型代码</td></tr>
+      <tr><td>智谱 GLM-4.7-Flash（免费·200K）</td><td class="bad">zhipu-glm-4.7-flash</td><td class="good">glm-4.7-flash</td><td>智谱官方模型代码</td></tr>
+      <tr><td>火山方舟 GLM-5.3-Flash（免费档）</td><td class="bad">ark-glm-5-3-flash</td><td class="good">glm-5-3-flash-260828</td><td>火山方舟 <code>/api/v3/models</code> 返回的真实 ID</td></tr>
+      <tr><td>火山方舟 Kimi-K3.1-Pro</td><td class="bad">ark-kimi-k3-1-pro</td><td class="good">kimi-k3-1-pro-261024</td><td>火山方舟 <code>/api/v3/models</code> 返回的真实 ID</td></tr>
+    </table>
+    <p class="small">火山方舟账号共开放 55 个模型，从官方模型列表 API 中定位到对应版本 ID，而非手工猜测。</p>
+  </div>
+
+  <div class="card">
+    <h2>四、修复后验证</h2>
+    <table>
+      <tr><th>模型 id</th><th>结果</th><th>说明</th></tr>
+      <tr><td><code>glm-4.5-flash</code></td><td><span class="tag ok">HTTP 200</span></td><td>正常返回</td></tr>
+      <tr><td><code>glm-4.7-flash</code></td><td><span class="tag warn">429 / 超时</span></td><td>「该模型当前访问量过大」— 免费档限流，模型代码正确</td></tr>
+      <tr><td><code>glm-5-3-flash-260828</code></td><td><span class="tag ok">HTTP 200</span></td><td>正常返回，1M 上下文</td></tr>
+      <tr><td><code>kimi-k3-1-pro-261024</code></td><td><span class="tag ok">HTTP 200</span></td><td>正常返回</td></tr>
+    </table>
+    <div class="note"><strong>关于 glm-4.7-flash：</strong>它能通过鉴权（不再是"模型不存在"），但智谱免费档当前拥挤，偶发 429 限流或超时。
+    建议日常优先用 <code>glm-5-3-flash-260828</code>（同样免费、1M 上下文、支持推理和识图），把 4.7-flash 作为备用。</div>
+  </div>
+
+  <div class="card">
+    <h2>五、需要你做的事</h2>
+    <ul>
+      <li><strong>重启 WorkBuddy</strong>：配置文件通常在启动时加载，重启后新模型代码才会生效。</li>
+      <li>重启后随便发一条消息验证：能正常回复即修复成功。</li>
+      <li>如果重启后仍报错，把具体报错文字发我，我继续排查（可能涉及客户端缓存或另一处配置）。</li>
+      <li>原配置已备份到 <code>models.json.bak-20261218</code>，如需回滚可直接覆盖回来。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>六、附带说明</h2>
+    <p>本次只修改了 <code>id</code> 字段，未改动 apiKey、url、maxInputTokens 等其他配置；apiKey 未在报告中展示，也未上传任何备份。</p>
+    <p class="small">报告生成：2026-12-18 ｜ 诊断脚本为一次性临时脚本，未落盘交付物。</p>
+  </div>
+</div>
+</body>
+</html>
