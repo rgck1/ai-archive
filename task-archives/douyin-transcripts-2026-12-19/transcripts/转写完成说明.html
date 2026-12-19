@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>音频转写完成说明</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1f2430;--sub:#5b6472;--line:#e3e7ed;--accent:#2b5cad;--green:#1f7a4d;--greenbg:#e8f5ee;--amber:#9a6700;--amberbg:#fff5dd}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65;font-size:14px}
+.wrap{max-width:1000px;margin:0 auto;padding:28px 22px 60px}h1{font-size:25px;margin:0 0 5px}.meta{color:var(--sub);font-size:12.5px;margin-bottom:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h2{font-size:17px;margin:0 0 10px;padding-left:9px;border-left:4px solid var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}th{background:#f0f3f8}tr:nth-child(even) td{background:#fbfcfe}
+.ok{background:var(--greenbg);border-left:4px solid var(--green);border-radius:6px;padding:10px 14px;margin:10px 0}
+.warn{background:var(--amberbg);border-left:4px solid var(--amber);border-radius:6px;padding:10px 14px;margin:10px 0}
+code{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:12.5px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.foot{color:var(--sub);font-size:12px;text-align:center;margin-top:24px}
+</style>
+</head>
+<body><div class="wrap">
+
+<h1>音频转写完成说明</h1>
+<div class="meta">完成时间：2026-12-19 · 工具：faster-whisper 1.2.1 / CPU int8 / small 模型 · 10/10 条音频全部成功转写</div>
+
+<div class="card">
+<h2>1. 安装了什么（全部在 D 盘）</h2>
+<table>
+<tr><th>项目</th><th>位置 / 版本</th><th>说明</th></tr>
+<tr><td>虚拟环境</td><td><code>D:\Software\venvs\asr</code></td><td>专用 ASR 环境，Python 3.13.14</td></tr>
+<tr><td>faster-whisper</td><td>1.2.1 + ctranslate2 4.9.4</td><td>从 PyPI 官方源安装（清华源未同步该包）</td></tr>
+<tr><td>pip 缓存</td><td><code>D:\Software\pip-cache</code></td><td>遵循你的长期规则</td></tr>
+<tr><td>模型缓存</td><td><code>D:\Software\hf-cache</code></td><td>走 <code>hf-mirror.com</code> 镜像下载（HF 直连 502）</td></tr>
+<tr><td>转写脚本</td><td><code>output\douyin_batch\batch_transcribe.py</code></td><td>后续新音频可直接复用，支持 tiny/small/medium/large-v3</td></tr>
+</table>
+<div class="warn"><strong>踩坑记录：</strong>最新版 PyAV 19.1.0 移除了 <code>metadata_errors</code> 参数，与 faster-whisper 1.2.1 不兼容；av 14 又无 Python 3.13 预编译 wheel。最终方案是<b>绕过 av 解码层</b>——用 Python 标准库 <code>wave</code> 把已转好的 16k 单声道 wav 读成 numpy 数组直接送进模型，问题彻底解决。</div>
+</div>
+
+<div class="card">
+<h2>2. 转写结果（10/10 成功）</h2>
+<table>
+<tr><th>编号</th><th>作者</th><th>内容</th><th>时长</th><th>段落</th><th>耗时</th></tr>
+<tr><td>01</td><td>孔不惑AIko</td><td>白拿 5000 积分</td><td>98s</td><td>48</td><td>50s</td></tr>
+<tr><td>02</td><td>阿幸软件杂货间</td><td>找 Skill 的工具</td><td>—</td><td>32</td><td>23s</td></tr>
+<tr><td>03</td><td>开源工具社</td><td>Rust 三维CAD</td><td>8s</td><td>1</td><td>3s</td></tr>
+<tr><td>06</td><td>前沿AI</td><td>告别 token 焦虑</td><td>—</td><td>21</td><td>23s</td></tr>
+<tr><td>07</td><td>大模型KT</td><td>马尾辫 Skill</td><td>—</td><td>13</td><td>12s</td></tr>
+<tr><td>08</td><td>凯恩</td><td>opensky 语音智能体</td><td>—</td><td>24</td><td>42s</td></tr>
+<tr><td>10</td><td>白屿</td><td>9 招省积分</td><td>—</td><td>297</td><td>346s</td></tr>
+<tr><td>12</td><td>散户甲</td><td>AI 炒股怕踏空</td><td>92s</td><td>60</td><td>52s</td></tr>
+<tr><td><strong>13</strong></td><td><strong>量化舵</strong></td><td><strong>五维择时</strong></td><td><strong>289s</strong></td><td><strong>215</strong></td><td>174s</td></tr>
+<tr><td>16</td><td>TUTU.AI日记</td><td>AI 自己改自己</td><td>—</td><td>45</td><td>35s</td></tr>
+</table>
+<p>每份逐字稿含：带时间戳的逐段文本（<code>[00:12.34 --&gt; 00:13.56]</code>）+ 纯文本汇总 + 作者/标题/时长元数据。同时输出同名 <code>.json</code> 便于程序处理。</p>
+</div>
+
+<div class="card">
+<h2>3. 关键发现：五维择时规则完整拿到了</h2>
+<div class="ok">
+<p><strong>此前"规则拿不到、无法回测"的结论已被推翻。</strong>13 号视频 289 秒的口播把策略讲得非常完整，规则已逐条提取到 <a href="五维择时规则提取.md">五维择时规则提取.md</a>：</p>
+<ul>
+<li>标的：小盘 vs 红利低波二选一，整仓切换；<strong>五维各打 1 分，加总 &gt; 0 拿小盘，否则拿红利低波</strong>；</li>
+<li>通用打分：曲线画上下轨，冲上轨记 -1、破下轨记 +1、中间沿用上期方向（反折用=符号取反）；</li>
+<li>五维口径：①50ETF 期权 PCR（成交量25%+成交额25%+持仓量50%，反向）②期权偏度（三对行权价各1/3，反向）③期货持仓前20会员多空比（IH/IF/IC 各1/3，顺向）④期货基差（年化+持仓量加权，IH/IF/IC 各1/3，反向）⑤主力资金（特大单+主力各半，相反记0，顺向）；</li>
+<li>执行：收盘出信号 → 次日收盘换仓 → 第三日算收益（严格规避未来函数）；</li>
+<li>作者口播业绩：合成年化 30.6%、最大回撤 22%，单维年化 12%–23%、回撤均超 25%，8 年全正收益。</li>
+</ul>
+<p><strong>下一步：</strong>现在可以按完整规则做真正的回测了（不再是自检 demo）。仍有 6 项待确认（上下轨算法、费率精确值、8年区间与标的指数代码、PCR三口径定义、偏度三对位置、数据来源），报告中已列出。可用单维信号先验证，再合成。</p>
+</div>
+</div>
+
+<div class="card">
+<h2>4. 质量要求与限制</h2>
+<p>small 模型在 CPU 上转写中文整体可用，但存在少量音译/繁体偏差（如"期权"识别为"7权"、"偏度"为"偏渡"、"WorkBuddy"为"歐克巴典"）。关键规则处我已结合上下文校正并在提取文档中标注。如需更高精度可换 medium/large-v3 模型重跑（更慢），或直接对照原视频校对关键段落。</p>
+<p class="foot">所有逐字稿为机器转写，仅供参考；策略规则提取自视频口播，不构成投资建议。</p>
+</div>
+
+</div></body></html>
