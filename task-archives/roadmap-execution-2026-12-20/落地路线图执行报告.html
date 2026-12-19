@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>落地路线图执行报告 · 五维择时工作台</title>
+<style>
+  :root{--bg:#f5f6f8;--card:#fff;--ink:#1a1d21;--sub:#6b7280;--line:#e8eaed;
+        --red:#c62828;--green:#2e7d32;--amber:#e65100;--blue:#1565c0}
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+       background:var(--bg);color:var(--ink);margin:0;padding:32px 20px;line-height:1.65}
+  .wrap{max-width:1100px;margin:0 auto}
+  h1{font-size:27px;margin:0 0 6px}
+  h2{font-size:19px;margin:32px 0 14px;border-left:4px solid var(--red);padding-left:11px}
+  h3{font-size:15px;margin:18px 0 8px;color:var(--sub)}
+  .lead{color:var(--sub);font-size:14px;margin-bottom:20px}
+  .card{background:var(--card);border-radius:12px;padding:20px 22px;
+        box-shadow:0 1px 5px rgba(0,0,0,.07);margin-bottom:18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:16px 0}
+  .stat{background:var(--card);border-radius:10px;padding:15px 18px;box-shadow:0 1px 5px rgba(0,0,0,.07)}
+  .stat b{font-size:23px;display:block;color:var(--red)}
+  .stat span{font-size:12.5px;color:var(--sub)}
+  table{border-collapse:collapse;width:100%;font-size:13px;background:var(--card);
+        border-radius:10px;overflow:hidden;box-shadow:0 1px 5px rgba(0,0,0,.07)}
+  th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#fafafa;font-weight:600;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:12px;color:#b71c1c}
+  .tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;font-weight:600;white-space:nowrap}
+  .t-done{background:#e8f5e9;color:#2e7d32}
+  .t-obs{background:#fff3e0;color:#e65100}
+  .t-pass{background:#e3f2fd;color:#1565c0}
+  .step{display:inline-block;width:26px;height:26px;line-height:26px;text-align:center;
+        background:var(--red);color:#fff;border-radius:50%;font-weight:700;font-size:13px;margin-right:8px}
+  .note{background:#fff8e1;border-left:4px solid #ffb300;padding:13px 16px;
+        border-radius:6px;font-size:13px;margin:14px 0;line-height:1.75}
+  .warn{background:#ffebee;border-left:4px solid var(--red);padding:13px 16px;
+        border-radius:6px;font-size:13px;margin:14px 0}
+  .ok{background:#e8f5e9;border-left:4px solid var(--green);padding:13px 16px;
+      border-radius:6px;font-size:13px;margin:14px 0}
+  .path{font-family:Consolas,Monaco,monospace;font-size:12px;color:#37474f;background:#eceff1;padding:2px 6px;border-radius:4px}
+  ul{margin:6px 0;padding-left:20px}li{margin:4px 0}
+  .foot{color:#999;font-size:12px;margin-top:30px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>落地路线图 · 执行报告</h1>
+  <div class="lead">五维择时工作台 · 4 步路线图全部落地 · 2026-12-20<br>
+  原则：数据现成、口径明确的先做；口径缺失按常见做法补齐并标注"待审计"；审计未过的一律停留观察层。</div>
+
+  <div class="grid">
+    <div class="stat"><b>4 / 4</b><span>路线图步骤完成</span></div>
+    <div class="stat"><b>10 +</b><span>新增模块/脚本</span></div>
+    <div class="stat"><b>12</b><span>ETF 历史序列就绪</span></div>
+    <div class="stat"><b>OBSERVE</b><span>总体审计判定</span></div>
+  </div>
+
+  <div class="warn">
+    <b>总体判定 = OBSERVE（观察层）：</b>基线五维通过审计（PBO=0.25，样本外夏普 1.158），但新增的宽度维与情绪状态机<b>历史数据不足</b>（宽度仅 1 天、情绪机 4 个案例），按路线图第 3 步要求<b>不进实盘信号</b>，仅作风险侧门控与观察。ETF 选基层作为备选能力就绪，待前 3 步稳定后启用。
+  </div>
+
+  <h2><span class="step">1</span>数据与规则层</h2>
+  <div class="card">
+    <h3>① 宽度子模块 <span class="tag t-done">已完成</span></h3>
+    <ul>
+      <li>模块 <code>breadth_signals.py</code>：实现 R（涨跌家数比）、TRIN（阿姆士）、Vr（额比）、晋级率的计算口径，含 <b>R-TRIN 联合判读</b>（上涨集中型/缩量普跌/健康普涨）。</li>
+      <li>抓数 <code>fetch_breadth.py</code>：AkShare 市场活跃度 + 涨停池/跌停池/炸板池/昨日涨停池，增量幂等落盘 <code>breadth_daily.csv</code>。</li>
+      <li>已落盘 12-18 真实快照：涨停 57 / 跌停 22 / 上涨 1585 / 下跌 3422 / 炸板率 22.97% / 上涨占比 30.38% / R=0.46 / 最高 3 板。</li>
+    </ul>
+    <div class="note"><b>数据诚实性：</b>TRIN 与 Vr 因缺"上涨/下跌成交额"和"全市场成交额"字段，返回 <code>NaN</code> 而非伪造值；联合判读在该日标"数据不足"。市场活跃度接口为实时快照无法回溯历史，故历史日需靠池子逐日积累。</div>
+
+    <h3>② 主力资金流三规则 <span class="tag t-done">已完成</span></h3>
+    <ul>
+      <li>写进 <code>breadth_signals.fund_flow_rules()</code>：<b>真主线</b>=涨且资金流入（顺向确认）、<b>虚火</b>=涨但资金流出（降级回避）、<b>抗跌吸筹</b>=跌但资金流入（退潮日反向布局）。</li>
+      <li>全样本统计（120 日）：真主线 35 日 / 虚火 28 日 / 抗跌吸筹 0 日。</li>
+      <li>预留 <code>sector_df</code> 板块层接口——"抗跌吸筹"是板块/个股层面概念，大盘全市场主力净额几乎恒为负，故大盘层不易触发，需喂板块数据。</li>
+    </ul>
+  </div>
+
+  <h2><span class="step">2</span>监控层（5 条规则接入）</h2>
+  <div class="card">
+    <div class="note">采用 <b>mixin 混入</b> 方式接入 <code>parameter_monitor.py</code> 与 <code>risk_management.py</code>：验证原有方法（check_performance_metrics / calculate_position_size）完整保留，新方法可直接调用。<code>signal_rules_monitor.py</code> 提供 <code>SignalRulesMixin</code> 与 <code>RiskRulesMixin</code>。</div>
+    <table>
+      <tr><th>规则</th><th>实现</th><th>口径来源</th></tr>
+      <tr><td>信号三态机</td><td>顺信号 / 退潮日反向 / 弃用 三态判定</td><td><span class="tag t-pass">博主明确</span></td></tr>
+      <tr><td>极差&lt;25 弃用</td><td>各主题 signal 分 max−min&lt;25 → 无区分度弃用</td><td><span class="tag t-pass">博主明确</span></td></tr>
+      <tr><td>1 日发酵窗口</td><td>高信号主题首日不否定，留 1 交易日发酵</td><td><span class="tag t-pass">博主明确</span></td></tr>
+      <tr><td>R-TRIN 联合判读</td><td>委托 breadth_signals，抑制上涨集中型追高</td><td><span class="tag t-pass">博主明确</span></td></tr>
+      <tr><td>ATM IV 变化率</td><td>5 日隐波变化率 &gt;30% 预警情绪突变</td><td>变化率口径明确 / <span class="tag t-obs">阈值待审计</span></td></tr>
+      <tr><td>风控侧门控</td><td>情绪态→仓位乘子（冰点 0.3 / 过热 0.6 / 修复未放量 0.7）</td><td><span class="tag t-obs">风险门控非信号</span></td></tr>
+    </table>
+    <div class="ok"><b>自测通过：</b>4 个信号三态机案例（弃用/反向/发酵/确认）、3 个 R-TRIN 场景、ATM IV 变化率、5 档情绪仓位乘子全部输出正确；混入后原类方法无回归。</div>
+  </div>
+
+  <h2><span class="step">3</span>审计层（CSCV/PBO + 样本外）</h2>
+  <div class="card">
+    <table>
+      <tr><th>审计对象</th><th>状态</th><th>关键指标 / 原因</th></tr>
+      <tr><td>基线五维择时</td><td><span class="tag t-pass">PASS</span></td><td>PBO_strict=0.25（&lt;0.5）、IS 夏普 0.543、OOS 夏普 1.158（&gt;0，样本外反而更强）</td></tr>
+      <tr><td>宽度维</td><td><span class="tag t-obs">OBSERVE</span></td><td>历史仅 1 天，&lt;40 天无法做 CSCV/PBO；需积累 ≥60 交易日</td></tr>
+      <tr><td>情绪状态机</td><td><span class="tag t-obs">OBSERVE</span></td><td>仅 4 个案例自测，无连续历史状态序列；需每日记录 update() 输出</td></tr>
+    </table>
+    <div class="note"><b>审计标准：</b>PBO&lt;0.5、样本外夏普&gt;0、IS→OOS 衰减&lt;50%、最小样本≥60 交易日。审计脚本 <code>audit_new_modules.py</code> 输出 <code>audit_new_modules.json</code>。按路线图要求，未通过的模块停留在观察层，不进实盘信号。</div>
+  </div>
+
+  <h2><span class="step">4</span>选基层（ETF 轮动，可选）</h2>
+  <div class="card">
+    <ul>
+      <li>模块 <code>etf_rotation.py</code>：动量综合分 = <b>当周×0.30 + 4周动量×0.45 + 技术分×0.25</b>（博主唯一明确公式）；四象限 = RS Ratio × RS Momentum（领涨/改善/落后/衰退）。</li>
+      <li>数据：12 个 ETF 历史序列（东财 2 + 新浪 10，各 400–718 交易日），因东财限流改用新浪接口补齐；抓数脚本 <code>fetch_etf_universe.py</code> / <code>fetch_etf_sina.py</code>。</li>
+      <li>联动"小盘↔红利低波"切换：小盘信号下 Top3=中证1000/科创50/半导体（<b>一致确认</b>）；红利信号下同 Top3（<b>背离→降级观察</b>）。</li>
+    </ul>
+    <div class="note">技术分用 MA20 上下简化（博主未给明细，标注待审计）。此层定位为"<b>若第 1–3 步稳定再启用</b>"的备选能力，当前不参与实盘。</div>
+  </div>
+
+  <h2>文件清单与接入</h2>
+  <div class="card">
+    <table>
+      <tr><th>步骤</th><th>文件</th><th>作用</th></tr>
+      <tr><td>1</td><td><span class="path">breadth_signals.py</span> / <span class="path">fetch_breadth.py</span> / <span class="path">breadth_daily.csv</span></td><td>宽度指标 + 资金流三规则 + 数据落盘</td></tr>
+      <tr><td>2</td><td><span class="path">signal_rules_monitor.py</span></td><td>5 条规则 mixin，接入监控/风控</td></tr>
+      <tr><td>3</td><td><span class="path">audit_new_modules.py</span> / <span class="path">audit_new_modules.json</span></td><td>CSCV/PBO + 样本外审计</td></tr>
+      <tr><td>4</td><td><span class="path">etf_rotation.py</span> / <span class="path">fetch_etf_*.py</span> / <span class="path">etf_universe/</span></td><td>动量选基 + 四象限 + 数据</td></tr>
+    </table>
+    <div class="ok"><b>下一步（数据积累）：</b>每日收盘跑 <code>fetch_breadth.py</code> 与情绪状态机 <code>update()</code> 落盘，积累 ≥60 交易日后重跑 <code>audit_new_modules.py</code>，通过后才可把宽度维/情绪态从观察层升级为实盘信号。</div>
+  </div>
+
+  <div class="warn"><b>合规：</b>本记录为个人量化研究的方法论复现，阈值含推断值，不构成投资建议。市场有风险，决策自担。</div>
+  <div class="foot">落地路线图执行报告 · WorkBuddy 工作台 · 2026-12-20</div>
+</div>
+</body>
+</html>
