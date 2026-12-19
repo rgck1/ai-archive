@@ -1,0 +1,61 @@
+{
+  "id": "7719356538686688521",
+  "source_url": "https://v.douyin.com/MbsJeVEKVKA/",
+  "normalized_url": "https://www.douyin.com/video/7719356538686688521",
+  "type": "video",
+  "status": "success",
+  "author": {
+    "name": "量化舵",
+    "sec_uid": null,
+    "url": null
+  },
+  "title": "从零搭建量化策略：五维择时",
+  "publish_time": "2026-12-15",
+  "duration_sec": 289,
+  "stats": {
+    "digg_count": 616,
+    "comment_count": 24,
+    "share_count": 236,
+    "collect_count": 568
+  },
+  "tags": [],
+  "topics": [
+    "财经/投资"
+  ],
+  "content": {
+    "asr_text": "",
+    "ocr_text": "",
+    "title_copy": "从零搭建量化策略：五维择时",
+    "summary": "量化科普长视频：演示如何综合期权 PCR、偏度、期货升贴水、持仓比和主力资金五类信号，合成一个完整的量化择时策略。作者声明内容为量化原理科普，不构成任何建议。"
+  },
+  "classification": {
+    "theme": "T1",
+    "purpose": [
+      "U1",
+      "U2"
+    ],
+    "rationale": "与用户的量化策略/择时/因子研究主线完全对口，五维信号合成是可复用的方法论框架；近 5 分钟长视频、含原理展示，强烈建议完整看并做笔记。"
+  },
+  "media": {
+    "video_path": "video.mp4",
+    "audio_path": "audio.m4a",
+    "merged_path": null,
+    "images_dir": null
+  },
+  "analysis_focus": [
+    "五维信号：期权PCR、偏度、期货升贴水、持仓比、主力资金",
+    "信号合成为完整择时策略",
+    "原理科普、明确不构成建议"
+  ],
+  "user_value": {
+    "grade": "A",
+    "reason": "与你的量化策略/择时/因子研究主线完全对口，五维信号合成是可复用的方法论框架；近 5 分钟长视频、含原理展示，强烈建议完整看并做笔记。"
+  },
+  "limitations": [
+    "信号合成/加权方法需看视频原文",
+    "可与你的多因子打分 Skill 对照",
+    "音频转写服务超时，video 内容基于作者发布文案（非口播逐字稿）"
+  ],
+  "evidence_source": "metadata",
+  "generated_at": "2026-12-18 22:50:42"
+}
