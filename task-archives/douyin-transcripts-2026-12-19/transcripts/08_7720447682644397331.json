@@ -1,0 +1,129 @@
+{
+  "dir": "08_7720447682644397331",
+  "author": "凯恩",
+  "title": "opensky：开源语音文本桌面智能体 #开源项目 #",
+  "duration_sec": 82,
+  "duration": 42.1,
+  "segments": [
+    {
+      "start": 1.33,
+      "end": 5.05,
+      "text": "OpenSky是一个免费开源的AAI桌面代理,"
+    },
+    {
+      "start": 5.05,
+      "end": 8.37,
+      "text": "剃掉的是想让AAI直接操作自己电脑,"
+    },
+    {
+      "start": 8.37,
+      "end": 11.45,
+      "text": "却被必原账号和订阅门槛挡住这个麻烦。"
+    },
+    {
+      "start": 11.45,
+      "end": 15.7,
+      "text": "它能在MacOS, Windows, Linux上跑。"
+    },
+    {
+      "start": 15.7,
+      "end": 19.18,
+      "text": "第一个能力,你用语音或文字说要做的是,"
+    },
+    {
+      "start": 19.18,
+      "end": 21.22,
+      "text": "它就在桌面上打开应用,"
+    },
+    {
+      "start": 21.22,
+      "end": 24.38,
+      "text": "只向按钮、点击、滚动和输入。"
+    },
+    {
+      "start": 24.38,
+      "end": 28.12,
+      "text": "第二个能力,操作前汇旦审阅提示,"
+    },
+    {
+      "start": 28.12,
+      "end": 30.12,
+      "text": "你能看到它准备做什么?"
+    },
+    {
+      "start": 30.12,
+      "end": 33.1,
+      "text": "再选Low Ons或Cancel。"
+    },
+    {
+      "start": 33.1,
+      "end": 35.18,
+      "text": "第三个能力,后端可换,"
+    },
+    {
+      "start": 35.18,
+      "end": 39.3,
+      "text": "chatgpt经Codex, Gemini Live实时共享屏幕,"
+    },
+    {
+      "start": 39.3,
+      "end": 43.05,
+      "text": "或用Alma与Whisper本地离线跑。"
+    },
+    {
+      "start": 43.05,
+      "end": 46.21,
+      "text": "它MIT协议开源,可免费下载安装包,"
+    },
+    {
+      "start": 46.21,
+      "end": 49.29,
+      "text": "无需账号或API Key就能试用。"
+    },
+    {
+      "start": 49.29,
+      "end": 52.45,
+      "text": "比如在Mac上,用语音让它打开购物页面,"
+    },
+    {
+      "start": 52.45,
+      "end": 56.82,
+      "text": "并指出,评论针对的是白色狂儿飞粉色款。"
+    },
+    {
+      "start": 56.82,
+      "end": 60.22,
+      "text": "在Windows上,用文字让它打开下载文件加,"
+    },
+    {
+      "start": 60.22,
+      "end": 61.94,
+      "text": "指向并点击按钮。"
+    },
+    {
+      "start": 61.94,
+      "end": 67.5,
+      "text": "门槛是,Gemini Live与miniCPM Live即使静音也会共享麦克风和主屏,"
+    },
+    {
+      "start": 67.5,
+      "end": 69.82,
+      "text": "Windows无法控制T圈窗口。"
+    },
+    {
+      "start": 69.82,
+      "end": 74.74,
+      "text": "Nearly, Sway为实验模式,部分功能被禁用。"
+    },
+    {
+      "start": 74.74,
+      "end": 79.18,
+      "text": "gitcomhttps冒号邪杠邪杠,github.com邪杠,"
+    },
+    {
+      "start": 79.18,
+      "end": 81.18,
+      "text": "sodkamao邪杠,OpenSky。"
+    }
+  ]
+}
