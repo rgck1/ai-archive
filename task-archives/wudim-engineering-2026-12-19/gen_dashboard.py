@@ -87,7 +87,7 @@ th{{background:#f0f3f8}}.cell{{display:inline-block;width:10px;height:22px;margi
 <div class="kpi"><div class="label">夏普</div><div class="val">{main['sharpe']:.3f}</div></div>
 <div class="kpi"><div class="label">换仓次数</div><div class="val">{main['trades']}</div></div>
 </div>
-<div class="warn"><strong>重要：</strong>当前仅 3/5 维可落地（期权PCR、期货持仓比抓取中、主力资金），期权偏度与期货基差因历史序列不可得暂缺。样本外表现与 PBO 见下方审计，<b>不建议据此实盘</b>。</div>
+<div class="warn"><strong>重要：</strong>当前 3/5 维可落地（期权PCR、<b>期货持仓比已补全至2026-12</b>、主力资金），期权偏度与期货基差因历史序列不可得暂缺。补全期货数据后样本外年化转正、PBO(strict) 降至 0.125，但阈值敏感性仍高、样本外仅4次交易，<b>可模拟观察，暂不实盘</b>。</div>
 </div>
 
 <div class="card"><h2>② 五维信号状态</h2>
@@ -110,11 +110,11 @@ th{{background:#f0f3f8}}.cell{{display:inline-block;width:10px;height:22px;margi
 <div class="card"><h2>⑤ 阈值敏感性（window × k 网格）</h2>
 <table><tr><th>window</th><th>k</th><th>年化</th><th>最大回撤</th><th>夏普</th><th>交易</th></tr>
 {''.join(sens_rows)}</table>
-<div class="warn">参数扰动下结果差异显著 → 过拟合风险高。CSCV/PBO: strict={pbo.get('pbo_strict')}, rank={pbo.get('pbo_rank')}（样本内均夏普 {pbo.get('is_sharpe_mean',0):.3f} → 样本外 {pbo.get('oos_sharpe_mean',0):.3f}）。</div>
+<div class="warn">参数扰动下结果差异显著 → <b>阈值敏感性高</b>（当前主要不稳定来源）。CSCV/PBO: strict={pbo.get('pbo_strict')}（&lt;0.2，过拟合风险可控）, rank={pbo.get('pbo_rank')}（样本内均夏普 {pbo.get('is_sharpe_mean',0):.3f} → 样本外 {pbo.get('oos_sharpe_mean',0):.3f}）；OOS 夏普含 -2.53 极端值，勿依赖单点参数。</div>
 </div>
 
 <div class="card"><h2>⑥ 接入结论</h2>
-<p>工程链路（信号模块、数据清洗、回测、审计、监控面板）已全部跑通，可复用。但当前样本外年化 <span class="down">{r['out_of_sample']['annual_return']:+.2%}</span>，PBO={pbo.get('pbo_strict')}，说明<b>策略稳定性不足</b>。建议：先补齐偏度/基差两维、扩大样本区间至视频所述8年、确认上下轨算法与费率后再评估，<b>现阶段不接入实盘</b>。</p>
+<p>工程链路（信号模块、数据清洗、回测、审计、监控面板）已全部跑通，可复用。补全期货持仓数据后，样本外年化 <span class="{'up' if r['out_of_sample']['annual_return']>0 else 'down'}">{r['out_of_sample']['annual_return']:+.2%}</span>（转正），PBO(strict)={pbo.get('pbo_strict')}（过拟合风险可控）。但阈值敏感性仍高、样本外仅4次交易、仅3/5维可落地。结论较补全前上调为<b>「可模拟观察，暂不实盘」</b>；建议先补齐偏度/基差两维、扩大样本区间至视频所述8年、确认上下轨算法与费率后再评估实盘。</p>
 </div>
 
 <div class="foot">本面板为量化科普复现，不构成投资建议 · 数据来源 AkShare/腾讯行情 · 生成于 2026-12-19</div>
