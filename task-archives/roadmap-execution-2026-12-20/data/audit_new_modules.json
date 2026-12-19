@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-20 01:12:52",
+  "baseline_five_dim": {
+    "status": "PASS",
+    "pbo_strict": 0.25,
+    "pbo_rank": 0.375,
+    "is_sharpe": 0.5434,
+    "oos_sharpe": 1.158,
+    "decay": -1.131,
+    "reasons": [
+      "全部通过"
+    ]
+  },
+  "breadth_dim": {
+    "status": "OBSERVE",
+    "n_days": 1,
+    "reason": "宽度历史仅1天（实时快照接口无法回溯），<40天无法做CSCV/PBO；需积累≥60交易日后再审计",
+    "action": "停留在观察层，不进实盘信号；每日用 fetch_breadth.py 增量落盘"
+  },
+  "emotion_state_machine": {
+    "status": "OBSERVE",
+    "reason": "情绪状态机目前只有4个案例自测，未积累连续历史状态序列；需每日记录 update() 输出形成≥60天序列后才能做CSCV/PBO",
+    "action": "仅作风险侧门控（仓位乘子），不进实盘信号；待序列积累后审计"
+  },
+  "audit_criteria": {
+    "PBO": "<0.5 通过（过拟合概率）",
+    "OOS_sharpe": ">0 通过（样本外夏普为正）",
+    "IS_OOS_decay": "<50% 通过（样本内外衰减）",
+    "min_sample": "≥60交易日（CSCV 8 splits × 5）"
+  },
+  "OVERALL": "OBSERVE"
+}
