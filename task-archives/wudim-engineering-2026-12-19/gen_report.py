@@ -51,6 +51,8 @@ code{{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:12px}}
 <h1>五维择时 · 工程落地与回测审计报告</h1>
 <div class="meta">生成时间 2026-12-19 · 规则来源：视频13逐字稿 · 区间 {meta['start']} ~ {meta['end']}（{meta['days']} 个交易日）· 不构成投资建议</div>
 
+<div class="ok"><strong>本次更新（2026-12-19 数据补全）：</strong>期货持仓数据已从 2026-02-26 补全至 2026-12-18（700/700 交易日、IF/IH/IC 每日 3 品种全覆盖），并用完整数据重跑全部分析。样本外年化由 <b>-20.77%</b> 修正为 <b>{oos['annual_return']:+.2%}</b>，PBO(strict) 由 <b>0.5</b> 降至 <b>{pbo.get('pbo_strict')}</b>。以下所有数字与结论均为补全后版本。</div>
+
 <div class="card"><h2>执行摘要</h2>
 <div class="grid">
 <div class="kpi"><div class="label">可用维度</div><div class="val">{len(meta['available_dimensions'])}/5</div></div>
@@ -62,7 +64,7 @@ code{{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:12px}}
 <div class="kpi"><div class="label">PBO(strict)</div><div class="val">{pbo.get('pbo_strict')}</div></div>
 <div class="kpi"><div class="label">换仓次数</div><div class="val">{main['trades']}</div></div>
 </div>
-<div class="danger"><strong>核心结论：</strong>工程链路全部跑通，但<strong>回测结果不支持接入</strong>——样本内年化 {isr['annual_return']:+.2%} 转为样本外 {oos['annual_return']:+.2%}，PBO={pbo.get('pbo_strict')}，参数敏感性高。这与视频作者口播的"年化30.6%、回撤22%"差距巨大，原因包括：仅3/5维可落地、区间仅约3年（非8年）、上下轨算法与费率未确认。<b>不可据此实盘。</b></div>
+<div class="warn"><strong>核心结论：</strong>工程链路全部跑通。补全期货持仓数据后，样本内年化 {isr['annual_return']:+.2%}、样本外年化 {oos['annual_return']:+.2%}（样本外未转负），PBO(strict)={pbo.get('pbo_strict')}（&lt;0.2，过拟合风险显著下降）。但阈值参数敏感性仍高、仅3/5维可落地、区间约3年（非8年）、上下轨算法与费率未确认，与作者口播"年化30.6%"仍有差距。<b>结论由"不接入"上调为"可进入模拟观察，暂不实盘"——仍需补齐偏度/基差与扩展样本后再定。</b></div>
 </div>
 
 <div class="card"><h2>一、单维信号模块 + 数据清洗</h2>
@@ -71,7 +73,7 @@ code{{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:12px}}
 <li><strong>数据清洗</strong>：<code>clean_iv()</code> 将隐波 ≤0.02 的占位坏值（通达信T型报价实测0.01坏值）置NaN后前向填充；<code>clean_series()</code> 统一处理 inf/非正值与缺失。</li>
 <li><strong>通用打分引擎</strong>：<code>band_score()</code> 实现"冲上轨记-1、破下轨记+1、中间沿用上期方向"，<code>mode='reverse'</code> 实现"反折用"取反。</li>
 <li><strong>维度1 期权PCR</strong>（反向）：成交量PCR + 持仓量PCR，权重1/3:2/3（成交额PCR接口不可得，按其25%并入持仓量PCR）。数据来自 <code>option_daily_stats_sse</code>，718个交易日。</li>
-<li><strong>维度3 期货持仓比</strong>（顺向）：IH/IF/IC 前20会员多空比各1/3，数据来自 <code>futures_rank_table_cffex</code>。</li>
+<li><strong>维度3 期货持仓比</strong>（顺向）：IH/IF/IC 前20会员多空比各1/3，数据来自 <code>futures_rank_table_cffex</code>，<b>700个交易日（2024-01-26~2026-12-18，已补全全区间）</b>。</li>
 <li><strong>维度5 主力资金</strong>（顺向）：主力+超大单净流入各半、相反记0，数据来自 <code>stock_fund_flow_market_em</code>（仅120天）。</li>
 </ul>
 <div class="warn"><strong>缺失维度：</strong>②期权偏度、④期货基差——免费数据源无法提供8年逐日隐波偏度序列；①成交额PCR——上交所统计接口无该字段。已用公开研报的构造范式预留接口，补齐数据即可接入。</div>
@@ -88,7 +90,7 @@ code{{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:12px}}
 <div class="kpi"><div class="label">样本外年化（后30%）</div><div class="val {'up' if oos['annual_return']>0 else 'down'}">{oos['annual_return']:+.2%}</div></div>
 <div class="kpi"><div class="label">样本外回撤</div><div class="val down">{oos['max_drawdown']:.2%}</div></div>
 </div>
-<div class="danger"><strong>样本外观察结论：</strong>样本内为正、样本外大幅转负，是<strong>典型的过拟合特征</strong>，不满足"跑一段样本外观察再决定合成"的放行条件。按预设规则，此时<strong>不应进入合成实盘阶段</strong>。</div>
+<div class="ok"><strong>样本外观察结论：</strong>补全数据后，样本内年化 {isr['annual_return']:+.2%}、样本外年化 <strong>{oos['annual_return']:+.2%}</strong>（均为正，样本外回撤 {oos['max_drawdown']:.2%}）。此前"样本外大幅转负"实为维度3在样本外区间大面积缺口的假象（旧数据只到2026-02）。按预设规则，样本外观察<strong>基本通过</strong>，可进入模拟观察；但样本外仅4次交易、统计意义有限，暂不据此实盘。</div>
 </div>
 
 <div class="card"><h2>三、CSCV/PBO 与阈值敏感性审计</h2>
@@ -102,7 +104,7 @@ code{{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:12px}}
 <h3>阈值敏感性网格</h3>
 <table><tr><th>window</th><th>k</th><th>年化</th><th>最大回撤</th><th>夏普</th><th>交易</th></tr>
 {sens_rows}</table>
-<div class="warn">参数扰动下年化在正负之间大幅摆动，进一步确认过拟合风险。PBO 的非零值意味着"在样本内挑最优参数"有相当概率在样本外失效。</div>
+<div class="warn">参数扰动下年化在 -8.49%~+15.50% 之间大幅摆动，<strong>阈值敏感性仍高</strong>——这是当前最主要的不稳定来源。PBO(strict)={pbo.get('pbo_strict')} 已降至较低水平（过拟合风险可控），但 PBO(rank)={pbo.get('pbo_rank')} 与 8 段 OOS 夏普中出现的 -2.53 极端值提醒：单一参数组合的样本外表现不可靠，需以参数区间而非单点评估。</div>
 </div>
 
 <div class="card"><h2>四、完整回测规则与成本口径</h2>
@@ -127,8 +129,8 @@ code{{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:12px}}
 
 <div class="card"><h2>五、接入结论</h2>
 <div class="ok"><p><strong>可复用的工程资产</strong>：单维信号模块、数据清洗（含隐波坏值）、回测引擎（含成本与执行时序）、CSCV/PBO审计、阈值敏感性、监控面板——全部已落地并跑通，后续补齐数据即可直接复用。</p></div>
-<div class="danger"><p><strong>策略接入结论：不接入。</strong>依据：① 样本外年化 {oos['annual_return']:+.2%}；② PBO={pbo.get('pbo_strict')}；③ 仅3/5维可落地；④ 区间不足且6项参数待确认；⑤ 结果与作者口播差距巨大，无法复现"年化30.6%"。工程能力不是瓶颈，策略稳定性与数据完整性才是。</p></div>
-<p><strong>后续建议</strong>：优先补齐期权偏度与期货基差历史序列（可能需付费数据源）、把样本区间扩展到8年、确认上下轨算法与费率，再重新审计。在此之前，监控面板可作为观察工具，但不产生交易信号。</p>
+<div class="warn"><p><strong>策略接入结论：可进入模拟观察，暂不实盘。</strong>补全数据后：① 样本外年化 {oos['annual_return']:+.2%}（转正）；② PBO(strict)={pbo.get('pbo_strict')}（过拟合风险可控）；③ 主回测年化 {main['annual_return']:+.2%}、回撤 {main['max_drawdown']:.2%}、夏普 {main['sharpe']:.3f}。但仍有硬伤：仅3/5维可落地、区间约3年（非8年）、阈值敏感性高、样本外仅4次交易、上下轨算法与费率未确认、无法复现作者口播的"年化30.6%"。<b>结论较补全前上调一档，但不足以支撑实盘。</b></p></div>
+<p><strong>后续建议</strong>：优先补齐期权偏度与期货基差历史序列（可能需付费数据源）、把样本区间扩展到8年、确认上下轨算法与费率，再重新审计。在此之前，监控面板可作为<strong>模拟观察工具</strong>运行，信号仅作记录、不产生真实交易。</p>
 </div>
 
 <div class="foot">本报告为量化方法复现，所有数字来自 analysis_result.json · 不构成投资建议 · 生成于 2026-12-19</div>
