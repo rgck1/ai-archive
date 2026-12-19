@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>博主全量作品方法论解析与工作台价值评估</title>
+<style>
+:root{--red:#d32f2f;--green:#2e7d32;--orange:#e65100;--blue:#1565c0;--purple:#6a1b9a;--bg:#f5f6f8;--card:#fff;--line:#e8eaed}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;background:var(--bg);color:#1a1a1a;line-height:1.7;margin:0;padding:32px 24px}
+.wrap{max-width:1120px;margin:auto}
+h1{font-size:28px;margin:0 0 6px}
+h2{font-size:20px;margin:38px 0 16px;border-left:5px solid var(--red);padding-left:12px}
+h3{font-size:16px;margin:22px 0 10px;color:#333}
+.sub{color:#666;font-size:14px;margin-bottom:24px}
+.card{background:var(--card);border-radius:12px;padding:20px 24px;box-shadow:0 1px 5px rgba(0,0,0,.07);margin-bottom:18px}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0}
+.stat{background:var(--card);border-radius:10px;padding:14px 20px;box-shadow:0 1px 4px rgba(0,0,0,.07);min-width:120px}
+.stat b{font-size:26px;display:block;color:var(--red)}
+.stat span{font-size:13px;color:#666}
+table{border-collapse:collapse;width:100%;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.07);font-size:13px}
+th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#fafafa;font-weight:600;position:sticky;top:0}
+tr:last-child td{border-bottom:none}
+.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:600;white-space:nowrap}
+.t-p0{background:#ffebee;color:var(--red)}
+.t-p1{background:#fff3e0;color:var(--orange)}
+.t-p2{background:#e3f2fd;color:var(--blue)}
+.t-new{background:#f3e5f5;color:var(--purple)}
+.t-ok{background:#e8f5e9;color:var(--green)}
+.t-gray{background:#f1f3f4;color:#666}
+.note{background:#fff8e1;border-left:4px solid #ffb300;padding:12px 16px;border-radius:6px;font-size:13px;margin:14px 0}
+.warn{background:#ffebee;border-left:4px solid var(--red);padding:12px 16px;border-radius:6px;font-size:13px;margin:14px 0}
+.mod{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.mod .card{margin:0;border-top:4px solid var(--blue)}
+.mod .card h4{margin:0 0 8px;font-size:15px;color:var(--blue)}
+.mod .card p{font-size:13px;margin:5px 0;color:#444}
+code{background:#f1f3f4;padding:1px 5px;border-radius:4px;font-size:12px;color:#c62828}
+ul{margin:6px 0;padding-left:22px}li{margin:3px 0}
+.foot{color:#999;font-size:12px;text-align:center;margin-top:40px}
+.legend{font-size:12px;color:#666;margin:8px 0 16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>博主「互相学习岂不快哉」全量作品方法论解析与工作台价值评估</h1>
+<div class="sub">解析对象：29 条下载作品中，剔除 1 条已下架 + 7 条他人推荐流内容后，<b>20 条本博主作品</b> · 解析日期 2026-12-20 · 工作台基线：量化舵·五维择时</div>
+
+<div class="stats">
+<div class="stat"><b>20</b><span>本博主作品</span></div>
+<div class="stat"><b>11</b><span>图文笔记</span></div>
+<div class="stat"><b>9</b><span>视频</span></div>
+<div class="stat"><b>6</b><span>方法论模块</span></div>
+<div class="stat"><b>3</b><span>P0 高价值项</span></div>
+<div class="stat"><b>0</b><span>需替换核心</span></div>
+</div>
+
+<div class="note">
+<b>样本清洗说明：</b>下载的 29 条中，<b>21–27 号</b>经作者核实为 7 位不同作者（知芸、墨汐、民间故事、儿歌满满、小石、郭敬音乐、小主配齐）的推荐流内容，与本博主无关；<b>20 号</b>已下架不可访问。二者均已排除，正式解析范围为 <b>01–19（除20）+ 28–29 共 20 条</b>。
+</div>
+
+<h2>一、核心结论</h2>
+<div class="card">
+<p><b>这套内容对工作台是「方法论增量」，不是「核心择时替换」。</b>博主的体系与工作台五维择时（期权PCR / 期权skew / 期货持仓比 / 期货基差 / 主力资金流）处于<b>不同层次</b>：工作台偏衍生品与量化择时信号，博主偏<b>市场内部结构、情绪状态、资金实证、价格结构、事件叙事</b>——恰好补上工作台缺失的「主观交易结构层」。</p>
+<ul>
+<li><b>直接重合的只有 1 维</b>：主力资金流（正向）——且博主提供了行业/概念两级细化与「真主线 vs 虚火」的可编码规则，是对现有维度的显著增强。</li>
+<li><b>部分重合</b>：期权PCR、IF基差、席位净空——01 号参数图解给出了更细的口径（PCR 成交/持仓双算、席位净空分多空两侧、ATM IV 看变化率），可增强现有维度但数据源需对齐。</li>
+<li><b>全新可纳入</b>：市场宽度/情绪（R/TRIN/Vr）、情绪状态机五态、威科夫价格结构、早报信号三态机、动量综合分选基层、Gate 一票否决层——这 6 类工作台目前都没有。</li>
+<li><b>关键提醒</b>：多数核心口径（情绪温度、技术分、signal 分、情绪状态机的「≥2日切换」量化定义）<b>未公开</b>，无法完整复现；只能取「规则明确、可验证」的部分，经工作台 CSCV/PBO + 样本外审计后再决定是否纳入。</li>
+</ul>
+</div>
+
+<h2>二、方法论体系地图（6 大模块）</h2>
+<div class="mod">
+
+<div class="card"><h4>① 市场内部结构「体温计」</h4>
+<p><b>来源</b>：01 参数图解 + 04/08/12/16 状态日报</p>
+<p><code>R=涨家数/跌家数</code> 标尺 &lt;0.6空头 / 0.8~1.5均衡 / &gt;1.5改善</p>
+<p><code>TRIN=(涨跌家数比)/(涨跌成交额比)</code> &gt;1.5恐慌 / &lt;0.8承接</p>
+<p><code>Vr=今日额/前5日均额</code> 反弹&gt;1.2健康</p>
+<p><b>核心规则</b>：R 极端但 TRIN 不极端 = 缩量普跌（阴跌），非恐慌放量——避免宽度极差时误判触发切换。</p>
+<p><span class="tag t-ok">明确可复现</span></p></div>
+
+<div class="card"><h4>② 衍生品情绪（与工作台重合）</h4>
+<p><b>来源</b>：01 参数图解</p>
+<p><code>PCR</code> 成交量/持仓量各算一个，&gt;0.8恐慌 / &lt;0.4亢奋</p>
+<p><code>ATM IV</code> 看变化率甚于绝对值，急升先于现货见顶底</p>
+<p><code>IF基差=期货−现货</code> 贴水连续收窄=防守撤退</p>
+<p><code>席位净空=持卖−持买</code> 须分多空两侧增减</p>
+<p><b>价值</b>：口径比工作台更细，可增强 PCR/基差/持仓比三维。</p>
+<p><span class="tag t-ok">明确可复现</span></p></div>
+
+<div class="card"><h4>③ 情绪状态机（全新）</h4>
+<p><b>来源</b>：07/11/15/19 野人日报 + 02/03/29 温度打分</p>
+<p>五态打分：<b>冰点 / 退潮 / 分歧 / 修复 / 过热</b>，各有量化阈值</p>
+<p>如：修复命中 = 涨停≥80 & 跌停≤10 & 收复MA20 & 额比&gt;1；修复=唯一可持有态</p>
+<p>周报层情绪温度 0–100（48温和 / 61炎热）</p>
+<p><b>价值</b>：可作第六维情绪状态，或 risk_management 的风险开关。</p>
+<p><span class="tag t-p1">部分可复现</span></p></div>
+
+<div class="card"><h4>④ 威科夫价格结构（全新）</h4>
+<p><b>来源</b>：05/09/13/17 盘后复盘</p>
+<p>结构链：<code>Spring 3455 → SOS → LPS → UTAD → SecondaryTest → Markdown</code></p>
+<p>配合固定点位阈值（压力 3674/3685；支撑 3600/3628/3578/3455）</p>
+<p><b>价值</b>：工作台完全没有的「趋势结构层」，可作仓位择时的价格确认。</p>
+<p><span class="tag t-p1">部分可复现</span></p></div>
+
+<div class="card"><h4>⑤ 早报信号三态机（全新）</h4>
+<p><b>来源</b>：05/09/13 跨日拼出 + 06/10/14/18/28 早盘速览</p>
+<p><b>顺信号</b>：信号分与资金单调同向→正向使用</p>
+<p><b>逆信号</b>：情绪退潮日→低信号高资金=抗跌核心，反向使用</p>
+<p><b>弃用</b>：信号分极差&lt;25分→无明显分化，弃用而非反向</p>
+<p>另有「高信号留 1 日发酵窗口」防过早否定</p>
+<p><span class="tag t-p1">部分可复现</span></p></div>
+
+<div class="card"><h4>⑥ 截面选基 + Gate 风控（全新）</h4>
+<p><b>来源</b>：03/29 ETF周报 + 06/10/14/18/28 早盘</p>
+<p>动量综合分 <code>=当周×0.3 + 4周动量×0.45 + 技术分×0.25</code></p>
+<p>轮动四象限 RS Ratio×RS Momentum，顺时针循环</p>
+<p><b>Gate 一票否决</b>：负面公告 + 涨幅≥8.5%过热即剔除；开盘三档纪律</p>
+<p><b>价值</b>：补工作台「选哪种资产」的选基层 + 风控执行层。</p>
+<p><span class="tag t-p1">部分可复现</span></p></div>
+
+</div>
+
+<h2>三、逐条解析速查表（20 条）</h2>
+<div class="legend">
+<span class="tag t-new">全新</span> 工作台无同类 ·
+<span class="tag t-ok">重合</span> 与现有维度重合 ·
+<span class="tag t-p0">P0</span> 高价值优先落地 ·
+<span class="tag t-p1">P1</span> 验证后纳入 ·
+<span class="tag t-p2">P2</span> 先观察
+</div>
+<table>
+<tr><th>编号</th><th>作品</th><th>类型</th><th>核心方法论</th><th>可复现性</th><th>工作台关系</th><th>优先级</th></tr>
+<tr><td>01</td><td>布鲁斯参数图解</td><td>图文</td><td>10 参数体系：R/TRIN/Vr/涨跌停/晋级率/PCR/ATM IV/IF基差/席位净空/两融/跨市场</td><td>明确</td><td><span class="tag t-ok">重合+强增强</span> PCR/基差/持仓比细化 + 新增宽度维</td><td><span class="tag t-p0">P0</span></td></tr>
+<tr><td>04</td><td>阿姆仕宽广度 12-11</td><td>图文</td><td>状态判定 + R/TRIN背离 + 同向≥2日切换</td><td>部分</td><td>增强：最小持续期约束</td><td><span class="tag t-p1">P1</span></td></tr>
+<tr><td>05</td><td>盘后复盘 12-11</td><td>视频</td><td>威科夫UTAD + 资金一日翻空 + 信号极差&lt;25弃用</td><td>明确</td><td><span class="tag t-ok">重合</span> 资金流细化 + 新信号过滤</td><td><span class="tag t-p0">P0</span></td></tr>
+<tr><td>06</td><td>早盘速览 12-11</td><td>视频</td><td>八主题映射 + 实测优先于脚本分 + Gate + 开盘三档 + 双源自检</td><td>明确</td><td><span class="tag t-new">全新</span> 跨市场映射层</td><td><span class="tag t-p1">P1</span></td></tr>
+<tr><td>07</td><td>野人日报 12-10</td><td>图文</td><td>五态情绪打分 + 修复命中4条 + 观点数据验证</td><td>部分</td><td><span class="tag t-new">全新</span> 情绪状态机</td><td><span class="tag t-p1">P1</span></td></tr>
+<tr><td>08</td><td>阿姆仕宽广度 12-10</td><td>图文</td><td>上涨集中型背离 + 两融转负vs主力回补</td><td>部分</td><td>增强：维间交叉验证</td><td><span class="tag t-p2">P2</span></td></tr>
+<tr><td>09</td><td>盘后复盘 12-10</td><td>视频</td><td>SOS二次确认 + 资金硬度排序 + 信号滞后1日发酵</td><td>明确</td><td><span class="tag t-ok">重合</span> 资金流 + 参数冷却期</td><td><span class="tag t-p0">P0</span></td></tr>
+<tr><td>10</td><td>早盘速览 12-10</td><td>视频</td><td>算力登顶测颠信号分 + 实测均值排序 + Gate Watch</td><td>明确</td><td><span class="tag t-new">全新</span> 映射+自检机制</td><td><span class="tag t-p2">P2</span></td></tr>
+<tr><td>11</td><td>野人日报 12-09</td><td>图文</td><td>五态打分 + 冰点/退潮阈值 + 观点验证</td><td>部分</td><td><span class="tag t-new">全新</span> 情绪状态机</td><td><span class="tag t-p1">P1</span></td></tr>
+<tr><td>12</td><td>阿姆仕宽广度 12-09</td><td>图文</td><td>R极端TRIN不极端实战范例 + 防守判定</td><td>部分</td><td>增强：联合判读正反样本</td><td><span class="tag t-p0">P0</span></td></tr>
+<tr><td>13</td><td>盘后复盘 12-09</td><td>视频</td><td>SecondaryTest + 抗跌吸筹 + 退潮日反向用信号</td><td>明确</td><td><span class="tag t-ok">重合</span> 资金背离买点 + 元规则</td><td><span class="tag t-p0">P0</span></td></tr>
+<tr><td>14</td><td>早盘速览 12-09</td><td>视频</td><td>滞后修正表 + 最佳可得口径 + Gate</td><td>部分</td><td>全新：数据时效分级</td><td><span class="tag t-p2">P2</span></td></tr>
+<tr><td>15</td><td>野人日报 12-08</td><td>图文</td><td>修复3/4唯一可持有态 + 缩量反弹不加仓</td><td>部分</td><td><span class="tag t-new">全新</span> 情绪→仓位门控</td><td><span class="tag t-p1">P1</span></td></tr>
+<tr><td>16</td><td>阿姆仕宽广度 12-08</td><td>图文</td><td>上涨集中型质量存疑 + 主力3日回补轨迹</td><td>部分</td><td>增强：信号质量过滤</td><td><span class="tag t-p2">P2</span></td></tr>
+<tr><td>17</td><td>盘后复盘 12-08</td><td>视频</td><td>LPS + 三方共振 + 题材集中度 + 双口径广度校验</td><td>明确</td><td><span class="tag t-ok">重合</span> 资金三重确认</td><td><span class="tag t-p1">P1</span></td></tr>
+<tr><td>18</td><td>早盘速览 12-08</td><td>视频</td><td>机械锚观察区间×0.95 + 背离陷阱识别</td><td>部分</td><td>增强：入场区间模板</td><td><span class="tag t-p2">P2</span></td></tr>
+<tr><td>19</td><td>黄金专题+野人 12-07</td><td>图文</td><td>黄金档位尺（价位+距现价%+动作映射）+ 跨资产</td><td>部分</td><td><span class="tag t-new">全新</span> 第三类资产仓位模板</td><td><span class="tag t-p2">P2</span></td></tr>
+<tr><td>28</td><td>早盘速览 12-18</td><td>视频</td><td>八主题全线收正 + Outperform档 + Gate三态 + 开盘三档</td><td>明确</td><td><span class="tag t-new">全新</span> 最完整信号系统基准</td><td><span class="tag t-p1">P1</span></td></tr>
+<tr><td>29</td><td>周度复盘ETF 12-18</td><td>视频</td><td>情绪温度48 + 风格对比 + 动量综合分 + 四象限轮动</td><td>部分</td><td><span class="tag t-ok">重合+增强</span> 小盘↔红利低波切换</td><td><span class="tag t-p1">P1</span></td></tr>
+<tr><td>03</td><td>周度复盘ETF 12-12</td><td>视频</td><td>同29模板：温度61 + 动量综合分 + 四象限顺时针</td><td>部分</td><td>验证：模板跨周稳定</td><td><span class="tag t-p1">P1</span></td></tr>
+<tr><td>02</td><td>周报 12-13</td><td>视频</td><td>AI融资五环检查 + 两栏剧本 + 变量分层 + 三镜头复盘</td><td>部分</td><td><span class="tag t-new">全新</span> 事件叙事过滤层</td><td><span class="tag t-p2">P2</span></td></tr>
+</table>
+
+<h2>四、对工作台的价值评估与落地建议</h2>
+
+<h3><span class="tag t-p0">P0 · 高价值，规则明确可直接落地</span></h3>
+<div class="card">
+<ul>
+<li><b>① 市场宽度/情绪第六维（01 + 04/08/12/16）</b>：R、TRIN、Vr、涨跌停晋级率数据全部可由 AkShare/通达信公开获取。先建独立的「宽度状态」子模块，作为布林带切换信号的<b>确认层</b>——核心是写入「R 极端但 TRIN 不极端=缩量普跌」的联合判读，避免在宽度极差时误触发切换。</li>
+<li><b>② 早报信号三态机（05/09/13）</b>：顺信号→逆信号→弃用，是一条明确的<b>信号有效性过滤规则</b>，可直接接入 parameter_monitor.py。用「信号分与主力资金流向的秩相关性」机械判定三态，配合「极差&lt;25 弃用」「高信号留 1 日发酵窗口」两个参数。</li>
+<li><b>③ 主力资金流维度增强（05/09/13/17）</b>：现有主力资金流（正向）可直接吸收「真主线=涨幅与净额同向、虚火=涨而资金流出、跌但净流入=抗跌吸筹」三条可编码规则，以及行业/概念两级细化。这是与工作台最契合、最易验证的一块。</li>
+</ul>
+</div>
+
+<h3><span class="tag t-p1">P1 · 有价值，但口径需补齐并经审计验证</span></h3>
+<div class="card">
+<ul>
+<li><b>④ 情绪状态机五态（07/11/15/19）</b>：阈值明确（跌停≥20、涨占比&lt;15%、额比&lt;0.85、涨停≥80、MA20），可作为 risk_management.py 的风险开关输入（冰点/退潮态缩紧仓位）。但「≥2日切换」的量化定义缺失，需自建序列并通过 CSCV/PBO 验证。</li>
+<li><b>⑤ 截面选基层：动量综合分 + 四象限轮动（03/29）</b>：公式（0.3/0.45/0.25）与 RS Ratio 基准=100 明确，可作为五维择时判断「仓位」之外的「选哪种资产」补充，直接契合现有「小盘↔红利低波切换」。但「技术分」口径未披露，需自行定义。</li>
+<li><b>⑥ Gate 一票否决层（06/28）</b>：负面公告（减持/立案/质押/诉讼）与涨幅≥8.5%过热剔除——前者可直接对接已有的 <code>announcement-event-risk</code> skill，后者补入 risk_management.py。开盘三档（高开&gt;1%减仓等）作执行层规则。</li>
+<li><b>⑦ 威科夫价格结构（05/09/13/17）</b>：作为趋势结构确认层，但结构位判定（UTAD/SOS/LPS）带主观性，建议先用固定点位阈值做客观化尝试，经样本外检验后再定。</li>
+</ul>
+</div>
+
+<h3><span class="tag t-p2">P2 · 先观察，口径不透明或需新建系统</span></h3>
+<div class="card">
+<ul>
+<li><b>⑧ 情绪温度 0–100（03/29）</b>：与布林带评分同为打分制但口径完全不同，建议并存互证，不替换。</li>
+<li><b>⑨ 八主题跨市场映射（06/10/14/18/28）</b>：全新模块，需美股板块 ETF 数据源 + 自建 scoring 管道，工程量大；且博主自己承认「个股评分历史无正收益证据」，板块方向可信度高于个股名单——先看板块层。</li>
+<li><b>⑩ 黄金档位尺（19）、AI融资五环（02）、题材集中度（17）</b>：跨资产/事件叙事/拥挤度，均属独立小模块，可按需分别观察。</li>
+</ul>
+</div>
+
+<div class="warn">
+<b>⚠️ 三不做：</b>① 不因「博主说有效」就直接纳入——所有新信号必须过工作台的 CSCV/PBO + 样本外审计；② 不追求完整复现其系统——多数核心口径（情绪温度、技术分、signal 分、状态机切换定义）未公开，强行猜口径会引入伪信号；③ 不替换现有五维核心——这些内容是补充结构层，现有五维择时仍是主决策框架。
+</div>
+
+<h2>五、建议落地路线图</h2>
+<div class="card">
+<ul>
+<li><b>第 1 步（数据与规则层）</b>：建宽度子模块（R/TRIN/Vr/晋级率），把「真主线/虚火/抗跌吸筹」三条规则写进现有主力资金流维度——这两块数据现成、口径明确。</li>
+<li><b>第 2 步（监控层）</b>：把「信号三态机 + 极差&lt;25 弃用 + 1日发酵窗口 + R-TRIN 联合判读 + ATM IV 变化率」写进 parameter_monitor.py 与 risk_management.py。</li>
+<li><b>第 3 步（审计层）</b>：对新增的宽度维、情绪状态机做 CSCV/PBO + 样本外检验，未通过则停留在「观察」不进实盘信号。</li>
+<li><b>第 4 步（选基层，可选）</b>：若第 1–3 步稳定，再引入动量综合分 + 四象限轮动做 ETF 选择，与「小盘↔红利低波切换」联动。</li>
+</ul>
+</div>
+
+<div class="foot">资料来源：抖音博主「互相学习岂不快哉」20 条公开作品（OCR 解析）· 仅作方法论学习与投研整理，不构成投资建议，内容版权归原作者所有</div>
+
+</div>
+</body>
+</html>
