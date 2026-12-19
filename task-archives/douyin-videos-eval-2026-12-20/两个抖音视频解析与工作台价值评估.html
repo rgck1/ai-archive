@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>两个抖音视频解析与工作台价值评估</title>
+<style>
+  :root{
+    --bg:#0b0f14; --card:#151c24; --card2:#1b2430; --line:#2a3543;
+    --txt:#e6edf3; --sub:#9aa7b4; --red:#f6465d; --green:#2ebd85;
+    --yellow:#f0b90b; --blue:#4a9eff; --purple:#a78bfa;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.7;padding:32px 20px}
+  .wrap{max-width:1100px;margin:0 auto}
+  h1{font-size:28px;margin-bottom:6px;letter-spacing:.5px}
+  .meta-top{color:var(--sub);font-size:13px;margin-bottom:28px}
+  h2{font-size:20px;margin:38px 0 16px;padding-left:12px;border-left:4px solid var(--yellow)}
+  h3{font-size:16px;margin:22px 0 12px;color:var(--blue)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px}
+  .verdict{background:linear-gradient(135deg,#1b2430,#151c24);border:1px solid var(--yellow);border-left:5px solid var(--yellow)}
+  .verdict .big{font-size:22px;font-weight:700;color:var(--yellow);margin-bottom:10px}
+  .vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+  .vbox{background:var(--card2);border-radius:8px;padding:14px}
+  .vbox .n{font-size:22px;font-weight:700}
+  .vbox .l{font-size:12px;color:var(--sub);margin-top:4px}
+  .videos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:760px){.videos{grid-template-columns:1fr}}
+  .vtag{display:inline-block;font-size:11px;padding:2px 9px;border-radius:20px;background:#2a3543;color:var(--sub);margin-right:6px}
+  .vtitle{font-size:17px;font-weight:700;margin:8px 0}
+  .vdesc{font-size:13px;color:var(--sub)}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0}
+  th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--yellow);font-weight:600;font-size:12px;background:var(--card2)}
+  tr:hover td{background:#1a222c}
+  .up{color:var(--red);font-weight:600}
+  .down{color:var(--green);font-weight:600}
+  .tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:5px;font-weight:600}
+  .t-p0{background:#3a1c22;color:var(--red)}
+  .t-p1{background:#3a3010;color:var(--yellow)}
+  .t-p2{background:#152a3a;color:var(--blue)}
+  .t-hi{background:#143026;color:var(--green)}
+  .t-md{background:#3a3010;color:var(--yellow)}
+  .t-lo{background:#2a3543;color:var(--sub)}
+  ul{margin:8px 0 8px 20px}
+  li{margin:5px 0;font-size:14px}
+  .note{font-size:12px;color:var(--sub);margin-top:10px;padding:10px 12px;background:#111820;border-radius:6px;border-left:3px solid var(--purple)}
+  .formula{font-family:Consolas,Monaco,monospace;background:#111820;padding:10px 14px;border-radius:6px;color:var(--yellow);font-size:13px;margin:8px 0;border:1px solid var(--line)}
+  .foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--sub)}
+  .kv{font-size:13px;color:var(--sub)}
+  .kv b{color:var(--txt)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>两个抖音视频内容解析 · 工作台价值评估</h1>
+  <div class="meta-top">解析时间 2026-12-20　|　作者：互相学习岂不快哉（与"量化舵·五维择时"同一作者）　|　信息载体：画面字幕+图表（非口播，口播仅水印"字幕by索兰娅"）</div>
+
+  <div class="card verdict">
+    <div class="big">结论：有帮助，但属"方法论增量"而非"核心择时替换"</div>
+    <div>两条视频是同一作者<b>另外两套并行体系</b>——视频①是「八主题信号 + Gate风控」的早盘系统，视频②是「ETF动量轮动 + 情绪温度」的周度系统。与现有五维择时工作台（期权PCR/偏度/期货持仓/基差/主力资金，小盘↔红利低波切换）不是同一策略，但有三处可直接落地：<b>①Gate负面事件+过热过滤</b>补进现有风控；<b>②大盘/价值风格对比</b>作第六维验证信号；<b>③动量综合分公式</b>作ETF选择因子。</div>
+    <div class="vgrid">
+      <div class="vbox"><div class="n" style="color:var(--green)">3 处</div><div class="l">可直接落地（P0/P1）</div></div>
+      <div class="vbox"><div class="n" style="color:var(--yellow)">4 处</div><div class="l">方法论借鉴（P2）</div></div>
+      <div class="vbox"><div class="n" style="color:var(--blue)">113 项</div><div class="l">视频①数据管道自检规模</div></div>
+      <div class="vbox"><div class="n" style="color:var(--purple)">57+8</div><div class="l">视频②扫描ETF池规模</div></div>
+    </div>
+  </div>
+
+  <h2>一、视频元信息</h2>
+  <div class="videos">
+    <div class="card">
+      <span class="vtag">视频①</span><span class="vtag">早盘系统</span>
+      <div class="vtitle">20261218 早盘速览</div>
+      <div class="vdesc">
+        发布：2026-12-18 08:19　|　时长 30s　|　点赞 4<br>
+        话题：股民日常记录 / 每日股市数据 / 股票投资干货 / 股市复盘 / 股市热点分析<br>
+        链接：<a href="https://v.douyin.com/29aAgl2Kq_A/" style="color:var(--blue)">v.douyin.com/29aAgl2Kq_A/</a>
+      </div>
+    </div>
+    <div class="card">
+      <span class="vtag">视频②</span><span class="vtag">周度系统</span>
+      <div class="vtitle">周度复盘 ETF</div>
+      <div class="vdesc">
+        发布：2026-12-19 18:38　|　时长 21s　|　点赞 13 / 收藏 2<br>
+        话题：股票行情分享 / 场内ETF / 股市复盘 / 股市日常观察<br>
+        链接：<a href="https://v.douyin.com/kjfbiCCgXn0/" style="color:var(--blue)">v.douyin.com/kjfbiCCgXn0/</a>
+      </div>
+    </div>
+  </div>
+
+  <h2>二、视频①内容：八主题信号系统 + Gate风控</h2>
+
+  <div class="card">
+    <h3>MAP 01 · 隔夜复盘（2026-12-17 收盘）</h3>
+    <div>指数全景：道指 <span class="up">+2.21%</span>（48973.79）· 纳指 <span class="up">+4.14%</span>（24420.18）· 标普 <span class="up">+3.19%</span>（7196.60）——科技股带领的系统性大涨。</div>
+    <div>AI算力链核心驱动：英伟达 <span class="up">+11.75%</span> · AMD <span class="up">+11.60%</span> · 博通 <span class="up">+7.87%</span> · 美光 <span class="up">+7.24%</span>，四只精确核验一致，主题加权均值 <span class="up">+9.41%</span>。</div>
+    <div style="margin-top:8px">时间错位：A股昨日芯片链按兵不动（上证 <span class="down">-0.17%</span>、创业板 <span class="up">+0.31%</span>、半导体ETF <span class="down">-0.25%</span>、科创芯片 <span class="down">-0.33%</span>），但通信ETF <span class="up">+1.66%</span>、金融科技ETF <span class="up">+0.72%</span>已抢跑 → 落差不等于映射空间。</div>
+  </div>
+
+  <div class="card">
+    <h3>RANK 02 · 八主题信号总览（美股加权均值 · signal 0-100）</h3>
+    <table>
+      <tr><th>板块</th><th>实测均值</th><th>信号分</th><th>广度</th><th>方向</th></tr>
+      <tr><td>AI算力 / 半导体 / 光模块</td><td class="up">+9.41%</td><td>100.0</td><td>0.81</td><td>最强</td></tr>
+      <tr><td>券商 / 金融科技 / 数字金融</td><td class="up">+5.17%</td><td>100.0</td><td>1.03</td><td>并列满分</td></tr>
+      <tr><td>机器人 / 工业自动化</td><td class="up">+3.34%</td><td>91.2</td><td>1.11</td><td>次强</td></tr>
+      <tr><td>有色 / 能源 / 黄金</td><td class="up">+3.09%</td><td>87.7</td><td>0.99</td><td>强</td></tr>
+      <tr><td>新能源车 / 锂电 / 储能</td><td class="up">+2.62%</td><td>82.6</td><td>0.90</td><td>中性偏多</td></tr>
+      <tr><td>航空航天 / 军工</td><td class="up">+1.76%</td><td>74.8</td><td>0.89</td><td>中性偏多</td></tr>
+      <tr><td>创新药 / 医疗器械 / CXO</td><td class="up">+1.83%</td><td>74.4</td><td>0.80</td><td>中性偏多</td></tr>
+      <tr><td>消费 / 跨境电商 / 旅游</td><td class="up">+0.89%</td><td>64.9</td><td>0.69</td><td>最弱（仍收正）</td></tr>
+    </table>
+    <div class="note">8/8 全部收正（上期 5涨3跌）；signal 满分 ≠ 追高——"怎么接"比"接不接"更重要。广度(breadth)=成分股全涨比例，用于区分弹性(AI算力+9.41%)与确定性(券商广度1.03)。</div>
+  </div>
+
+  <div class="card">
+    <h3>ALERT 05 · Gate 风控剔除规则（最值得借鉴）</h3>
+    <div class="formula">硬规则：出现 减持/处罚/立案/业绩暴雷 等负面公告 → 即使排名靠前也降级；当日涨幅 ≥ 8.5% → 过热标的不追</div>
+    <table>
+      <tr><th>名称</th><th>板块</th><th>综合分</th><th>涨跌</th><th>剔除原因</th></tr>
+      <tr><td>洛阳钼业</td><td>有色</td><td>70.9</td><td class="up">+0.81%</td><td>负面新闻·减持</td></tr>
+      <tr><td>江西铜业</td><td>有色</td><td>69.7</td><td class="up">+0.95%</td><td>负面新闻·风险</td></tr>
+      <tr><td>宁德时代</td><td>新能源车</td><td>62.8</td><td class="up">+0.28%</td><td>负面新闻·下滑</td></tr>
+      <tr><td>赣锋锂业 / 阳光电源</td><td>新能源车</td><td>60.3 / 58.3</td><td>—</td><td>负面新闻·质押</td></tr>
+      <tr><td>鸣志电器</td><td>机器人</td><td>57.0</td><td class="up">+10.01%</td><td>当日涨幅≥8.5% 过热</td></tr>
+    </table>
+    <div class="note">"Gate 规则面前不看险"——这是一个独立于打分排序的<b>一票否决层</b>。Pass 58 / Watch 8 / Block 0。</div>
+  </div>
+
+  <div class="card">
+    <h3>TOP5 07 · 候选精选（观察名单，非下单推荐）</h3>
+    <div>沪电股份 75.3(PCB) · 中际旭创 74.3(光模块) · 兆易创新 73.9(存储) · 紫金矿业 72.7(有色) · 工业富联 72.6(代工) —— 全部 Outperform/Pass，四只来自AI算力。入选阈值：综合分 ≥ 68 且 Conviction ≥ 62。</div>
+    <h3>CHECK 01 · 数据管道自检（工程方法）</h3>
+    <div class="kv">官方源缺报 → 自建管道当日重算（65秒完成）+ 双源核验：A股/ETF日线 <b>95/95</b>、美股快照 <b>53/53</b>、美股日K <b>53/53</b>、个股新闻 <b>66/66</b>；新浪快照 × 腾讯日K 交叉核验 <b>6/6</b> 一致；独立抽查 <b>34/34</b> 零偏差。发现3只ETF复权口径问题改用原始未复权快照修正。</div>
+    <div class="note">开盘纪律三档：高开 &gt;1% 减仓窗口不追 · 低开 ≤1% 半小时不回补=承接尚可 · 低开 &gt;2% 全线转观察。</div>
+  </div>
+
+  <h2>三、视频②内容：ETF 动量轮动系统</h2>
+
+  <div class="card">
+    <h3>情绪温度 + 风格 clock</h3>
+    <div>市场情绪温度 <b style="color:var(--yellow);font-size:18px">48/100</b>（温和复苏区，↓）。本周上涨 25 / 下跌 32，中位数 <span class="down">-0.23%</span>；最强标普生物 <span class="up">+4.6%</span>，最弱标普油气 <span class="down">-3.6%</span>。</div>
+    <table style="margin-top:12px">
+      <tr><th>风格对比</th><th>本周涨跌</th><th>结论</th></tr>
+      <tr><td>大盘（沪深300）vs 小盘（中证1000）</td><td><span class="up">+0.27%</span> vs <span class="down">-0.12%</span></td><td>大盘占优·权重领跑</td></tr>
+      <tr><td>价值（红利）vs 成长（创业板）</td><td><span class="up">+1.11%</span> vs <span class="up">+0.60%</span></td><td>价值占优·避险特征</td></tr>
+    </table>
+    <div class="kv" style="margin-top:8px">核心宽基周线状态：上证50 整理 · 沪深300 整理 · 中证500 <b>多头</b> · 中证1000 整理 · 创业板 <b>空头</b> · 科创50 整理 · 红利ETF 整理 · 创业板50 <b>空头</b>。</div>
+  </div>
+
+  <div class="card">
+    <h3>动量综合分公式（明确量化口径）</h3>
+    <div class="formula">综合分 = 当周收益 × 0.3 + 4周动量 × 0.45 + 技术分 × 0.25</div>
+    <div class="kv">TOP3：通信5G（+4.23% / 4周+15.7% / 放量1.0x / 多头）、机器人（+1.86% / +14.8% / 1.1x / 多头）、标普生物（+4.62% / +12.9% / 0.8x / 多头）。共扫描 57 只行业主题 + 8 只宽基。</div>
+  </div>
+
+  <div class="card">
+    <h3>板块轮动四象限（RS Ratio × RS Momentum）</h3>
+    <div class="kv">横轴 RS Ratio 相对强弱（基准100），纵轴 RS Momentum 动能斜率；轮动规律：出清滞后 → 拐点改善 → 领先加速 → 弱化警示。</div>
+    <table style="margin-top:10px">
+      <tr><th>象限</th><th>含义</th><th>代表 ETF</th></tr>
+      <tr><td style="color:var(--green)">拐点改善区</td><td>超跌反弹·左侧筑底成熟</td><td>化工ETF +0.8% · 中证2000 +0.8% · 有色金属 +1.2% · 恒生科技 +0.0%</td></tr>
+      <tr><td style="color:var(--red)">领先加速度区</td><td>主升浪·动能加速度高</td><td>煤炭能源 +3.3% · 汽车ETF +2.4% · 机器人 +1.9% · 建材ETF -1.9%</td></tr>
+      <tr><td style="color:var(--sub)">出清滞后期</td><td>相对弱势·资金持续流出</td><td>新能源光伏 -0.1% · 人工智能 +1.9% · 通信5G +4.2% · 消费电子 +1.9%</td></tr>
+      <tr><td style="color:var(--yellow)">弱化警示区</td><td>高位滞涨·动能转弱</td><td>纳指科技 +3.5% · 传媒ETF -3.4% · 电力ETF -0.7% · 证券金融 -1.0%</td></tr>
+    </table>
+    <div class="note">机会与异动雷达：量化异动（钢铁ETF放量1.5x、消费ETF1.4x）；潜在机会（家电/消费/食品饮料"黄金二买"+右侧延续）；风险提示（恒生科技/白银LOF/生物医药"破位整理·均线破位防守"）。技术防守三态：冲高受阻 / 空头压制 / 破位防守（跌破MA20生命线）。</div>
+  </div>
+
+  <h2>四、对现有工作台的价值评估（逐条对照）</h2>
+  <div class="card">
+    <table>
+      <tr><th style="width:20%">视频要素</th><th style="width:26%">现有工作台对应</th><th style="width:12%">增量价值</th><th style="width:12%">落地难度</th><th>说明</th></tr>
+      <tr>
+        <td><b>Gate 风控剔除</b>（视频①）</td>
+        <td>现有 risk_management.py：动态止损/仓位管理/连续亏损控制，<b>无负面事件过滤</b></td>
+        <td><span class="tag t-hi">高</span></td>
+        <td><span class="tag t-p0">低·P0</span></td>
+        <td>补一层"负面公告（减持/处罚/立案/暴雷）+涨幅≥8.5%过热"的一票否决。工作台已有 announcement-event-risk 能力可直接接入。</td>
+      </tr>
+      <tr>
+        <td><b>大盘/价值风格对比</b>（视频②）</td>
+        <td>现策略正是"小盘 ↔ 红利低波"整仓切换，缺独立的风格确认信号</td>
+        <td><span class="tag t-hi">高</span></td>
+        <td><span class="tag t-p1">中·P1</span></td>
+        <td>沪深300 vs 中证1000、红利 vs 创业板相对强弱 + 宽基周线状态（多头/整理/空头），可作第六维验证或仓位确认，直接契合现有切换逻辑。</td>
+      </tr>
+      <tr>
+        <td><b>动量综合分公式</b>（视频②）</td>
+        <td>现有布林带打分用于择时，无个股/ETF层面的动量排序</td>
+        <td><span class="tag t-hi">高</span></td>
+        <td><span class="tag t-p1">中·P1</span></td>
+        <td>公式明确可复现：当周×0.3+4周动量×0.45+技术分×0.25。可作为ETF选择因子，但需把现有"二选一"框架扩展到多标的池。</td>
+      </tr>
+      <tr>
+        <td><b>情绪温度 48/100</b>（视频②）</td>
+        <td>五维中主力资金覆盖度弱（signal_days仅78）、无情绪类指标</td>
+        <td><span class="tag t-md">中</span></td>
+        <td><span class="tag t-p2">高·P2</span></td>
+        <td>类似恐慌/情绪择时指标，可辅助仓位，但<b>计算口径未给出</b>（只给结果），需自行定义才能用。</td>
+      </tr>
+      <tr>
+        <td><b>板块轮动四象限</b>（视频②）</td>
+        <td>现策略不涉多主题轮动（仅二选一整仓）</td>
+        <td><span class="tag t-md">中</span></td>
+        <td><span class="tag t-p2">高·P2</span></td>
+        <td>RS Ratio×RS Momentum 框架有价值，但需扩展工作台为多主题轮动系统才能落地，属新项目级别。</td>
+      </tr>
+      <tr>
+        <td><b>数据管道自检/双源核验</b>（视频①）</td>
+        <td>工作台已有数据清洗 + AkShare/腾讯双源交叉验证经验</td>
+        <td><span class="tag t-lo">低</span></td>
+        <td><span class="tag t-p2">已有</span></td>
+        <td>方法论一致（覆盖度自检、复权口径修正、独立抽查），属已有能力，无新增量，可作质量清单参考。</td>
+      </tr>
+      <tr>
+        <td><b>数据快照本身</b></td>
+        <td>工作台回测区间 2024-01 ~ 2026-12</td>
+        <td><span class="tag t-lo">低</span></td>
+        <td><span class="tag t-p2">受限</span></td>
+        <td>视频给的是 12-18/12-19 单日/单周截面，可作样本外验证参考点，但无法直接入回测。</td>
+      </tr>
+    </table>
+  </div>
+
+  <h2>五、落地建议（按优先级）</h2>
+  <div class="card">
+    <ul>
+      <li><span class="tag t-p0">P0</span> <b>Gate 一票否决层</b>：在 risk_management.py 增加"负面公告 + 涨幅≥8.5%过热"过滤，复用已有 announcement-event-risk 能力。改动小、与现有风控互补、不涉及策略重构。</li>
+      <li><span class="tag t-p1">P1</span> <b>风格确认信号</b>：把"沪深300 vs 中证1000 相对强弱 + 红利 vs 创业板 + 宽基周线状态"做成第六维打分，与现有五维合成，用于验证小盘/红利低波切换方向（本期数据指向价值/红利，与现持仓逻辑一致）。</li>
+      <li><span class="tag t-p1">P1</span> <b>动量综合分因子</b>：按明确公式实现为独立 ETF 打分模块，先在样本内验证是否提升现有夏普（当前 window=15/k=2.6，夏普0.738、样本外年化20.30%），确认增量后再考虑扩展多标的池。</li>
+      <li><span class="tag t-p2">P2</span> <b>方法论观察</b>：情绪温度、四象限轮动框架先记录，不急于实现——口径不透明或需新建系统，等有明确公式/回测证据再评估。</li>
+    </ul>
+    <div class="note"><b>重要提醒</b>：两条视频是截面展示+结果导向，signal 分、情绪温度、技术分、Conviction 等多数口径未完整给出（仅动量综合分公式明确），<b>无法完整复现作者系统</b>。建议只取"规则明确、可验证"的部分（Gate 过滤、风格对比、动量公式），经工作台 CSCV/PBO + 样本外审计后再决定是否纳入，避免重蹈此前"参数敏感/过拟合"的覆辙。</div>
+  </div>
+
+  <div class="foot">
+    数据来源：抖音视频画面字幕逐帧解析（口播轨道仅含水印，信息全在画面）。视频①抓取于 2026-12-18，视频②抓取于 2026-12-19。<br>
+    原始素材：douyin_new/v1_zaopan/、douyin_new/v2_etf/（含 video.mp4、audio.m4a、关键帧、transcript.json）。本报告仅为内容整理与方法论评估，不构成投资建议。
+  </div>
+
+</div>
+</body>
+</html>
