@@ -1,0 +1,258 @@
+{
+  "states": {
+    "冰点": {
+      "confirm_hits": 2,
+      "total": 4,
+      "source": "确认线2/4=常见做法补齐(待审计)",
+      "conditions": [
+        {
+          "name": "跌停家数",
+          "key": "limit_down",
+          "op": ">=",
+          "value": 20,
+          "source": "博主明确口径"
+        },
+        {
+          "name": "上涨占比",
+          "key": "up_ratio",
+          "op": "<",
+          "value": 15,
+          "source": "博主明确口径(12-09/12-07)"
+        },
+        {
+          "name": "上证跌幅",
+          "key": "sh_pct",
+          "op": "<=",
+          "value": -3.0,
+          "source": "博主明确口径(12-07)"
+        },
+        {
+          "name": "创业板跌幅",
+          "key": "cyb_pct",
+          "op": "<=",
+          "value": -3.0,
+          "source": "博主明确口径(12-07)"
+        }
+      ],
+      "risk_level": "high",
+      "position_cap": 0.3
+    },
+    "退潮": {
+      "confirm_hits": 2,
+      "total": 5,
+      "source": "确认线2/5=常见做法补齐(待审计)",
+      "conditions": [
+        {
+          "name": "额比Vr",
+          "key": "vr",
+          "op": "<",
+          "value": 0.85,
+          "source": "博主明确口径(12-09)"
+        },
+        {
+          "name": "上证在MA20下方",
+          "key": "sh_below_ma20",
+          "op": "==",
+          "value": true,
+          "source": "博主明确口径(创业板口径)"
+        },
+        {
+          "name": "创业板在MA20下方",
+          "key": "cyb_below_ma20",
+          "op": "==",
+          "value": true,
+          "source": "博主明确口径(创业板口径)"
+        },
+        {
+          "name": "上涨占比",
+          "key": "up_ratio",
+          "op": "<",
+          "value": 30,
+          "source": "常见做法补齐(待审计)"
+        },
+        {
+          "name": "炸板率",
+          "key": "broken_rate",
+          "op": ">",
+          "value": 30,
+          "source": "常见做法补齐(待审计)"
+        }
+      ],
+      "risk_level": "high",
+      "position_cap": 0.4
+    },
+    "分歧": {
+      "confirm_hits": 2,
+      "total": 4,
+      "source": "确认线2/4=常见做法补齐(待审计)",
+      "conditions": [
+        {
+          "name": "涨停家数区间",
+          "key": "limit_up",
+          "op": "range",
+          "low": 40,
+          "high": 80,
+          "source": "博主明确口径(12-09: 40~80)"
+        },
+        {
+          "name": "上涨占比区间",
+          "key": "up_ratio",
+          "op": "range",
+          "low": 40,
+          "high": 60,
+          "source": "常见做法补齐(待审计)"
+        },
+        {
+          "name": "炸板率区间",
+          "key": "broken_rate",
+          "op": "range",
+          "low": 20,
+          "high": 35,
+          "source": "常见做法补齐(待审计)"
+        },
+        {
+          "name": "1进2晋级率区间",
+          "key": "promo_1to2",
+          "op": "range",
+          "low": 15,
+          "high": 25,
+          "source": "常见做法补齐(待审计)"
+        }
+      ],
+      "risk_level": "medium",
+      "position_cap": 0.7
+    },
+    "修复": {
+      "confirm_hits": 3,
+      "total": 4,
+      "source": "确认线3/4=博主明确口径(12-08: 修复3/4才唯一可持有)",
+      "conditions": [
+        {
+          "name": "涨停家数",
+          "key": "limit_up",
+          "op": ">=",
+          "value": 80,
+          "source": "博主明确口径"
+        },
+        {
+          "name": "跌停家数",
+          "key": "limit_down",
+          "op": "<=",
+          "value": 10,
+          "source": "博主明确口径"
+        },
+        {
+          "name": "上证收复MA20",
+          "key": "sh_below_ma20",
+          "op": "==",
+          "value": false,
+          "source": "博主明确口径"
+        },
+        {
+          "name": "放量(额比Vr)",
+          "key": "vr",
+          "op": ">",
+          "value": 1.0,
+          "source": "博主明确口径(12-10: 额比1.021)"
+        }
+      ],
+      "risk_level": "low",
+      "position_cap": 1.0
+    },
+    "过热": {
+      "confirm_hits": 2,
+      "total": 4,
+      "source": "确认线2/4=常见做法补齐(待审计)",
+      "conditions": [
+        {
+          "name": "上涨占比",
+          "key": "up_ratio",
+          "op": ">",
+          "value": 80,
+          "source": "博主明确口径(12-08: 93%>80%)"
+        },
+        {
+          "name": "涨停家数",
+          "key": "limit_up",
+          "op": ">=",
+          "value": 100,
+          "source": "常见做法补齐(待审计)"
+        },
+        {
+          "name": "额比Vr",
+          "key": "vr",
+          "op": ">",
+          "value": 1.3,
+          "source": "常见做法补齐(待审计)"
+        },
+        {
+          "name": "炸板率",
+          "key": "broken_rate",
+          "op": ">",
+          "value": 30,
+          "source": "常见做法补齐(待审计)"
+        }
+      ],
+      "risk_level": "medium",
+      "position_cap": 0.6
+    }
+  },
+  "switch": {
+    "min_consecutive_days": 2,
+    "source_min_days": "博主明确口径(08/16/19: 切换需≥2日)",
+    "risk_override": true,
+    "source_risk_override": "常见做法补齐(待审计): 风控优先，宁可错杀",
+    "no_state_hold_days": 3,
+    "source_no_state_hold": "常见做法补齐(待审计)"
+  },
+  "auxiliary": {
+    "panic_day": {
+      "desc": "跌停>=20 OR 上涨占比<15% OR 上证/创业板跌幅<=-3%",
+      "conditions": [
+        {
+          "key": "limit_down",
+          "op": ">=",
+          "value": 20
+        },
+        {
+          "key": "up_ratio",
+          "op": "<",
+          "value": 15
+        },
+        {
+          "key": "sh_pct",
+          "op": "<=",
+          "value": -3.0
+        },
+        {
+          "key": "cyb_pct",
+          "op": "<=",
+          "value": -3.0
+        }
+      ],
+      "source": "常见做法补齐(待审计): 原文只说'恐慌日已现'未给阈值"
+    },
+    "volume_confirm_day": {
+      "vr_min": 1.2,
+      "amount_above_ma20": true,
+      "source": "常见做法补齐(待审计): 原文只说'放量确认日未现'未给阈值"
+    },
+    "r_streak": {
+      "r_threshold": 1.5,
+      "days": 3,
+      "source": "常见做法补齐(待审计): 原文'R>1.5 需连升3日'未定义连升"
+    }
+  },
+  "missing_lock": {
+    "min_required_fields": [
+      "limit_up",
+      "limit_down",
+      "up_ratio",
+      "vr",
+      "sh_below_ma20",
+      "cyb_below_ma20"
+    ],
+    "max_missing": 2,
+    "source": "常见做法补齐(待审计): 原文'maxboard/炸板率缺数锁死3条判定'"
+  }
+}
