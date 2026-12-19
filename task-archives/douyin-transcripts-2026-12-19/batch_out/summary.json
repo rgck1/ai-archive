@@ -1,0 +1,687 @@
+{
+  "generated_at": "2026-12-18 22:10:29",
+  "outdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out",
+  "python": "D:\\Software\\venvs\\video-parser\\Scripts\\python.exe",
+  "manifest_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\manifest.json",
+  "items": [
+    {
+      "index": 1,
+      "input": "https://v.douyin.com/SGILdFMZiaw/",
+      "final_url": "https://www.douyin.com/video/7719875340302110015?previous_page=app_code_link",
+      "type": "video",
+      "id": "7719875340302110015",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\01_7719875340302110015",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\01_7719875340302110015\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7719875340302110015",
+        "title": "WorkBuddy｜一个工具每天白拿 5000 积分 WorkBuddy 的自定义模型走 OpenAI 协议，一个 URL 加一个 Key 就能接。\nLoomY 是讯飞旗下的办公 Agent，每天上线送 5000 积分，官方流量包卖 19.9 元。\n我写了个安装包把它们接上，装完自定义模型里多一排 LoomY 前缀，点一下就切。\n不会弄的评论区留「积分」。\n#AI工具  #WorkBuddy  #",
+        "author": "孔不惑AIko",
+        "publish_time": "2026-12-16 20:19:21",
+        "duration_sec": 98,
+        "tags": [
+          "AI工具",
+          "WorkBuddy",
+          "Loomy",
+          "宝藏经验分享计划",
+          "workbuddy积分",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 464,
+          "comment_count": 107,
+          "share_count": 136,
+          "collect_count": 530,
+          "like_count_text": "464"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\01_7719875340302110015\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\01_7719875340302110015\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\01_7719875340302110015\\audio.m4a",
+            "strategy": "playwright-cli"
+          }
+        },
+        "mux": null,
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7719875340302110015",
+      "skipped": false
+    },
+    {
+      "index": 2,
+      "input": "https://v.douyin.com/HTj38r59--Q/",
+      "final_url": "https://www.douyin.com/video/7720550756629122313?previous_page=app_code_link",
+      "type": "video",
+      "id": "7720550756629122313",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\02_7720550756629122313",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\02_7720550756629122313\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7720550756629122313",
+        "title": "【0017】480 万次安装,专门帮你找 Skill 用法就一句话：告诉它你想要什么类型的 Skill，它去查榜单、搜仓库、核验质量，然后把能用的、不能用的都列给你看。",
+        "author": "阿幸软件杂货间",
+        "publish_time": "2026-12-18 16:00:08",
+        "duration_sec": 58,
+        "tags": [
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 4,
+          "comment_count": 0,
+          "share_count": 0,
+          "collect_count": 2,
+          "like_count_text": "4"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\02_7720550756629122313\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\02_7720550756629122313\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\02_7720550756629122313\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\02_7720550756629122313\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\02_7720550756629122313\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\02_7720550756629122313\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7720550756629122313",
+      "skipped": false
+    },
+    {
+      "index": 3,
+      "input": "https://v.douyin.com/byM-UTCpkeM/",
+      "final_url": "https://www.douyin.com/video/7701644482370548907?previous_page=app_code_link",
+      "type": "video",
+      "id": "7701644482370548907",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\03_7701644482370548907",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\03_7701644482370548907\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7701644482370548907",
+        "title": "👉老外用 Rust 写了个 \n😎三维CAD 开源就火了\n👍今日推荐项目：SolidCraft\n纯 Rust 写的开源 3D CAD，拉伸、倒角、开孔、开槽全都能做，还支持 MCP 接入 Claude Code、ChatGPT,AI直接自动建模，GitHub 已 11K star",
+        "author": "开源工具社",
+        "publish_time": "2026-10-28 17:14:02",
+        "duration_sec": 8,
+        "tags": [
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 6938,
+          "comment_count": 252,
+          "share_count": 1111,
+          "collect_count": 6998,
+          "like_count_text": "6938"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\03_7701644482370548907\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\03_7701644482370548907\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\03_7701644482370548907\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\03_7701644482370548907\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\03_7701644482370548907\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\03_7701644482370548907\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7701644482370548907",
+      "skipped": false
+    },
+    {
+      "index": 4,
+      "input": "https://v.douyin.com/NNTel0BKPhM/",
+      "final_url": "https://www.douyin.com/note/7720462868303036516?previous_page=app_code_link",
+      "type": "note",
+      "id": "7720462868303036516",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\04_7720462868303036516",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\04_7720462868303036516\\batch_fetch.log",
+      "ok": true,
+      "runner": "note_ocr.py",
+      "summary": {
+        "ok": true,
+        "note_id": "7718028057269167353",
+        "title": "混沌期的高低切复盘📈。✨当前市场方向观察\n消费正在成为资金重点试错的新方向，食品、旅游、冷链、农业都有相关异动表现。\n💻老科技板块情况\n老科技没有彻底结束，而是出现了严重分化：一部分人气股被核，华胜天成、浙大网新仍有资金硬接。\n📊整体盘面特点\n当前不是缩量抱团，而是巨量换手：量化、高频、平台席位和外资都在场，次日的节奏会很快。\n⚠️注意误区提醒\n龙虎榜强不等于次日一定强：很多席位可以做T，三日榜也可能包含前几天的高位买入。\n👀明日重点观察项\n明天最值得观察的几点：消费龙头能否继续放量；天成能否反包；长虹、海洋等是否止跌。\n今天的资金确实在往消费倾斜，但还没有形成“消费全面取代科技”的一致预期。\n以上仅为公开龙虎榜复盘，不构成买卖建议#消费 #AI",
+        "author": "WW",
+        "images_found": 3,
+        "images_saved": 3,
+        "ocr_text_md": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\04_7720462868303036516\\ocr_text.md",
+        "text_chars": 2734
+      },
+      "error": null,
+      "manifest_key": "7720462868303036516",
+      "skipped": false
+    },
+    {
+      "index": 5,
+      "input": "https://v.douyin.com/Em1lwkb0EO0/",
+      "final_url": "https://www.douyin.com/note/7720476422200476275?previous_page=app_code_link",
+      "type": "note",
+      "id": "7720476422200476275",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\05_7720476422200476275",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\05_7720476422200476275\\batch_fetch.log",
+      "ok": true,
+      "runner": "note_ocr.py",
+      "summary": {
+        "ok": true,
+        "note_id": "7647393997970888841",
+        "title": "最近很火的科研Skill。顶刊表达靠 nature-skills，论文逻辑靠 PaperSpine / paper-writing-skill，文献真实性靠 citation-check-skill 和 paperpipe。  #SCI  #科研  #AI时代 #研究生日常 #生产力 #vibecoding大赏",
+        "author": "爱笑的眼睛🎸🎸",
+        "images_found": 1,
+        "images_saved": 1,
+        "ocr_text_md": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\05_7720476422200476275\\ocr_text.md",
+        "text_chars": 830
+      },
+      "error": null,
+      "manifest_key": "7720476422200476275",
+      "skipped": false
+    },
+    {
+      "index": 6,
+      "input": "https://v.douyin.com/jlmxRkwPmX4/",
+      "final_url": "https://www.douyin.com/video/7718018095511637299?previous_page=app_code_link",
+      "type": "video",
+      "id": "7718018095511637299",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\06_7718018095511637299",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\06_7718018095511637299\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7718018095511637299",
+        "title": "WorkBuddy小妙招，让你告别token焦虑 #WorkBuddy",
+        "author": "前沿AI",
+        "publish_time": "2026-12-11 20:12:11",
+        "duration_sec": 51,
+        "tags": [
+          "WorkBuddy",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 2248,
+          "comment_count": 300,
+          "share_count": 580,
+          "collect_count": 2546,
+          "like_count_text": "2248"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\06_7718018095511637299\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\06_7718018095511637299\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\06_7718018095511637299\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\06_7718018095511637299\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\06_7718018095511637299\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\06_7718018095511637299\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7718018095511637299",
+      "skipped": false
+    },
+    {
+      "index": 7,
+      "input": "https://v.douyin.com/Jl5DxxGZwsQ/",
+      "final_url": "https://www.douyin.com/video/7719794693459305125?previous_page=app_code_link",
+      "type": "video",
+      "id": "7719794693459305125",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\07_7719794693459305125",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\07_7719794693459305125\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7719794693459305125",
+        "title": "爆火马尾辫 Skill，两行命令，专治 AI 过度设计省成本 #程序员干货 #编程学习 #大模型应用 #大模型开发 #AI",
+        "author": "大模型KT",
+        "publish_time": "2026-12-16 15:06:15",
+        "duration_sec": 27,
+        "tags": [
+          "程序员干货",
+          "编程学习",
+          "大模型应用",
+          "大模型开发",
+          "ai",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 514,
+          "comment_count": 2,
+          "share_count": 134,
+          "collect_count": 407,
+          "like_count_text": "514"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\07_7719794693459305125\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\07_7719794693459305125\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\07_7719794693459305125\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\07_7719794693459305125\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\07_7719794693459305125\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\07_7719794693459305125\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7719794693459305125",
+      "skipped": false
+    },
+    {
+      "index": 8,
+      "input": "https://v.douyin.com/_AmuhhZAUBU/",
+      "final_url": "https://www.douyin.com/video/7720447682644397331?previous_page=app_code_link",
+      "type": "video",
+      "id": "7720447682644397331",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\08_7720447682644397331",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\08_7720447682644397331\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7720447682644397331",
+        "title": "opensky：开源语音文本桌面智能体 #开源项目 #",
+        "author": "凯恩",
+        "publish_time": "2026-12-18 09:20:11",
+        "duration_sec": 82,
+        "tags": [
+          "开源项目",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 45,
+          "comment_count": 0,
+          "share_count": 5,
+          "collect_count": 11,
+          "like_count_text": "45"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\08_7720447682644397331\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\08_7720447682644397331\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\08_7720447682644397331\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\08_7720447682644397331\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\08_7720447682644397331\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\08_7720447682644397331\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7720447682644397331",
+      "skipped": false
+    },
+    {
+      "index": 9,
+      "input": "https://v.douyin.com/c8i9IuE9B_o/",
+      "final_url": "https://www.douyin.com/note/7720243346479942922?previous_page=app_code_link",
+      "type": "note",
+      "id": "7720243346479942922",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\09_7720243346479942922",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\09_7720243346479942922\\batch_fetch.log",
+      "ok": true,
+      "runner": "note_ocr.py",
+      "summary": {
+        "ok": true,
+        "note_id": "7718018697276787987",
+        "title": "12月11日A股复盘：国债降至1.52%，红利为何重估？ 2026-12-11 红利与利率底长周期复盘：10年期国债收益率降至1.52%（21年低位P0.0），中证红利股息率4.20%（P53），红利股债差2.68%（P72）；沪深300 PE-TTM 13.4倍（P53），ERP 5.93%（P78）。客观数据跟踪，不构成投资建议。 #A股复盘 #价值投资 #红利资产 #市场估值 #每日复盘",
+        "author": "Trinity-Alpha 量化实验室",
+        "images_found": 1,
+        "images_saved": 1,
+        "ocr_text_md": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\09_7720243346479942922\\ocr_text.md",
+        "text_chars": 161
+      },
+      "error": null,
+      "manifest_key": "7720243346479942922",
+      "skipped": false
+    },
+    {
+      "index": 10,
+      "input": "https://v.douyin.com/e6mOXs3xGro/",
+      "final_url": "https://www.douyin.com/video/7715383707481148699?previous_page=app_code_link",
+      "type": "video",
+      "id": "7715383707481148699",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\10_7715383707481148699",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\10_7715383707481148699\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7715383707481148699",
+        "title": "WorkBuddy太烧积分，9招省一半 实操避坑骨架直接对照调：\n❶ 日常锁死低倍率主力模型 + 默认思考档位 + 默认上下文，大活再切旗舰\n❷ 左下角设置切「高效务实」挤掉寒暄废话，定期一键关掉 14 天未用的闲置 Skill 和连接器\n❸ 换任务就新开窗口，拆不开的长活干完一阶段手动发 /compact 压掉试错历史\n❹ 纯问思路用 Ask、小活用默认、大工程先切 Plan 审完计划再放手执行",
+        "author": "白屿丨捣鼓 Ai",
+        "publish_time": "2026-12-04 17:49:27",
+        "duration_sec": 419,
+        "tags": [
+          "WorkBuddy",
+          "AI办公",
+          "AI工具",
+          "AI提效",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 3425,
+          "comment_count": 60,
+          "share_count": 1260,
+          "collect_count": 5005,
+          "like_count_text": "3425"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\10_7715383707481148699\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\10_7715383707481148699\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\10_7715383707481148699\\audio.m4a",
+            "strategy": "playwright-cli"
+          }
+        },
+        "mux": null,
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7715383707481148699",
+      "skipped": false
+    },
+    {
+      "index": 11,
+      "input": "https://v.douyin.com/B5zFaGfplIs/",
+      "final_url": "https://www.douyin.com/note/7718782106163285286?previous_page=app_code_link",
+      "type": "note",
+      "id": "7718782106163285286",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\11_7718782106163285286",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\11_7718782106163285286\\batch_fetch.log",
+      "ok": true,
+      "runner": "note_ocr.py",
+      "summary": {
+        "ok": true,
+        "note_id": "7639211326329376054",
+        "title": "A股真正具有唯一性的23家科技公司。我国拥有唯一性科技企业TOP23企业的核心业务与真正具备“唯一性”的行业地位 \n注意：信息和数据来源于当前上市公司公告、券商机构研报、行业公开调研及订单披露信息。以上内容仅作行业信息参考，不构成任何投资建议。市场有风险，投资需谨慎。\n点个关注，下一篇更精彩！\n#股市  #股票 #存储 #寒武纪#机器人",
+        "author": "巨人肩膀上的掘金客",
+        "images_found": 7,
+        "images_saved": 7,
+        "ocr_text_md": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\11_7718782106163285286\\ocr_text.md",
+        "text_chars": 3634
+      },
+      "error": null,
+      "manifest_key": "7718782106163285286",
+      "skipped": false
+    },
+    {
+      "index": 12,
+      "input": "https://v.douyin.com/k76octygodQ/",
+      "final_url": "https://www.douyin.com/video/7720151923966488731?previous_page=app_code_link",
+      "type": "video",
+      "id": "7720151923966488731",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\12_7720151923966488731",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\12_7720151923966488731\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7720151923966488731",
+        "title": "原来AI炒股，也会怕踏空 一只猴子，连续两天追热点，追到了排行榜第二名。 \n一个人工智能，靠光模块赚了四万块，目前排名第一。 \n今天，第一名准备卖掉一部分自己的持仓，去买第二名正在持有的方向。 \n我突然产生了一个疑问。 \n假如那只猴子这两天没赚这么多钱，它还会做出同样的决定吗？ \n#人工智能 #AI炒股 #投资心理 #谁是最强韭菜 #人间观察员",
+        "author": "散户甲",
+        "publish_time": "2026-12-17 14:12:25",
+        "duration_sec": 92,
+        "tags": [
+          "人工智能",
+          "投资心理",
+          "人间观察员",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 523,
+          "comment_count": 32,
+          "share_count": 189,
+          "collect_count": 211,
+          "like_count_text": "523"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\12_7720151923966488731\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\12_7720151923966488731\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\12_7720151923966488731\\audio.m4a",
+            "strategy": "playwright-cli"
+          }
+        },
+        "mux": null,
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7720151923966488731",
+      "skipped": false
+    },
+    {
+      "index": 13,
+      "input": "https://v.douyin.com/MbsJeVEKVKA/",
+      "final_url": "https://www.douyin.com/video/7719356538686688521?previous_page=app_code_link",
+      "type": "video",
+      "id": "7719356538686688521",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\13_7719356538686688521",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\13_7719356538686688521\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7719356538686688521",
+        "title": "从零搭建量化策略：五维择时 这期量化科普视频详细地展示了如何综合期权PCR、偏度以及期货升贴水、持仓比和主力资金相关的信号合成一个完整的量化策略，内容均为科普，作为量化原理的展示，不作为任何建议#量化交易 #A股 #金融 #知识分享 #科普",
+        "author": "量化舵",
+        "publish_time": "2026-12-15 10:45:57",
+        "duration_sec": 289,
+        "tags": [
+          "量化交易",
+          "金融",
+          "知识分享",
+          "科普",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 616,
+          "comment_count": 24,
+          "share_count": 236,
+          "collect_count": 568,
+          "like_count_text": "616"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\13_7719356538686688521\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\13_7719356538686688521\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\13_7719356538686688521\\audio.m4a",
+            "strategy": "playwright-cli"
+          }
+        },
+        "mux": null,
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7719356538686688521",
+      "skipped": false
+    },
+    {
+      "index": 14,
+      "input": "https://v.douyin.com/nV2VSUF7qZA/",
+      "final_url": "https://www.douyin.com/note/7720224979598193851?previous_page=app_code_link",
+      "type": "note",
+      "id": "7720224979598193851",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\14_7720224979598193851",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\14_7720224979598193851\\batch_fetch.log",
+      "ok": false,
+      "runner": "note_ocr.py",
+      "summary": null,
+      "error": "rc=1",
+      "manifest_key": "7720224979598193851",
+      "skipped": false
+    },
+    {
+      "index": 15,
+      "input": "https://v.douyin.com/18ZPkUGX-cM/",
+      "final_url": "https://www.douyin.com/note/7719370740932687723?previous_page=app_code_link",
+      "type": "note",
+      "id": "7719370740932687723",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\15_7719370740932687723",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\15_7719370740932687723\\batch_fetch.log",
+      "ok": false,
+      "runner": "note_ocr.py",
+      "summary": null,
+      "error": "rc=1",
+      "manifest_key": "7719370740932687723",
+      "skipped": false
+    },
+    {
+      "index": 16,
+      "input": "https://v.douyin.com/GhEvmQKlCjo/",
+      "final_url": "https://www.douyin.com/video/7719847666124967218?previous_page=app_code_link",
+      "type": "video",
+      "id": "7719847666124967218",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\16_7719847666124967218",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\16_7719847666124967218\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7719847666124967218",
+        "title": "AI自己改自己，还能越改越强？ #AI #workbddy  #AI工具  #AI智能体  #AI工作流  #AI办公",
+        "author": "TUTU.AI日记",
+        "publish_time": "2026-12-16 18:31:47",
+        "duration_sec": 72,
+        "tags": [
+          "AI",
+          "workbddy",
+          "AI工具",
+          "AI智能体",
+          "AI工作流",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 50,
+          "comment_count": 1,
+          "share_count": 4,
+          "collect_count": 18,
+          "like_count_text": "50"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\16_7719847666124967218\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\16_7719847666124967218\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\16_7719847666124967218\\audio.m4a",
+            "strategy": "playwright-cli"
+          }
+        },
+        "mux": null,
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7719847666124967218",
+      "skipped": false
+    }
+  ],
+  "stats": {
+    "total": 16,
+    "video": 10,
+    "note": 6,
+    "ok": 14,
+    "processed": 16,
+    "skipped": 0,
+    "failed": 2,
+    "reprocessed": 0
+  }
+}
