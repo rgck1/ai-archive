@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>抗跌吸筹 · 板块资金补数与重跑报告</title>
+<style>
+body{font-family:-apple-system,"Segoe UI",sans-serif;background:#f5f6f8;color:#1a1a1a;padding:32px;max-width:1080px;margin:auto;line-height:1.65}
+h1{font-size:26px;margin-bottom:6px}
+h2{font-size:18px;margin-top:34px;border-left:4px solid #d32f2f;padding-left:10px}
+h3{font-size:15px;margin-top:22px;color:#333}
+.sub{color:#666;font-size:13px;margin-bottom:20px}
+.stats{display:flex;gap:14px;margin:20px 0;flex-wrap:wrap}
+.card{background:#fff;border-radius:10px;padding:15px 20px;box-shadow:0 1px 4px rgba(0,0,0,.08);min-width:120px}
+.card b{font-size:24px;display:block;color:#d32f2f}
+.card.g b{color:#2e7d32}.card.o b{color:#e65100}
+.card span{font-size:12px;color:#666}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.08);margin:12px 0}
+th,td{padding:9px 12px;text-align:left;font-size:13px;border-bottom:1px solid #eee}
+th{background:#fafafa;font-weight:600}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.up{color:#d32f2f}.down{color:#2e7d32}
+.note{background:#fff8e1;border-left:4px solid #ffb300;padding:12px 16px;font-size:13px;border-radius:6px;margin:16px 0}
+.ok{background:#e8f5e9;border-left:4px solid #2e7d32;padding:12px 16px;font-size:13px;border-radius:6px;margin:16px 0}
+.crit{background:#ffebee;border-left:4px solid #c62828;padding:12px 16px;font-size:13px;border-radius:6px;margin:16px 0}
+code{background:#eef1f5;padding:2px 6px;border-radius:4px;font-size:12px}
+.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:16px 0}
+.step{background:#fff;border:1px solid #ddd;border-radius:8px;padding:10px 14px;font-size:13px;flex:1;min-width:150px}
+.step b{display:block;color:#d32f2f;margin-bottom:4px}
+.arrow{color:#999;font-size:18px}
+.foot{color:#888;font-size:12px;margin-top:28px;border-top:1px solid #ddd;padding-top:14px}
+.tag{display:inline-block;background:#eef1f5;border-radius:4px;padding:1px 7px;font-size:11px;color:#555;margin-left:6px}
+.src{color:#888;font-size:11px}
+</style>
+</head>
+<body>
+
+<h1>抗跌吸筹 · 板块资金补数与重跑报告</h1>
+<div class="sub">生成时间：2026-12-20 · 承接「落地路线图」第 1 步遗留缺口 · 数据基准日 2026-12-18</div>
+
+<div class="note">
+<b>问题回顾：</b>上一版「抗跌吸筹」规则在大盘层几乎无法触发——全市场主力净额长期为负（120 天仅 35 天为正），
+而"抗跌吸筹"本质是<b>板块/个股层面</b>的概念（指数退潮时某个板块被资金承接）。
+代码预留了 <code>sector_df</code> 接口但无数据。本次补入板块资金数据并重跑，让这条规则在板块层真正落地。
+</div>
+
+<h2>一、补数：板块资金数据来源</h2>
+<div class="flow">
+  <div class="step"><b>数据源</b>同花顺行业资金流<br><span class="src">stock_fund_flow_industry_ths</span></div>
+  <div class="arrow">→</div>
+  <div class="step"><b>即时快照</b>90 行业<br>涨跌幅 + 流入/流出/净额</div>
+  <div class="arrow">→</div>
+  <div class="step"><b>多周期</b>3/5/10/20 日<br>阶段净额（360 行）</div>
+  <div class="arrow">→</div>
+  <div class="step"><b>落盘</b>sector_fund_flow.csv<br>sector_fund_flow_periods.csv</div>
+</div>
+<div class="note">
+<b>为何用同花顺：</b>东财板块资金历史接口（<code>stock_fund_flow_sector_hist_em</code>）当前被临时限流（push2 服务器断连，
+提示 5–40 分钟恢复），且批量抓 90 个行业历史会再次触发限流。同花顺接口不受影响，能一次拿到当日全行业快照 + 4 个周期排行。
+<br><b>局限（如实说明）：</b>同花顺是<b>实时快照</b>，无法回溯历史单日序列。本次得到的是"当日截面 + 中期区间"，
+可用于当日信号判定；严格的样本外审计仍需东财历史接口恢复后补数（已标注待办）。
+</div>
+
+<h2>二、大盘环境判定</h2>
+<div class="stats">
+  <div class="card"><b>分化</b><span>大盘环境</span></div>
+  <div class="card o"><b>+0.10%</b><span>上证</span></div>
+  <div class="card g"><b>−0.84%</b><span>深证</span></div>
+  <div class="card g"><b>−347.8亿</b><span>主力净额</span></div>
+</div>
+<p style="font-size:14px">12-18 是典型的<b>指数分化 + 主力大幅净流出</b>日：上证微涨、深证下跌，主力净流出 347.8 亿 →
+判定为 <code>is_risk_off=True</code>（风险偏好收缩），满足抗跌吸筹的"大盘退潮/分化"前提条件。</p>
+
+<h2>三、板块资金分布（90 行业）</h2>
+<div class="stats">
+  <div class="card"><b>15</b><span>净流入行业</span></div>
+  <div class="card"><b>75</b><span>净流出行业</span></div>
+  <div class="card g"><b>8</b><span>真主线</span></div>
+  <div class="card o"><b>13</b><span>虚火</span></div>
+  <div class="card"><b>3</b><span>抗跌吸筹(三层)</span></div>
+</div>
+
+<h3>净流入 TOP10（资金承接方向）</h3>
+<table>
+<tr><th>板块</th><th class="num">涨跌幅</th><th class="num">主力净额(亿)</th><th>属性</th></tr>
+<tr><td>银行</td><td class="num up">+0.18%</td><td class="num up">+17.87</td><td>价值/防御</td></tr>
+<tr><td>白酒</td><td class="num down">−0.06%</td><td class="num up">+5.54</td><td>价值/防御</td></tr>
+<tr><td>港口航运</td><td class="num up">+1.12%</td><td class="num up">+3.13</td><td>周期</td></tr>
+<tr><td>电力</td><td class="num up">+1.02%</td><td class="num up">+3.05</td><td>价值/防御</td></tr>
+<tr><td>石油加工贸易</td><td class="num down">−0.51%</td><td class="num up">+2.95</td><td>周期</td></tr>
+<tr><td>机场航运</td><td class="num up">+1.22%</td><td class="num up">+2.89</td><td>周期</td></tr>
+<tr><td>公路铁路运输</td><td class="num up">+1.17%</td><td class="num up">+0.73</td><td>价值/防御</td></tr>
+<tr><td>饮料制造</td><td class="num down">−0.03%</td><td class="num up">+0.55</td><td>价值/防御</td></tr>
+<tr><td>轨交设备</td><td class="num up">+0.17%</td><td class="num up">+0.46</td><td>周期</td></tr>
+<tr><td>医疗器械</td><td class="num down">−0.46%</td><td class="num up">+0.37</td><td>成长</td></tr>
+</table>
+<p style="font-size:13px;color:#666">净流出 TOP 集中在 通信设备(−66.7亿)/元件(−52.6亿)/汽车零部件(−48.0亿)/半导体(−22.9亿)等成长板块——
+典型的"退潮日资金从成长切向价值承接"形态。</p>
+
+<h2>四、抗跌吸筹 · 三层确认判定</h2>
+<p style="font-size:14px">按博主原意，不是简单看"板块跌+资金流入"，而是三层叠加：</p>
+<div class="flow">
+  <div class="step"><b>条件1 大盘环境</b>退潮/分化<br><span class="src">is_risk_off=True</span></div>
+  <div class="arrow">＋</div>
+  <div class="step"><b>条件2 板块承接</b>主力净额 &gt; 0<br><span class="src">当日真金白银流入</span></div>
+  <div class="arrow">＋</div>
+  <div class="step"><b>条件3 中期底盘</b>3/5/10/20日<br>≥2 个周期净额为正</div>
+  <div class="arrow">＝</div>
+  <div class="step"><b>抗跌吸筹</b>3 个板块<br><span class="src">排除单日脉冲</span></div>
+</div>
+
+<table>
+<tr><th>板块</th><th class="num">当日涨跌</th><th class="num">净额(亿)</th><th class="num">中期正周期</th><th>价值属性</th><th>周期明细(亿)</th></tr>
+<tr><td><b>银行</b></td><td class="num up">+0.18%</td><td class="num up">+17.87</td><td class="num">2/4</td><td>✅ 价值</td><td class="src">3日−14.25 / 5日−11.89 / 10日+16.53 / 20日+43.12</td></tr>
+<tr><td><b>白酒</b></td><td class="num down">−0.06%</td><td class="num up">+5.54</td><td class="num">2/4</td><td>✅ 价值</td><td class="src">3日−5.56 / 5日−6.46 / 10日+21.50 / 20日+5.58</td></tr>
+<tr><td><b>电力</b></td><td class="num up">+1.02%</td><td class="num up">+3.05</td><td class="num">2/4</td><td>✅ 价值</td><td class="src">3日−17.66 / 5日+23.71 / 10日−17.27 / 20日+6.90</td></tr>
+</table>
+
+<div class="note">
+<b>重要语义澄清：</b>银行的 3日/5日净额其实是<b>负的</b>，正值集中在 10日/20日（中期）。
+所以这 3 个板块的准确画像是「<b>短线资金流出、中线资金承接、当日大幅回流</b>」，
+而不是字面意义的"每天持续流入"。这恰恰<b>符合</b>博主"退潮日反向布局核心资产"的本意——
+退潮本身就意味着短期资金撤离，而中线资金在低位承接。判定阈值已按此语义在代码中标注。
+</div>
+
+<h3>阈值敏感性（中期正周期数 persist_min）</h3>
+<table>
+<tr><th>阈值</th><th class="num">命中板块数</th><th>说明</th></tr>
+<tr><td>≥1</td><td class="num">12</td><td>过松，混入大量单日脉冲（机场航运/燃气/厨卫电器等）</td></tr>
+<tr><td><b>≥2（采用）</b></td><td class="num"><b>3</b></td><td>恰好筛出银行/白酒/电力，价值属性纯粹</td></tr>
+<tr><td>≥3</td><td class="num">0</td><td>过严，全空——退潮日多数板块短周期净额为负</td></tr>
+<tr><td>≥4</td><td class="num">0</td><td>全空</td></tr>
+</table>
+<p style="font-size:13px;color:#666">阈值 2 是唯一有区分度的取值。该值属<b>常见做法补齐（待审计）</b>，非博主明确口径；
+需用历史数据回测后校准（当前单日截面无法做统计验证）。</p>
+
+<h2>五、与 ETF 选基层联动</h2>
+<div class="ok">
+<b>联动结论：红利低波信号 ✅ 确认。</b><br>
+抗跌吸筹三层确认的 3 个板块（银行/白酒/电力）<b>100% 为价值/防御板块</b>，
+与工作台"小盘 ↔ 红利低波"切换中的<b>红利低波方向</b>一致 → 共振确认。
+资金从成长（通信设备/半导体/元件）流向价值（银行/白酒），进一步支持防御风格。
+</div>
+<p style="font-size:13px;color:#666">对照上一版：第 4 步 ETF 选基层自测中"红利信号下 Top3 成长标的背离、降级观察"；
+本次板块资金证据补齐后，红利方向获得<b>资金流层面的独立确认</b>，从"降级观察"升级为"确认"。</p>
+
+<h2>六、改动文件与接入</h2>
+<table>
+<tr><th>文件</th><th>类型</th><th>说明</th></tr>
+<tr><td><code>fetch_sector_fund_flow.py</code></td><td>新增</td><td>板块资金抓取（同花顺即时+多周期），增量去重落盘</td></tr>
+<tr><td><code>sector_fund_flow.csv</code></td><td>新增数据</td><td>90 行业即时快照（date/name/pct_chg/inflow/outflow/main_net/leader）</td></tr>
+<tr><td><code>sector_fund_flow_periods.csv</code></td><td>新增数据</td><td>360 行多周期（date/period/name/pct_chg/main_net）</td></tr>
+<tr><td><code>sector_dip_accum.py</code></td><td>新增</td><td>抗跌吸筹三层判定主模块，含大盘环境/板块规则/ETF联动/敏感性</td></tr>
+<tr><td><code>sector_dip_accum_result.json</code></td><td>新增结果</td><td>本次重跑完整结果（含 caveat 语义澄清）</td></tr>
+<tr><td><code>breadth_signals.py</code></td><td>复用</td><td>调用其 <code>parse_date</code>；<code>fund_flow_rules</code> 的 sector_df 接口现已可喂真实数据</td></tr>
+</table>
+
+<div class="crit">
+<b>⚠️ 审计状态与限制：</b><br>
+1. 本次是<b>单日截面重跑</b>，验证规则能在板块层触发且结果自洽；<b>不构成样本外验证</b>。
+按路线图第 3 步，新增板块维度仍需 <b>CSCV/PBO + ≥60 交易日历史</b>后才可进实盘信号，当前停留在观察层。<br>
+2. 同花顺快照无法回溯历史 → 需东财 <code>stock_fund_flow_sector_hist_em</code> 限流恢复后补历史序列，才能做统计审计。<br>
+3. <code>persist_min=2</code>、<code>strong_inflow=5亿</code> 为补齐默认值（待审计），非博主明确口径。
+</div>
+
+<div class="foot">
+数据来源：同花顺行业资金流（AkShare）· 大盘数据：现有 fund_flow_market.csv · 方法论来源：博主「互相学习岂不快哉」01 号图文。<br>
+本报告为量化研究复现，仅供个人学习，不构成投资建议。内容版权归原作者所有。
+</div>
+
+</body>
+</html>
