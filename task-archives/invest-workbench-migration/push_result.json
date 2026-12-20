@@ -1,0 +1,25 @@
+{
+  "mode": "pat",
+  "token_source": "PAT(GH_TOKEN)",
+  "mode_reason": "用户显式指定 --mode pat",
+  "repo": "rgck1/ai-archive",
+  "branch": "main",
+  "prefix": "task-archives/invest-workbench-migration",
+  "files_total": 1,
+  "created": 1,
+  "updated": 0,
+  "unchanged": 0,
+  "failed": 0,
+  "bytes_written": 8923,
+  "rate_limit_remaining": "4917",
+  "warnings": [],
+  "files": [
+    {
+      "path": "task-archives/invest-workbench-migration/投资工作台迁移缺失清单核对结果.md",
+      "action": "created",
+      "bytes": 8923,
+      "url": "https://github.com/rgck1/ai-archive/blob/main/task-archives/invest-workbench-migration/%E6%8A%95%E8%B5%84%E5%B7%A5%E4%BD%9C%E5%8F%B0%E8%BF%81%E7%A7%BB%E7%BC%BA%E5%A4%B1%E6%B8%85%E5%8D%95%E6%A0%B8%E5%AF%B9%E7%BB%93%E6%9E%9C.md"
+    }
+  ],
+  "tree_url": "https://github.com/rgck1/ai-archive/tree/main/task-archives/invest-workbench-migration"
+}
