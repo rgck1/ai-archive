@@ -1,0 +1,315 @@
+{
+  "ts": "2026-12-21 23:33:03",
+  "data_sources": {
+    "representative_stocks": "通达信 F10 tdx_api_data(zjlx) 逐日主力净额（元）",
+    "market": "东财 stock_fund_flow_market_em 逐日主力净额（元）",
+    "sector_snapshot": "同花顺 stock_fund_flow_industry_ths 3/5/10/20日累计（截面）"
+  },
+  "caveat": "代表股代理+20日有限样本；与同花顺板块整体口径不同，结论冲突处如实并列，不做单一取舍。",
+  "representative_stocks": [
+    {
+      "name": "600519 贵州茅台(白酒)",
+      "n_days": 20,
+      "date_range": "2026-11-24 ~ 2026-12-21",
+      "positive_days": 7,
+      "negative_days": 13,
+      "positive_ratio": 0.35,
+      "cum_net_yi": 1.45,
+      "avg_net_yi": 0.072,
+      "max_inflow_streak": 4,
+      "max_outflow_streak": 7,
+      "last5_cum_yi": -10.09,
+      "last10_cum_yi": -17.16,
+      "series": [
+        {
+          "date": "2026-11-24",
+          "net_yi": -1.142
+        },
+        {
+          "date": "2026-11-25",
+          "net_yi": 2.231
+        },
+        {
+          "date": "2026-11-26",
+          "net_yi": 2.719
+        },
+        {
+          "date": "2026-11-27",
+          "net_yi": -1.646
+        },
+        {
+          "date": "2026-11-30",
+          "net_yi": -0.378
+        },
+        {
+          "date": "2026-12-01",
+          "net_yi": -2.088
+        },
+        {
+          "date": "2026-12-02",
+          "net_yi": 5.729
+        },
+        {
+          "date": "2026-12-03",
+          "net_yi": 2.062
+        },
+        {
+          "date": "2026-12-04",
+          "net_yi": 6.244
+        },
+        {
+          "date": "2026-12-07",
+          "net_yi": 4.872
+        },
+        {
+          "date": "2026-12-08",
+          "net_yi": -2.612
+        },
+        {
+          "date": "2026-12-09",
+          "net_yi": -1.871
+        },
+        {
+          "date": "2026-12-10",
+          "net_yi": 1.505
+        },
+        {
+          "date": "2026-12-11",
+          "net_yi": -0.801
+        },
+        {
+          "date": "2026-12-14",
+          "net_yi": -3.285
+        },
+        {
+          "date": "2026-12-15",
+          "net_yi": -0.866
+        },
+        {
+          "date": "2026-12-16",
+          "net_yi": -3.335
+        },
+        {
+          "date": "2026-12-17",
+          "net_yi": -1.617
+        },
+        {
+          "date": "2026-12-18",
+          "net_yi": -1.045
+        },
+        {
+          "date": "2026-12-21",
+          "net_yi": -3.229
+        }
+      ],
+      "persistence_class": "间歇承接"
+    },
+    {
+      "name": "600036 招商银行(银行)",
+      "n_days": 20,
+      "date_range": "2026-11-24 ~ 2026-12-21",
+      "positive_days": 2,
+      "negative_days": 18,
+      "positive_ratio": 0.1,
+      "cum_net_yi": -71.55,
+      "avg_net_yi": -3.578,
+      "max_inflow_streak": 1,
+      "max_outflow_streak": 9,
+      "last5_cum_yi": -13.49,
+      "last10_cum_yi": -33.89,
+      "series": [
+        {
+          "date": "2026-11-24",
+          "net_yi": -1.307
+        },
+        {
+          "date": "2026-11-25",
+          "net_yi": -4.766
+        },
+        {
+          "date": "2026-11-26",
+          "net_yi": -5.498
+        },
+        {
+          "date": "2026-11-27",
+          "net_yi": -7.703
+        },
+        {
+          "date": "2026-11-30",
+          "net_yi": -3.817
+        },
+        {
+          "date": "2026-12-01",
+          "net_yi": -6.406
+        },
+        {
+          "date": "2026-12-02",
+          "net_yi": -3.15
+        },
+        {
+          "date": "2026-12-03",
+          "net_yi": -1.14
+        },
+        {
+          "date": "2026-12-04",
+          "net_yi": 0.729
+        },
+        {
+          "date": "2026-12-07",
+          "net_yi": -4.601
+        },
+        {
+          "date": "2026-12-08",
+          "net_yi": -4.675
+        },
+        {
+          "date": "2026-12-09",
+          "net_yi": -5.203
+        },
+        {
+          "date": "2026-12-10",
+          "net_yi": -5.258
+        },
+        {
+          "date": "2026-12-11",
+          "net_yi": -4.737
+        },
+        {
+          "date": "2026-12-14",
+          "net_yi": -0.531
+        },
+        {
+          "date": "2026-12-15",
+          "net_yi": -5.944
+        },
+        {
+          "date": "2026-12-16",
+          "net_yi": -3.318
+        },
+        {
+          "date": "2026-12-17",
+          "net_yi": -3.061
+        },
+        {
+          "date": "2026-12-18",
+          "net_yi": 1.352
+        },
+        {
+          "date": "2026-12-21",
+          "net_yi": -2.517
+        }
+      ],
+      "persistence_class": "单边流出"
+    },
+    {
+      "name": "600900 长江电力(电力)",
+      "n_days": 20,
+      "date_range": "2026-11-24 ~ 2026-12-21",
+      "positive_days": 10,
+      "negative_days": 10,
+      "positive_ratio": 0.5,
+      "cum_net_yi": -7.11,
+      "avg_net_yi": -0.356,
+      "max_inflow_streak": 3,
+      "max_outflow_streak": 4,
+      "last5_cum_yi": -7.7,
+      "last10_cum_yi": -9.89,
+      "series": [
+        {
+          "date": "2026-11-24",
+          "net_yi": -2.766
+        },
+        {
+          "date": "2026-11-25",
+          "net_yi": 0.276
+        },
+        {
+          "date": "2026-11-26",
+          "net_yi": 0.618
+        },
+        {
+          "date": "2026-11-27",
+          "net_yi": -1.833
+        },
+        {
+          "date": "2026-11-30",
+          "net_yi": 1.289
+        },
+        {
+          "date": "2026-12-01",
+          "net_yi": -0.326
+        },
+        {
+          "date": "2026-12-02",
+          "net_yi": 2.501
+        },
+        {
+          "date": "2026-12-03",
+          "net_yi": -0.233
+        },
+        {
+          "date": "2026-12-04",
+          "net_yi": 1.073
+        },
+        {
+          "date": "2026-12-07",
+          "net_yi": 2.175
+        },
+        {
+          "date": "2026-12-08",
+          "net_yi": -1.796
+        },
+        {
+          "date": "2026-12-09",
+          "net_yi": 0.089
+        },
+        {
+          "date": "2026-12-10",
+          "net_yi": 0.352
+        },
+        {
+          "date": "2026-12-11",
+          "net_yi": 0.177
+        },
+        {
+          "date": "2026-12-14",
+          "net_yi": -1.013
+        },
+        {
+          "date": "2026-12-15",
+          "net_yi": -0.672
+        },
+        {
+          "date": "2026-12-16",
+          "net_yi": -2.073
+        },
+        {
+          "date": "2026-12-17",
+          "net_yi": -2.951
+        },
+        {
+          "date": "2026-12-18",
+          "net_yi": 0.427
+        },
+        {
+          "date": "2026-12-21",
+          "net_yi": -2.428
+        }
+      ],
+      "persistence_class": "反复震荡"
+    }
+  ],
+  "market": {
+    "n_days": 120,
+    "date_range": "2026-06-29 ~ 2026-12-21",
+    "positive_ratio": 0.3,
+    "cum_net_yi": -26819.7,
+    "max_inflow_streak": 3,
+    "max_outflow_streak": 12
+  },
+  "audit_readiness": {
+    "min_sample_required": 60,
+    "actual_sample": 20,
+    "status": "NOT_READY — 20日<60日，无法做CSCV/PBO；仅作方向性观察"
+  }
+}
