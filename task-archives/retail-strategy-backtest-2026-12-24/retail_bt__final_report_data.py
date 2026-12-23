@@ -44,7 +44,11 @@ def main():
     }
     def period_metrics(res, ps, pe):
         e = res["equity"].loc[ps:pe].copy()
-        e["equity"] = e["equity"] / e["equity"].iloc[0] * 100000
+        # 同步缩放权益与持仓市值，保持 avg_exposure = position_value/equity 口径正确
+        scale = 100000.0 / e["equity"].iloc[0]
+        for col in ("equity", "cash", "position_value"):
+            if col in e.columns:
+                e[col] = e[col] * scale
         tr = res["trades"]
         tr = tr[(tr["date"] >= ps) & (tr["date"] <= pe)] if not tr.empty else tr
         return calc_metrics(e, tr, 100000.0)
