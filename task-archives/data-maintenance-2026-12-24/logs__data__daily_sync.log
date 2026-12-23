@@ -1,0 +1,10 @@
+2026-12-24 00:18:22,778 - __main__ - INFO - 数据库初始化完成
+2026-12-24 00:18:22,779 - __main__ - INFO - 开始执行每日同步任务
+2026-12-24 00:18:22,779 - __main__ - INFO - 开始同步所有数据源
+2026-12-24 00:18:22,999 - __main__ - INFO - 数据保存成功: D:\新建文件夹\2026-12-18-21-58-36\data_standardized\data\daily\dragon_tiger\dragon_tiger_2026-12-24.csv
+2026-12-24 00:18:23,083 - __main__ - INFO - 数据保存成功: D:\新建文件夹\2026-12-18-21-58-36\data_standardized\data\daily\margin\margin_2026-12-24.csv
+2026-12-24 00:18:23,241 - __main__ - INFO - 数据保存成功: D:\新建文件夹\2026-12-18-21-58-36\data_standardized\data\daily\northbound\northbound_2026-12-24.csv
+2026-12-24 00:18:48,541 - __main__ - INFO - 数据保存成功: D:\新建文件夹\2026-12-18-21-58-36\data_standardized\data\daily\etf\etf_2026-12-24.csv
+2026-12-24 00:19:14,006 - __main__ - INFO - 数据保存成功: D:\新建文件夹\2026-12-18-21-58-36\data_standardized\data\daily\stock\stock_2026-12-24.csv
+2026-12-24 00:19:14,010 - __main__ - INFO - 同步完成: 5/5 成功
+2026-12-24 00:19:14,010 - __main__ - INFO - 每日同步任务完成
