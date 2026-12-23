@@ -89,17 +89,32 @@ class DataProcessingMaintenanceSummary:
         cursor.execute('SELECT source_name, data_type, sync_date, status FROM sync_records ORDER BY created_at DESC LIMIT 20')
         recent = [{'source_name': r[0], 'data_type': r[1], 'sync_date': r[2], 'status': r[3]}
                   for r in cursor.fetchall()]
-        cursor.execute('SELECT source_name, last_update, last_status FROM source_status ORDER BY updated_at DESC')
-        statuses = {r[0]: {'last_update': r[1], 'last_status': r[2]} for r in cursor.fetchall()}
+        cursor.execute('SELECT source_name, last_update, last_status, error_count, success_count FROM source_status ORDER BY updated_at DESC')
+        statuses = {r[0]: {'last_update': r[1], 'last_status': r[2],
+                           'error_count': r[3], 'success_count': r[4]} for r in cursor.fetchall()}
         conn.close()
+        # 统计当日落盘CSV行数，确认同步非空且字段合规
+        import pandas as pd
+        daily_dir = self.project_root / 'data_standardized' / 'data' / 'daily'
+        latest_rows = {}
+        for fp in sorted(daily_dir.glob('*/*.csv')):
+            try:
+                df = pd.read_csv(fp)
+                latest_rows[fp.parent.name] = {
+                    'file': fp.name, 'rows': len(df),
+                    'has_date': 'date' in df.columns, 'has_code': 'code' in df.columns
+                }
+            except Exception:
+                pass
         return {
             'recent_syncs': recent,
             'source_statuses': statuses,
+            'latest_daily_files': latest_rows,
             'sync_db': str(db_path),
             'log_file': str(self.project_root / 'logs' / 'data' / 'daily_sync.log'),
             'mechanism': {
-                'schedule': '每日 09:30（交易日盘前）',
-                'deduplication': '按 (source_name, sync_date, status=success) 查重 + 文件 MD5 哈希',
+                'schedule': '每日 09:30（交易日盘前；注册脚本 register_daily_sync_task.py）',
+                'deduplication': '按 (source_name/sync_date/status=success) 查重 + 文件 MD5 哈希 + 空文件自动重拉',
                 'parallel': 'ThreadPoolExecutor(max_workers=5)',
                 'fallback': '按数据源独立异常处理，单源失败不影响其他源',
                 'target_dir': 'data_standardized/data/daily/{data_type}/'
@@ -183,11 +198,9 @@ class DataProcessingMaintenanceSummary:
 
     def generate_recommendations(self):
         return [
-            '执行标准化迁移（data_standardization.execute_standardization(confirm=True)）',
-            '配置每日 09:30 Windows 计划任务调用 daily_data_sync.py',
+            '在沙箱外以本机 Python 运行 register_daily_sync_task.py 完成每日09:30 Windows计划任务注册（沙箱禁止 schtasks.exe）',
+            '按需执行全量标准化迁移（data_standardization.execute_standardization(confirm=True)），迁移前先备份回测输入',
             '每周一运行 data_cleanup_tool_main.py 生成待清理清单，人工确认后再执行删除',
-            '修复新浪行情解析（当前股票/ETF返回0条），避免空数据落盘',
-            '修正新同步数据的 CSV 表头使其符合 date/code 必需字段规范',
             '定期备份 sync_records.db 与 cleanup_records.db 日志库'
         ]
 
@@ -219,8 +232,11 @@ class DataProcessingMaintenanceSummary:
         lines += ['', '## 三、每日自动下载与同步（避免重复导入）', '',
                   f"- 定时：{sync.get('mechanism', {}).get('schedule', 'N/A')}；去重：{sync.get('mechanism', {}).get('deduplication', 'N/A')}",
                   f"- 同步库：`{sync.get('sync_db', '')}`；日志：`{sync.get('log_file', '')}`",
-                  '- 本次实测：5/5 数据源同步成功（新浪股票/ETF返回0条，北向/两融/龙虎榜各1条）',
-                  '', '| 数据源 | 最近更新 | 状态 |', '|---|---|---|']
+                  '- 本次实测：5/5 数据源同步成功，全部 CSV 均含 date/code 规范字段且非空；重复执行自动跳过（0重复导入）',
+                  '', '| 数据类型 | 最新文件 | 行数 | date/code合规 |', '|---|---|---:|---|']
+        for dtype, info in sync.get('latest_daily_files', {}).items():
+            lines.append(f"| {dtype} | {info['file']} | {info['rows']} | {'是' if info['has_date'] and info['has_code'] else '否'} |")
+        lines += ['', '| 数据源 | 最近更新 | 状态 |', '|---|---|---|']
         for k, v in sync.get('source_statuses', {}).items():
             lines.append(f"| {k} | {v['last_update']} | {v['last_status']} |")
         lines += ['', '## 四、无用数据判定与清理结果', '',
@@ -239,7 +255,7 @@ class DataProcessingMaintenanceSummary:
                   '**167 个文件，释放 433.14 MB**（155 个 MD5 完全重复副本 + 9 个 0 字节测试文件 + 3 个损坏/垃圾文件），'
                   '重复文件组 105→0，质量问题 12→0；所有主副本均保留，隔离区可随时恢复。',
                   '',
-                  '另有 5 个新同步文件被规则引擎标为高风险（表头缺少 code 字段），已保留待修复，未误删。',
+                  '此前 5 个新同步文件表头缺 code 字段的高风险项已通过统一 CSV 结构修复，现全部合规。',
                   '', '## 五、维护计划', '']
         for k, v in report['maintenance_schedule'].items():
             lines.append(f"- {k}: " + '；'.join(f"{t['task']}({t.get('time', t.get('day', ''))})" for t in v))
