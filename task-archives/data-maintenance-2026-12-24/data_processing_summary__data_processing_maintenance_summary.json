@@ -1,0 +1,404 @@
+{
+  "report_generated_time": "2026-12-24T02:16:13.155366",
+  "project_root": "D:\\新建文件夹\\2026-12-18-21-58-36",
+  "data_scope": {
+    "summary": {
+      "total_files": 5891,
+      "total_size_mb": 1405.57,
+      "total_size_gb": 0.8,
+      "directory_count": 3,
+      "file_types_count": 11,
+      "duplicate_files_count": 0,
+      "data_quality_issues_count": 0
+    },
+    "directories": {
+      "main_data": {
+        "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output",
+        "file_count": 5853,
+        "total_size_mb": 1398.72,
+        "total_size_gb": 0.8
+      },
+      "backup": {
+        "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\multi_source_backup",
+        "file_count": 6,
+        "total_size_mb": 0.09,
+        "total_size_gb": 0.0
+      },
+      "douyin_data": {
+        "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new",
+        "file_count": 32,
+        "total_size_mb": 6.76,
+        "total_size_gb": 0.0
+      }
+    },
+    "files_by_type": {
+      "financial_data": 5215,
+      "python_script": 39,
+      "structured_data": 200,
+      "web_page": 20,
+      "markdown": 54,
+      "text": 47,
+      "system_log": 64,
+      "unknown": 41,
+      "audio": 44,
+      "video": 32,
+      "image": 135
+    },
+    "duplicate_groups": 0,
+    "quality_issues": 0,
+    "largest_files": [
+      {
+        "filename": "video.mp4",
+        "size_mb": 151.78
+      },
+      {
+        "filename": "video.mp4",
+        "size_mb": 86.08
+      },
+      {
+        "filename": "video.mp4",
+        "size_mb": 85.93
+      },
+      {
+        "filename": "主板股票_2025.xlsx",
+        "size_mb": 41.54
+      },
+      {
+        "filename": "主板股票_2026.xlsx",
+        "size_mb": 41.08
+      },
+      {
+        "filename": "主板股票_2024.xlsx",
+        "size_mb": 40.94
+      },
+      {
+        "filename": "video.mp4",
+        "size_mb": 40.48
+      },
+      {
+        "filename": "主板股票_2022.xlsx",
+        "size_mb": 39.86
+      },
+      {
+        "filename": "主板股票_2023.xlsx",
+        "size_mb": 39.29
+      },
+      {
+        "filename": "主板股票_2021.xlsx",
+        "size_mb": 38.65
+      }
+    ]
+  },
+  "standardization_rules": {
+    "source_to_target_mapping": {
+      "output/": "data/processed/",
+      "multi_source_backup/": "data/backup/",
+      "douyin_new/": "data/raw/douyin/"
+    },
+    "estimated_workload": {
+      "output/": {
+        "file_count": 6018,
+        "size_mb": 1832.03,
+        "estimated_time_minutes": 60
+      },
+      "multi_source_backup/": {
+        "file_count": 6,
+        "size_mb": 0.1,
+        "estimated_time_minutes": 10
+      },
+      "douyin_new/": {
+        "file_count": 34,
+        "size_mb": 8.99,
+        "estimated_time_minutes": 10
+      }
+    },
+    "rules": {
+      "standard_structure": {
+        "data/": [
+          "raw/",
+          "processed/",
+          "daily/",
+          "historical/",
+          "backup/",
+          "temp/"
+        ],
+        "reports/": [
+          "daily/",
+          "weekly/",
+          "monthly/",
+          "quarterly/",
+          "annual/"
+        ],
+        "logs/": [
+          "system/",
+          "data/",
+          "errors/"
+        ],
+        "scripts/": [
+          "data_processing/",
+          "analysis/",
+          "automation/"
+        ],
+        "config/": [
+          "data_sources/",
+          "processing_rules/",
+          "quality_rules/"
+        ]
+      },
+      "naming_conventions": {
+        "stock_data": "STOCK_{code}_{date}_{type}.csv",
+        "etf_data": "ETF_{code}_{date}_{type}.csv",
+        "northbound_data": "NORTHBOUND_{date}_{type}.csv",
+        "dragon_tiger_data": "DRAGON_TIGER_{date}_{type}.csv",
+        "margin_data": "MARGIN_{date}_{type}.csv",
+        "daily_report": "DAILY_REPORT_{date}.csv",
+        "backup_file": "BACKUP_{date}_{hash}.csv"
+      },
+      "quality_rules": {
+        "required_fields": [
+          "date",
+          "code"
+        ],
+        "date_format": "%Y-%m-%d",
+        "numeric_fields": [
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "amount"
+        ]
+      }
+    }
+  },
+  "daily_update_mechanism": {
+    "recent_syncs": [
+      {
+        "source_name": "新浪股票数据",
+        "data_type": "stock",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "新浪ETF数据",
+        "data_type": "etf",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "通达信两融数据",
+        "data_type": "margin",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "东方财富北向资金",
+        "data_type": "northbound",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "通达信龙虎榜",
+        "data_type": "dragon_tiger",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      }
+    ],
+    "source_statuses": {
+      "新浪股票数据": {
+        "last_update": "2026-12-24",
+        "last_status": "success"
+      },
+      "新浪ETF数据": {
+        "last_update": "2026-12-24",
+        "last_status": "success"
+      },
+      "通达信两融数据": {
+        "last_update": "2026-12-24",
+        "last_status": "success"
+      },
+      "东方财富北向资金": {
+        "last_update": "2026-12-24",
+        "last_status": "success"
+      },
+      "通达信龙虎榜": {
+        "last_update": "2026-12-24",
+        "last_status": "success"
+      }
+    },
+    "sync_db": "D:\\新建文件夹\\2026-12-18-21-58-36\\sync_records.db",
+    "log_file": "D:\\新建文件夹\\2026-12-18-21-58-36\\logs\\data\\daily_sync.log",
+    "mechanism": {
+      "schedule": "每日 09:30（交易日盘前）",
+      "deduplication": "按 (source_name, sync_date, status=success) 查重 + 文件 MD5 哈希",
+      "parallel": "ThreadPoolExecutor(max_workers=5)",
+      "fallback": "按数据源独立异常处理，单源失败不影响其他源",
+      "target_dir": "data_standardized/data/daily/{data_type}/"
+    }
+  },
+  "cleanup_results": {
+    "latest_pre_delete_list": {
+      "generated_time": "2026-12-24T00:41:15.207640",
+      "total_candidates": 5,
+      "total_size_mb": 0.0,
+      "total_size_gb": 0.0,
+      "risk_distribution": {
+        "high": 5,
+        "medium": 0,
+        "low": 0
+      },
+      "type_distribution": {
+        "data": 5
+      },
+      "rule_distribution": {
+        "incomplete_data": 5
+      },
+      "candidates": [
+        {
+          "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\data_standardized\\data\\daily\\dragon_tiger\\dragon_tiger_2026-12-24.csv",
+          "file_size_mb": 0.0,
+          "file_type": "data",
+          "risk_level": "high",
+          "recommendation": "高风险：清理不完整的数据文件，建议手动确认后删除",
+          "match_rule": "incomplete_data"
+        },
+        {
+          "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\data_standardized\\data\\daily\\etf\\etf_2026-12-24.csv",
+          "file_size_mb": 0.0,
+          "file_type": "data",
+          "risk_level": "high",
+          "recommendation": "高风险：清理不完整的数据文件，建议手动确认后删除",
+          "match_rule": "incomplete_data"
+        },
+        {
+          "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\data_standardized\\data\\daily\\margin\\margin_2026-12-24.csv",
+          "file_size_mb": 0.0,
+          "file_type": "data",
+          "risk_level": "high",
+          "recommendation": "高风险：清理不完整的数据文件，建议手动确认后删除",
+          "match_rule": "incomplete_data"
+        },
+        {
+          "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\data_standardized\\data\\daily\\northbound\\northbound_2026-12-24.csv",
+          "file_size_mb": 0.0,
+          "file_type": "data",
+          "risk_level": "high",
+          "recommendation": "高风险：清理不完整的数据文件，建议手动确认后删除",
+          "match_rule": "incomplete_data"
+        },
+        {
+          "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\data_standardized\\data\\daily\\stock\\stock_2026-12-24.csv",
+          "file_size_mb": 0.0,
+          "file_type": "data",
+          "risk_level": "high",
+          "recommendation": "高风险：清理不完整的数据文件，建议手动确认后删除",
+          "match_rule": "incomplete_data"
+        }
+      ]
+    },
+    "execution_history": [
+      {
+        "session_id": "cleanup_20261224_021452",
+        "start_time": "2026-12-24T02:14:52",
+        "end_time": "2026-12-24T02:15:16.819676",
+        "files_cleaned": 0,
+        "space_freed_mb": 0.0,
+        "status": "completed"
+      }
+    ],
+    "executed_sessions": [
+      {
+        "session_id": "cleanup_20261224_021452",
+        "start_time": "2026-12-24T02:14:52",
+        "end_time": "2026-12-24T02:15:16.819676",
+        "candidates": "167",
+        "cleaned": "167",
+        "freed_mb": "433.14",
+        "status": "completed",
+        "list_file": "data_cleanup\\to_cleanup_list_20261224_021455.json"
+      }
+    ],
+    "trash_dir": "D:\\新建文件夹\\2026-12-18-21-58-36\\data_cleanup\\trash",
+    "rules": [
+      {
+        "name": "empty_files",
+        "condition": "size=0",
+        "action": "delete",
+        "priority": 1
+      },
+      {
+        "name": "temp_files",
+        "condition": "ext in [.tmp,.temp,.bak]",
+        "action": "delete",
+        "priority": 1
+      },
+      {
+        "name": "incomplete_data",
+        "condition": "CSV 缺必需字段/解析失败",
+        "action": "delete",
+        "priority": 1
+      },
+      {
+        "name": "old_logs",
+        "condition": "age>=30天",
+        "action": "archive",
+        "priority": 2
+      },
+      {
+        "name": "duplicate_files",
+        "condition": "MD5重复",
+        "action": "delete_oldest",
+        "priority": 2
+      },
+      {
+        "name": "old_backups",
+        "condition": "age>=90天",
+        "action": "delete",
+        "priority": 3
+      }
+    ],
+    "safety": "删除前生成待清理清单JSON（含风险等级与处理建议），confirm=False 默认不执行；高风险项需人工确认"
+  },
+  "maintenance_schedule": {
+    "daily": [
+      {
+        "task": "数据同步",
+        "time": "09:30",
+        "tool": "daily_data_sync.py"
+      }
+    ],
+    "weekly": [
+      {
+        "task": "清理清单分析",
+        "day": "周一",
+        "tool": "data_cleanup_tool_main.py"
+      },
+      {
+        "task": "数据质量检查",
+        "day": "周三",
+        "tool": "data_asset_inventory_simple.py"
+      }
+    ],
+    "monthly": [
+      {
+        "task": "归档与过期清理",
+        "day": "月末",
+        "tool": "data_cleanup_tool.py"
+      }
+    ],
+    "quarterly": [
+      {
+        "task": "全面资产盘点",
+        "tool": "data_asset_inventory_simple.py"
+      }
+    ]
+  },
+  "recommendations": [
+    "执行标准化迁移（data_standardization.execute_standardization(confirm=True)）",
+    "配置每日 09:30 Windows 计划任务调用 daily_data_sync.py",
+    "每周一运行 data_cleanup_tool_main.py 生成待清理清单，人工确认后再执行删除",
+    "修复新浪行情解析（当前股票/ETF返回0条），避免空数据落盘",
+    "修正新同步数据的 CSV 表头使其符合 date/code 必需字段规范",
+    "定期备份 sync_records.db 与 cleanup_records.db 日志库"
+  ]
+}
