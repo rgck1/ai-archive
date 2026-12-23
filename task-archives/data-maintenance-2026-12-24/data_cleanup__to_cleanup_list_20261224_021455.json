@@ -1,0 +1,1689 @@
+{
+  "session_id": "cleanup_20261224_021452",
+  "generated_time": "2026-12-24T02:14:55.398399",
+  "total_files": 167,
+  "total_size_mb": 433.15,
+  "risk_levels": {
+    "low": 167,
+    "medium": 0,
+    "high": 0
+  },
+  "rules": {
+    "duplicate_md5": 155,
+    "empty_file": 9,
+    "invalid_or_garbage": 3
+  },
+  "items": [
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-write-test-04c3148284b95bcb95e7413a32926dfc",
+      "size_bytes": 0,
+      "size_mb": 0.0,
+      "file_hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rule": "empty_file",
+      "risk_level": "low",
+      "keep_master": null,
+      "reason": "0字节临时测试文件"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-write-test-1fbebaf8dfffb70d4b5212aba4b06642",
+      "size_bytes": 0,
+      "size_mb": 0.0,
+      "file_hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rule": "empty_file",
+      "risk_level": "low",
+      "keep_master": null,
+      "reason": "0字节临时测试文件"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-write-test-9a071cba5e46b8a79bd7ce3053fe15a7",
+      "size_bytes": 0,
+      "size_mb": 0.0,
+      "file_hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rule": "empty_file",
+      "risk_level": "low",
+      "keep_master": null,
+      "reason": "0字节临时测试文件"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-write-test-b5d6862ae68548221461c2540643916e",
+      "size_bytes": 0,
+      "size_mb": 0.0,
+      "file_hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rule": "empty_file",
+      "risk_level": "low",
+      "keep_master": null,
+      "reason": "0字节临时测试文件"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-write-test-e4f815c9c90a9b9251cf061378f7d119",
+      "size_bytes": 0,
+      "size_mb": 0.0,
+      "file_hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rule": "empty_file",
+      "risk_level": "low",
+      "keep_master": null,
+      "reason": "0字节临时测试文件"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-write-test-ec693ac4662eaee5384cf3f513ac02fa",
+      "size_bytes": 0,
+      "size_mb": 0.0,
+      "file_hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rule": "empty_file",
+      "risk_level": "low",
+      "keep_master": null,
+      "reason": "0字节临时测试文件"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-write-test-ed8df7e187832da13f1042e632e248bc",
+      "size_bytes": 0,
+      "size_mb": 0.0,
+      "file_hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rule": "empty_file",
+      "risk_level": "low",
+      "keep_master": null,
+      "reason": "0字节临时测试文件"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-write-test-faffa9ae6e6f254d129d87360707a575",
+      "size_bytes": 0,
+      "size_mb": 0.0,
+      "file_hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rule": "empty_file",
+      "risk_level": "low",
+      "keep_master": null,
+      "reason": "0字节临时测试文件"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-write-test-ff8adc1602882b3d3871ca718ce0f343",
+      "size_bytes": 0,
+      "size_mb": 0.0,
+      "file_hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rule": "empty_file",
+      "risk_level": "low",
+      "keep_master": null,
+      "reason": "0字节临时测试文件"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\_stage_upload4\\troubleshooting-2026-12-18\\免费模型不可用排查说明.md",
+      "size_bytes": 3476,
+      "size_mb": 0.0033,
+      "file_hash": "b338e6fabee55877838652eb7d5f2c2f",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\免费模型不可用排查说明.md",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\basis_series.csv",
+      "size_bytes": 361344,
+      "size_mb": 0.3446,
+      "file_hash": "8dc4215695b27b31b8e359a1e73d77c7",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\basis_series.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\dividend_lowvol.csv",
+      "size_bytes": 42743,
+      "size_mb": 0.0408,
+      "file_hash": "ed9451b65cdc9d86e7df7dca90aa9e1c",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\dividend_lowvol.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\fetch_basis.py",
+      "size_bytes": 2008,
+      "size_mb": 0.0019,
+      "file_hash": "ad4dbd6a0c78390f0b6e6ef072b98669",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\fetch_basis.py",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\fetch_futures_hold.py",
+      "size_bytes": 1553,
+      "size_mb": 0.0015,
+      "file_hash": "438074784055e29b07a445e6dfab2cf4",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\fetch_futures_hold.py",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\fetch_iv_skew.py",
+      "size_bytes": 3060,
+      "size_mb": 0.0029,
+      "file_hash": "2c6209816d0317f8769f96bf916928b9",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\fetch_iv_skew.py",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\fund_flow_market.csv",
+      "size_bytes": 16944,
+      "size_mb": 0.0162,
+      "file_hash": "da6fa05c185e990b38c5e77b672f7305",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\fund_flow_market.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\futures_hold_ratio.csv",
+      "size_bytes": 110140,
+      "size_mb": 0.105,
+      "file_hash": "b5e9e0effaa5a9e0c0530d654abb5c90",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\futures_hold_ratio.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\gen_dashboard.py",
+      "size_bytes": 7930,
+      "size_mb": 0.0076,
+      "file_hash": "11e3d0a84e1571907dac52440e542823",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\gen_dashboard.py",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\gen_report.py",
+      "size_bytes": 12861,
+      "size_mb": 0.0123,
+      "file_hash": "e3f5d899e5bec06d02ab76e38219e325",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\gen_report.py",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\iv_skew_50etf.csv",
+      "size_bytes": 91613,
+      "size_mb": 0.0874,
+      "file_hash": "a8dcea60b068dbc18aea6dd6dc2831b5",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\iv_skew_50etf.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\option_pcr_50etf.csv",
+      "size_bytes": 66195,
+      "size_mb": 0.0631,
+      "file_hash": "8e910a1c0619e1e18201e75117d24dfd",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\option_pcr_50etf.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\signals.py",
+      "size_bytes": 8368,
+      "size_mb": 0.008,
+      "file_hash": "826446093b8f3c58e24ca6c0251754aa",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\signals.py",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_backup\\small_cap.csv",
+      "size_bytes": 43432,
+      "size_mb": 0.0414,
+      "file_hash": "cbfda00cecd900f9df6c64aa7cc7145f",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\small_cap.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\000001_daily.csv",
+      "size_bytes": 239560,
+      "size_mb": 0.2285,
+      "file_hash": "f3c9917e625e4ec8be45cdc4266abbf0",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000001_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\000001_daily.csv",
+      "size_bytes": 239560,
+      "size_mb": 0.2285,
+      "file_hash": "f3c9917e625e4ec8be45cdc4266abbf0",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000001_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\000001_index.csv",
+      "size_bytes": 180469,
+      "size_mb": 0.1721,
+      "file_hash": "9f0e2e3c0f7ffec07897d52064294b2d",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000001_index.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\000001_index.csv",
+      "size_bytes": 180469,
+      "size_mb": 0.1721,
+      "file_hash": "9f0e2e3c0f7ffec07897d52064294b2d",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000001_index.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\000002_daily.csv",
+      "size_bytes": 221280,
+      "size_mb": 0.211,
+      "file_hash": "239106bc5827059ea0860f58636c996c",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000002_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\000002_daily.csv",
+      "size_bytes": 221280,
+      "size_mb": 0.211,
+      "file_hash": "239106bc5827059ea0860f58636c996c",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000002_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\000300_index.csv",
+      "size_bytes": 180124,
+      "size_mb": 0.1718,
+      "file_hash": "10c528c3ee5c2a7e97dd4de853bb767a",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000300_index.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\000300_index.csv",
+      "size_bytes": 180124,
+      "size_mb": 0.1718,
+      "file_hash": "10c528c3ee5c2a7e97dd4de853bb767a",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000300_index.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\000568_daily.csv",
+      "size_bytes": 246183,
+      "size_mb": 0.2348,
+      "file_hash": "c68a0cbc8ae7cc86f565d08a0f055264",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000568_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\000568_daily.csv",
+      "size_bytes": 246183,
+      "size_mb": 0.2348,
+      "file_hash": "c68a0cbc8ae7cc86f565d08a0f055264",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000568_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\000852_index.csv",
+      "size_bytes": 180229,
+      "size_mb": 0.1719,
+      "file_hash": "56f06bb2a020ab01b5d5b96efb52642e",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000852_index.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\000852_index.csv",
+      "size_bytes": 180229,
+      "size_mb": 0.1719,
+      "file_hash": "56f06bb2a020ab01b5d5b96efb52642e",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000852_index.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\000858_daily.csv",
+      "size_bytes": 245740,
+      "size_mb": 0.2344,
+      "file_hash": "0327b458d88cfd132c579d18a32e4be4",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000858_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\000858_daily.csv",
+      "size_bytes": 245740,
+      "size_mb": 0.2344,
+      "file_hash": "0327b458d88cfd132c579d18a32e4be4",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000858_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\000895_daily.csv",
+      "size_bytes": 236305,
+      "size_mb": 0.2254,
+      "file_hash": "c57e5d0bb407c81f191a415acb8cb41c",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000895_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\000895_daily.csv",
+      "size_bytes": 236305,
+      "size_mb": 0.2254,
+      "file_hash": "c57e5d0bb407c81f191a415acb8cb41c",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000895_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\000905_index.csv",
+      "size_bytes": 179952,
+      "size_mb": 0.1716,
+      "file_hash": "fcc1b2df0ecbeb1fe8fa348b3d4b0bb2",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000905_index.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\000905_index.csv",
+      "size_bytes": 179952,
+      "size_mb": 0.1716,
+      "file_hash": "fcc1b2df0ecbeb1fe8fa348b3d4b0bb2",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\000905_index.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002007_daily.csv",
+      "size_bytes": 242366,
+      "size_mb": 0.2311,
+      "file_hash": "cf2c8f42e187eae40eccb5a99d6b8ae8",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002007_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002007_daily.csv",
+      "size_bytes": 242366,
+      "size_mb": 0.2311,
+      "file_hash": "cf2c8f42e187eae40eccb5a99d6b8ae8",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002007_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002230_daily.csv",
+      "size_bytes": 242575,
+      "size_mb": 0.2313,
+      "file_hash": "938187e89c59b2d5b6566171f53f3885",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002230_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002230_daily.csv",
+      "size_bytes": 242575,
+      "size_mb": 0.2313,
+      "file_hash": "938187e89c59b2d5b6566171f53f3885",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002230_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002236_daily.csv",
+      "size_bytes": 240040,
+      "size_mb": 0.2289,
+      "file_hash": "c82a77da43931af0b01ae5abd700bf90",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002236_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002236_daily.csv",
+      "size_bytes": 240040,
+      "size_mb": 0.2289,
+      "file_hash": "c82a77da43931af0b01ae5abd700bf90",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002236_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002304_daily.csv",
+      "size_bytes": 238074,
+      "size_mb": 0.227,
+      "file_hash": "6fc244f1e72b1a01de53b1f16e2aba3c",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002304_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002304_daily.csv",
+      "size_bytes": 238074,
+      "size_mb": 0.227,
+      "file_hash": "6fc244f1e72b1a01de53b1f16e2aba3c",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002304_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002352_daily.csv",
+      "size_bytes": 240006,
+      "size_mb": 0.2289,
+      "file_hash": "1599de3b3dae95d56deb487f3047eab4",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002352_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002352_daily.csv",
+      "size_bytes": 240006,
+      "size_mb": 0.2289,
+      "file_hash": "1599de3b3dae95d56deb487f3047eab4",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002352_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002371_daily.csv",
+      "size_bytes": 245451,
+      "size_mb": 0.2341,
+      "file_hash": "d447c0d07bd22afb3d339af3556644ea",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002371_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002371_daily.csv",
+      "size_bytes": 245451,
+      "size_mb": 0.2341,
+      "file_hash": "d447c0d07bd22afb3d339af3556644ea",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002371_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002399_daily.csv",
+      "size_bytes": 234738,
+      "size_mb": 0.2239,
+      "file_hash": "dea36ac7d64b26a02f32322eda4bdd62",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002399_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002399_daily.csv",
+      "size_bytes": 234738,
+      "size_mb": 0.2239,
+      "file_hash": "dea36ac7d64b26a02f32322eda4bdd62",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002399_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002415_daily.csv",
+      "size_bytes": 241862,
+      "size_mb": 0.2307,
+      "file_hash": "07cbf8a82c27dbef33f2073913d2f16b",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002415_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002415_daily.csv",
+      "size_bytes": 241862,
+      "size_mb": 0.2307,
+      "file_hash": "07cbf8a82c27dbef33f2073913d2f16b",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002415_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002456_daily.csv",
+      "size_bytes": 209753,
+      "size_mb": 0.2,
+      "file_hash": "a78cc35a492c6feabb29cc76da1402d0",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002456_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002456_daily.csv",
+      "size_bytes": 209753,
+      "size_mb": 0.2,
+      "file_hash": "a78cc35a492c6feabb29cc76da1402d0",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002456_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002460_daily.csv",
+      "size_bytes": 242017,
+      "size_mb": 0.2308,
+      "file_hash": "0eea3e5a1b2f53e6f6e841850cd89af1",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002460_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002460_daily.csv",
+      "size_bytes": 242017,
+      "size_mb": 0.2308,
+      "file_hash": "0eea3e5a1b2f53e6f6e841850cd89af1",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002460_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002475_daily.csv",
+      "size_bytes": 243171,
+      "size_mb": 0.2319,
+      "file_hash": "29a78995221c94854d8b1b8556ae4c2b",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002475_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002475_daily.csv",
+      "size_bytes": 243171,
+      "size_mb": 0.2319,
+      "file_hash": "29a78995221c94854d8b1b8556ae4c2b",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002475_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002594_daily.csv",
+      "size_bytes": 240222,
+      "size_mb": 0.2291,
+      "file_hash": "38d748a43f5999733c43aef0d9cd3b88",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002594_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002594_daily.csv",
+      "size_bytes": 240222,
+      "size_mb": 0.2291,
+      "file_hash": "38d748a43f5999733c43aef0d9cd3b88",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002594_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002714_daily.csv",
+      "size_bytes": 239671,
+      "size_mb": 0.2286,
+      "file_hash": "9b60fe63b7f678e75dbb305f09e17222",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002714_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002714_daily.csv",
+      "size_bytes": 239671,
+      "size_mb": 0.2286,
+      "file_hash": "9b60fe63b7f678e75dbb305f09e17222",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002714_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002821_daily.csv",
+      "size_bytes": 242428,
+      "size_mb": 0.2312,
+      "file_hash": "550812cb4642fda3e4fddd52afd3adf1",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002821_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002821_daily.csv",
+      "size_bytes": 242428,
+      "size_mb": 0.2312,
+      "file_hash": "550812cb4642fda3e4fddd52afd3adf1",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002821_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002841_daily.csv",
+      "size_bytes": 237333,
+      "size_mb": 0.2263,
+      "file_hash": "985a56d9dfb2d8a46fececd7d81d19c2",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002841_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002841_daily.csv",
+      "size_bytes": 237333,
+      "size_mb": 0.2263,
+      "file_hash": "985a56d9dfb2d8a46fececd7d81d19c2",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002841_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\002847_daily.csv",
+      "size_bytes": 238279,
+      "size_mb": 0.2272,
+      "file_hash": "27980926ccc1d3443e6ce9d310123645",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002847_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\002847_daily.csv",
+      "size_bytes": 238279,
+      "size_mb": 0.2272,
+      "file_hash": "27980926ccc1d3443e6ce9d310123645",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\002847_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\300750_daily.csv",
+      "size_bytes": 244427,
+      "size_mb": 0.2331,
+      "file_hash": "dcca4eb185fbec2074ab8840aff19b30",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\300750_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\300750_daily.csv",
+      "size_bytes": 244427,
+      "size_mb": 0.2331,
+      "file_hash": "dcca4eb185fbec2074ab8840aff19b30",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\300750_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\399006_index.csv",
+      "size_bytes": 181606,
+      "size_mb": 0.1732,
+      "file_hash": "ef43c278cd108422909a3bdb796f73e1",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\399006_index.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\399006_index.csv",
+      "size_bytes": 181606,
+      "size_mb": 0.1732,
+      "file_hash": "ef43c278cd108422909a3bdb796f73e1",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\399006_index.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600000_daily.csv",
+      "size_bytes": 231477,
+      "size_mb": 0.2208,
+      "file_hash": "d0c9bfdbb01014ca13188f24eee22168",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600000_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600000_daily.csv",
+      "size_bytes": 231477,
+      "size_mb": 0.2208,
+      "file_hash": "d0c9bfdbb01014ca13188f24eee22168",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600000_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600011_daily.csv",
+      "size_bytes": 233136,
+      "size_mb": 0.2223,
+      "file_hash": "dc4cb4b95829dadc288eac0da4907216",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600011_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600011_daily.csv",
+      "size_bytes": 233136,
+      "size_mb": 0.2223,
+      "file_hash": "dc4cb4b95829dadc288eac0da4907216",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600011_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600016_daily.csv",
+      "size_bytes": 230563,
+      "size_mb": 0.2199,
+      "file_hash": "ae6fcd259867d6bd98f3df7a0589acc7",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600016_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600016_daily.csv",
+      "size_bytes": 230563,
+      "size_mb": 0.2199,
+      "file_hash": "ae6fcd259867d6bd98f3df7a0589acc7",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600016_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600019_daily.csv",
+      "size_bytes": 234588,
+      "size_mb": 0.2237,
+      "file_hash": "ee8bfe1d1fe4aab894f2376f0b0df6c9",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600019_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600019_daily.csv",
+      "size_bytes": 234588,
+      "size_mb": 0.2237,
+      "file_hash": "ee8bfe1d1fe4aab894f2376f0b0df6c9",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600019_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600028_daily.csv",
+      "size_bytes": 235663,
+      "size_mb": 0.2247,
+      "file_hash": "e3b8296073183176079c43f358f647fd",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600028_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600028_daily.csv",
+      "size_bytes": 235663,
+      "size_mb": 0.2247,
+      "file_hash": "e3b8296073183176079c43f358f647fd",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600028_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600029_daily.csv",
+      "size_bytes": 197217,
+      "size_mb": 0.1881,
+      "file_hash": "00116505195ad8611941281126e02df6",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600029_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600029_daily.csv",
+      "size_bytes": 197217,
+      "size_mb": 0.1881,
+      "file_hash": "00116505195ad8611941281126e02df6",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600029_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600030_daily.csv",
+      "size_bytes": 242822,
+      "size_mb": 0.2316,
+      "file_hash": "4f0434bcc2adc75c7cd117b62a34ef53",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600030_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600030_daily.csv",
+      "size_bytes": 242822,
+      "size_mb": 0.2316,
+      "file_hash": "4f0434bcc2adc75c7cd117b62a34ef53",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600030_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600031_daily.csv",
+      "size_bytes": 241159,
+      "size_mb": 0.23,
+      "file_hash": "9f1a90e5508e7260f73a753494ce6da9",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600031_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600031_daily.csv",
+      "size_bytes": 241159,
+      "size_mb": 0.23,
+      "file_hash": "9f1a90e5508e7260f73a753494ce6da9",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600031_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600036_daily.csv",
+      "size_bytes": 237269,
+      "size_mb": 0.2263,
+      "file_hash": "6a25a89f9b97a452db7dd6c8dc24d65d",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600036_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600036_daily.csv",
+      "size_bytes": 237269,
+      "size_mb": 0.2263,
+      "file_hash": "6a25a89f9b97a452db7dd6c8dc24d65d",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600036_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600039_daily.csv",
+      "size_bytes": 235220,
+      "size_mb": 0.2243,
+      "file_hash": "dccf1057b0c866e9b8a02946144c5d24",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600039_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600039_daily.csv",
+      "size_bytes": 235220,
+      "size_mb": 0.2243,
+      "file_hash": "dccf1057b0c866e9b8a02946144c5d24",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600039_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600050_daily.csv",
+      "size_bytes": 233656,
+      "size_mb": 0.2228,
+      "file_hash": "a00c42ab004831cf492c348d39f7892e",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600050_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600050_daily.csv",
+      "size_bytes": 233656,
+      "size_mb": 0.2228,
+      "file_hash": "a00c42ab004831cf492c348d39f7892e",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600050_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600519_daily.csv",
+      "size_bytes": 252671,
+      "size_mb": 0.241,
+      "file_hash": "9402270022c2177184fd0f9dd4f8e5f8",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600519_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600519_daily.csv",
+      "size_bytes": 252671,
+      "size_mb": 0.241,
+      "file_hash": "9402270022c2177184fd0f9dd4f8e5f8",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600519_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600887_daily.csv",
+      "size_bytes": 241570,
+      "size_mb": 0.2304,
+      "file_hash": "f0f44a1fd79499165d37051b809d3134",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600887_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600887_daily.csv",
+      "size_bytes": 241570,
+      "size_mb": 0.2304,
+      "file_hash": "f0f44a1fd79499165d37051b809d3134",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600887_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\600958_daily.csv",
+      "size_bytes": 236421,
+      "size_mb": 0.2255,
+      "file_hash": "2f0b90574f99eb00ea2808672f40a15d",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600958_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\600958_daily.csv",
+      "size_bytes": 236421,
+      "size_mb": 0.2255,
+      "file_hash": "2f0b90574f99eb00ea2808672f40a15d",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\600958_daily.csv",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\data_manifest.json",
+      "size_bytes": 1147,
+      "size_mb": 0.0011,
+      "file_hash": "ff7746898b4ed2534c7137eb2a00f0e4",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\data_manifest.json",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\data_manifest.json",
+      "size_bytes": 1147,
+      "size_mb": 0.0011,
+      "file_hash": "ff7746898b4ed2534c7137eb2a00f0e4",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\data_manifest.json",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\data_quality_report.json",
+      "size_bytes": 66732,
+      "size_mb": 0.0636,
+      "file_hash": "259709838aae3c5014cf4a7e441a3860",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\data_quality_report.json",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\data_quality_report.json",
+      "size_bytes": 66732,
+      "size_mb": 0.0636,
+      "file_hash": "259709838aae3c5014cf4a7e441a3860",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\data_quality_report.json",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100024\\data_summary_report.json",
+      "size_bytes": 370,
+      "size_mb": 0.0004,
+      "file_hash": "9f43bec0a20f91ad7e07902073d723c4",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\data_summary_report.json",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\backup\\backup_20261222_100517\\data_summary_report.json",
+      "size_bytes": 370,
+      "size_mb": 0.0004,
+      "file_hash": "9f43bec0a20f91ad7e07902073d723c4",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\practical_data\\data_summary_report.json",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\.playwright-cli\\.gitignore",
+      "size_bytes": 2,
+      "size_mb": 0.0,
+      "file_hash": "b3136a962c78ed1216a17f6c0e30b9c0",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-cli\\.gitignore",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\02_7718662271497116506\\output.mp4",
+      "size_bytes": 2103364,
+      "size_mb": 2.0059,
+      "file_hash": "6984546c2f7239031e093cadca3764d1",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\02_7718662271497116506\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\03_7718258071173060582\\output.mp4",
+      "size_bytes": 862523,
+      "size_mb": 0.8226,
+      "file_hash": "decc6041cf05031a7a4eeaa89d40b16c",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\03_7718258071173060582\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\05_7717982721994351770\\output.mp4",
+      "size_bytes": 1203975,
+      "size_mb": 1.1482,
+      "file_hash": "a2f1e04090ac0f3dcb3cb9b3a888c8a5",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\05_7717982721994351770\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\06_7717830329956612314\\output.mp4",
+      "size_bytes": 1470610,
+      "size_mb": 1.4025,
+      "file_hash": "7dbd769731b445e5647dfb72371dc303",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\06_7717830329956612314\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\09_7717610718521995878\\output.mp4",
+      "size_bytes": 1181805,
+      "size_mb": 1.1271,
+      "file_hash": "504371f7413a325bad5690ec2a2e068d",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\09_7717610718521995878\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\10_7717463624391282267\\output.mp4",
+      "size_bytes": 1267632,
+      "size_mb": 1.2089,
+      "file_hash": "d6ff19240451a669d8fc582ba9ea5118",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\10_7717463624391282267\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\13_7717241844539133427\\output.mp4",
+      "size_bytes": 1100235,
+      "size_mb": 1.0493,
+      "file_hash": "107203a2bb59c88dad6f3ce4dfa30821",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\13_7717241844539133427\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\14_7717091107415295475\\output.mp4",
+      "size_bytes": 1070666,
+      "size_mb": 1.0211,
+      "file_hash": "41ab7956dd6babcddb65b5edd779d9e0",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\14_7717091107415295475\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\17_7716870037441296009\\output.mp4",
+      "size_bytes": 1082618,
+      "size_mb": 1.0325,
+      "file_hash": "3422b929869b95f557aa329b9aa436b2",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\17_7716870037441296009\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\18_7716716898528268682\\output.mp4",
+      "size_bytes": 735989,
+      "size_mb": 0.7019,
+      "file_hash": "f30e142b175a8623187a18f4797bfeff",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\18_7716716898528268682\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\21_7654915510203081189\\output.mp4",
+      "size_bytes": 1694617,
+      "size_mb": 1.6161,
+      "file_hash": "db659d6b2b387bb54f8b51ae7ee892da",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\21_7654915510203081189\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\22_7200393602906721596\\output.mp4",
+      "size_bytes": 159151386,
+      "size_mb": 151.7786,
+      "file_hash": "79d1cbe514fa4b721bcf7627cfe84350",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\22_7200393602906721596\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\23_7169763212668177677\\output.mp4",
+      "size_bytes": 14759148,
+      "size_mb": 14.0754,
+      "file_hash": "a5d1bb4cb548a3ab10ea32976190a776",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\23_7169763212668177677\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\25_7310922466711407881\\output.mp4",
+      "size_bytes": 90261141,
+      "size_mb": 86.0797,
+      "file_hash": "db422cddfe36cd102cc4ad013e376c43",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\25_7310922466711407881\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\26_7439273018192399651\\output.mp4",
+      "size_bytes": 90105648,
+      "size_mb": 85.9314,
+      "file_hash": "1882bf921de8f10b340c2232309aca61",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\26_7439273018192399651\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\27_7451667823874690338\\output.mp4",
+      "size_bytes": 42443453,
+      "size_mb": 40.4772,
+      "file_hash": "99a151a013f472be3f842f6d99431296",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\27_7451667823874690338\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\audio.m4a",
+      "size_bytes": 487156,
+      "size_mb": 0.4646,
+      "file_hash": "34722ef5582e795d76d15ad911f5f7bf",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\audio.m4a",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\meta.json",
+      "size_bytes": 1997,
+      "size_mb": 0.0019,
+      "file_hash": "0b0eecbc9d86fb993b2b34a7f68af7f4",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\meta.json",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\output.mp4",
+      "size_bytes": 1444725,
+      "size_mb": 1.3778,
+      "file_hash": "84911f94654fd2a921c92657ecc177e3",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\video.mp4",
+      "size_bytes": 1444725,
+      "size_mb": 1.3778,
+      "file_hash": "84911f94654fd2a921c92657ecc177e3",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\output.mp4",
+      "size_bytes": 1444725,
+      "size_mb": 1.3778,
+      "file_hash": "84911f94654fd2a921c92657ecc177e3",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\29_7720962712377445450\\audio.m4a",
+      "size_bytes": 341653,
+      "size_mb": 0.3258,
+      "file_hash": "5b5c0abad6dc60aa6c5223eed3f2dbb8",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\audio.m4a",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\29_7720962712377445450\\meta.json",
+      "size_bytes": 2004,
+      "size_mb": 0.0019,
+      "file_hash": "48e453416f7e27b70269daac0f8e5a6e",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\meta.json",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\29_7720962712377445450\\output.mp4",
+      "size_bytes": 867132,
+      "size_mb": 0.827,
+      "file_hash": "ed226dc97f265606738fafb6be19b586",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\29_7720962712377445450\\video.mp4",
+      "size_bytes": 867132,
+      "size_mb": 0.827,
+      "file_hash": "ed226dc97f265606738fafb6be19b586",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\output.mp4",
+      "size_bytes": 867132,
+      "size_mb": 0.827,
+      "file_hash": "ed226dc97f265606738fafb6be19b586",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\29_7720962712377445450\\_frames\\f_001.jpg",
+      "size_bytes": 91275,
+      "size_mb": 0.087,
+      "file_hash": "d04bc6bd3348420344aeaf2c4d875b9a",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\frames\\f_01.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\29_7720962712377445450\\_frames\\f_002.jpg",
+      "size_bytes": 100085,
+      "size_mb": 0.0954,
+      "file_hash": "b2c85b60f778a3f7b18a3f8a0ba34a62",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\frames\\f_02.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\29_7720962712377445450\\_frames\\f_003.jpg",
+      "size_bytes": 108407,
+      "size_mb": 0.1034,
+      "file_hash": "ddb35fd25556e7e4b6b9b6727a04102f",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\frames\\f_03.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\29_7720962712377445450\\_frames\\f_004.jpg",
+      "size_bytes": 150404,
+      "size_mb": 0.1434,
+      "file_hash": "868ec748ceeb9e09546ce6447a9e21f6",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\frames\\f_04.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\29_7720962712377445450\\_frames\\f_005.jpg",
+      "size_bytes": 122859,
+      "size_mb": 0.1172,
+      "file_hash": "b0e51686ac2956d231683a2f8f8f2e28",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\frames\\f_05.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\29_7720962712377445450\\_frames\\f_006.jpg",
+      "size_bytes": 100904,
+      "size_mb": 0.0962,
+      "file_hash": "e874e0c9f5cc11ff174dc90ffba26b80",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\frames\\f_06.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\29_7720962712377445450\\_frames\\f_007.jpg",
+      "size_bytes": 119398,
+      "size_mb": 0.1139,
+      "file_hash": "f01ee1f30e8e7a359f5fc901430f63ff",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v2_etf\\frames\\f_07.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\_frames\\f_001.jpg",
+      "size_bytes": 115862,
+      "size_mb": 0.1105,
+      "file_hash": "595eb1911c9aeca5b7ccfdde4f423dc7",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\frames\\f_01.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\_frames\\f_002.jpg",
+      "size_bytes": 148769,
+      "size_mb": 0.1419,
+      "file_hash": "61b61f9b637aaae955c796b5abb3dd46",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\frames\\f_02.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\_frames\\f_003.jpg",
+      "size_bytes": 140849,
+      "size_mb": 0.1343,
+      "file_hash": "1581e8c66e542082953c8591870c9abb",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\frames\\f_03.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\_frames\\f_004.jpg",
+      "size_bytes": 138834,
+      "size_mb": 0.1324,
+      "file_hash": "5ec32725c063c32dcc3f5a031e63dfda",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\frames\\f_04.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\_frames\\f_005.jpg",
+      "size_bytes": 128429,
+      "size_mb": 0.1225,
+      "file_hash": "9ce96d3557b6929bdcb7f1c71a155079",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\frames\\f_05.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\_frames\\f_006.jpg",
+      "size_bytes": 120242,
+      "size_mb": 0.1147,
+      "file_hash": "3909773c86ced900f3d46e54ab6f185c",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\frames\\f_06.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\_frames\\f_007.jpg",
+      "size_bytes": 119141,
+      "size_mb": 0.1136,
+      "file_hash": "53aa8c9bf5c79e748c304636023e0383",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\frames\\f_07.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\_frames\\f_008.jpg",
+      "size_bytes": 130802,
+      "size_mb": 0.1247,
+      "file_hash": "5b635c6613ebce31abee019425ee6dbe",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\frames\\f_08.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\_frames\\f_009.jpg",
+      "size_bytes": 119749,
+      "size_mb": 0.1142,
+      "file_hash": "806180f5a88b1fac8f0711f3f9529081",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\frames\\f_09.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\28_7720432186269347507\\_frames\\f_010.jpg",
+      "size_bytes": 119827,
+      "size_mb": 0.1143,
+      "file_hash": "e44dd497374fdbe4f795b08e94e1b2f9",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new\\v1_zaopan\\frames\\f_10.jpg",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-cli\\page-2026-12-18T14-00-59-403Z.yml",
+      "size_bytes": 2712,
+      "size_mb": 0.0026,
+      "file_hash": "f72acc8bce4ac2bd19b1dff737b149e9",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-cli\\page-2026-12-18T16-27-49-874Z.yml",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-cli\\page-2026-12-18T14-01-37-607Z.yml",
+      "size_bytes": 2712,
+      "size_mb": 0.0026,
+      "file_hash": "f72acc8bce4ac2bd19b1dff737b149e9",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-cli\\page-2026-12-18T16-27-49-874Z.yml",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-cli\\page-2026-12-18T14-04-29-257Z.yml",
+      "size_bytes": 2712,
+      "size_mb": 0.0026,
+      "file_hash": "f72acc8bce4ac2bd19b1dff737b149e9",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-cli\\page-2026-12-18T16-27-49-874Z.yml",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-cli\\page-2026-12-18T16-27-14-865Z.yml",
+      "size_bytes": 2712,
+      "size_mb": 0.0026,
+      "file_hash": "f72acc8bce4ac2bd19b1dff737b149e9",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\.playwright-cli\\page-2026-12-18T16-27-49-874Z.yml",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\02_7720550756629122313\\output.mp4",
+      "size_bytes": 2718938,
+      "size_mb": 2.593,
+      "file_hash": "1892f9e6117985baa17673716da8757a",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\02_7720550756629122313\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\03_7701644482370548907\\output.mp4",
+      "size_bytes": 1103733,
+      "size_mb": 1.0526,
+      "file_hash": "a0c1b2875916d537ff2c23a1c873326a",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\03_7701644482370548907\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\06_7718018095511637299\\output.mp4",
+      "size_bytes": 2835651,
+      "size_mb": 2.7043,
+      "file_hash": "6cdcd43d103899a7f20871a0e1949f96",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\06_7718018095511637299\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\07_7719794693459305125\\output.mp4",
+      "size_bytes": 3136980,
+      "size_mb": 2.9917,
+      "file_hash": "1618ec93b4131bcea9aebf00d8f08f7d",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\07_7719794693459305125\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\08_7720447682644397331\\output.mp4",
+      "size_bytes": 4256445,
+      "size_mb": 4.0593,
+      "file_hash": "083c1b27bd0d6f60d06013ea485e8caf",
+      "rule": "duplicate_md5",
+      "risk_level": "low",
+      "keep_master": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\batch_out\\08_7720447682644397331\\video.mp4",
+      "reason": "MD5与主副本完全一致"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\wudim_data\\fine_tuning_results.csv",
+      "size_bytes": 2,
+      "size_mb": 0.0,
+      "file_hash": "81051bcc2cf1bedf378224b0a93e2877",
+      "rule": "invalid_or_garbage",
+      "risk_level": "low",
+      "keep_master": null,
+      "reason": "空CSV（无表头）"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\20_7721020649779417545\\_resp_269.json",
+      "size_bytes": 43,
+      "size_mb": 0.0,
+      "file_hash": "9dd4f0d335bdfff9692a013a5d0efbfe",
+      "rule": "invalid_or_garbage",
+      "risk_level": "low",
+      "keep_master": null,
+      "reason": "无效JSON（空响应）"
+    },
+    {
+      "file_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\douyin_batch\\{})",
+      "size_bytes": 630,
+      "size_mb": 0.0006,
+      "file_hash": "ccaa034b4eab92ea96a24b3348bb73fa",
+      "rule": "invalid_or_garbage",
+      "risk_level": "low",
+      "keep_master": null,
+      "reason": "异常命名垃圾文件"
+    }
+  ],
+  "executed": true
+}
