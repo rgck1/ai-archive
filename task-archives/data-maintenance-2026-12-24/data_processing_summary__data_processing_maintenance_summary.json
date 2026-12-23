@@ -1,5 +1,5 @@
 {
-  "report_generated_time": "2026-12-24T02:16:13.155366",
+  "report_generated_time": "2026-12-24T02:42:19.780341",
   "project_root": "D:\\新建文件夹\\2026-12-18-21-58-36",
   "data_scope": {
     "summary": {
@@ -174,6 +174,36 @@
   "daily_update_mechanism": {
     "recent_syncs": [
       {
+        "source_name": "通达信两融数据",
+        "data_type": "margin",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "新浪股票数据",
+        "data_type": "stock",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "东方财富北向资金",
+        "data_type": "northbound",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "新浪ETF数据",
+        "data_type": "etf",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "通达信龙虎榜",
+        "data_type": "dragon_tiger",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
         "source_name": "新浪股票数据",
         "data_type": "stock",
         "sync_date": "2026-12-24",
@@ -182,6 +212,42 @@
       {
         "source_name": "新浪ETF数据",
         "data_type": "etf",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "东方财富北向资金",
+        "data_type": "northbound",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "通达信两融数据",
+        "data_type": "margin",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "通达信龙虎榜",
+        "data_type": "dragon_tiger",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "新浪ETF数据",
+        "data_type": "etf",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "新浪股票数据",
+        "data_type": "stock",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "通达信龙虎榜",
+        "data_type": "dragon_tiger",
         "sync_date": "2026-12-24",
         "status": "success"
       },
@@ -198,6 +264,30 @@
         "status": "success"
       },
       {
+        "source_name": "新浪股票数据",
+        "data_type": "stock",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "通达信两融数据",
+        "data_type": "margin",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "东方财富北向资金",
+        "data_type": "northbound",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
+        "source_name": "新浪ETF数据",
+        "data_type": "etf",
+        "sync_date": "2026-12-24",
+        "status": "success"
+      },
+      {
         "source_name": "通达信龙虎榜",
         "data_type": "dragon_tiger",
         "sync_date": "2026-12-24",
@@ -205,32 +295,74 @@
       }
     ],
     "source_statuses": {
-      "新浪股票数据": {
+      "通达信龙虎榜": {
         "last_update": "2026-12-24",
-        "last_status": "success"
-      },
-      "新浪ETF数据": {
-        "last_update": "2026-12-24",
-        "last_status": "success"
+        "last_status": "success",
+        "error_count": 0,
+        "success_count": 3
       },
       "通达信两融数据": {
         "last_update": "2026-12-24",
-        "last_status": "success"
+        "last_status": "success",
+        "error_count": 0,
+        "success_count": 3
       },
       "东方财富北向资金": {
         "last_update": "2026-12-24",
-        "last_status": "success"
+        "last_status": "success",
+        "error_count": 0,
+        "success_count": 3
       },
-      "通达信龙虎榜": {
+      "新浪ETF数据": {
         "last_update": "2026-12-24",
-        "last_status": "success"
+        "last_status": "success",
+        "error_count": 0,
+        "success_count": 3
+      },
+      "新浪股票数据": {
+        "last_update": "2026-12-24",
+        "last_status": "success",
+        "error_count": 0,
+        "success_count": 3
+      }
+    },
+    "latest_daily_files": {
+      "dragon_tiger": {
+        "file": "dragon_tiger_2026-12-24.csv",
+        "rows": 161,
+        "has_date": true,
+        "has_code": true
+      },
+      "etf": {
+        "file": "etf_2026-12-24.csv",
+        "rows": 100,
+        "has_date": true,
+        "has_code": true
+      },
+      "margin": {
+        "file": "margin_2026-12-24.csv",
+        "rows": 200,
+        "has_date": true,
+        "has_code": true
+      },
+      "northbound": {
+        "file": "northbound_2026-12-24.csv",
+        "rows": 4,
+        "has_date": true,
+        "has_code": true
+      },
+      "stock": {
+        "file": "stock_2026-12-24.csv",
+        "rows": 100,
+        "has_date": true,
+        "has_code": true
       }
     },
     "sync_db": "D:\\新建文件夹\\2026-12-18-21-58-36\\sync_records.db",
     "log_file": "D:\\新建文件夹\\2026-12-18-21-58-36\\logs\\data\\daily_sync.log",
     "mechanism": {
-      "schedule": "每日 09:30（交易日盘前）",
-      "deduplication": "按 (source_name, sync_date, status=success) 查重 + 文件 MD5 哈希",
+      "schedule": "每日 09:30（交易日盘前；注册脚本 register_daily_sync_task.py）",
+      "deduplication": "按 (source_name/sync_date/status=success) 查重 + 文件 MD5 哈希 + 空文件自动重拉",
       "parallel": "ThreadPoolExecutor(max_workers=5)",
       "fallback": "按数据源独立异常处理，单源失败不影响其他源",
       "target_dir": "data_standardized/data/daily/{data_type}/"
@@ -394,11 +526,9 @@
     ]
   },
   "recommendations": [
-    "执行标准化迁移（data_standardization.execute_standardization(confirm=True)）",
-    "配置每日 09:30 Windows 计划任务调用 daily_data_sync.py",
+    "在沙箱外以本机 Python 运行 register_daily_sync_task.py 完成每日09:30 Windows计划任务注册（沙箱禁止 schtasks.exe）",
+    "按需执行全量标准化迁移（data_standardization.execute_standardization(confirm=True)），迁移前先备份回测输入",
     "每周一运行 data_cleanup_tool_main.py 生成待清理清单，人工确认后再执行删除",
-    "修复新浪行情解析（当前股票/ETF返回0条），避免空数据落盘",
-    "修正新同步数据的 CSV 表头使其符合 date/code 必需字段规范",
     "定期备份 sync_records.db 与 cleanup_records.db 日志库"
   ]
 }
