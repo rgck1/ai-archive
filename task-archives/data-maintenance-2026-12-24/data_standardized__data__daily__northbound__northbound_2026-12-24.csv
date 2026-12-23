@@ -1,0 +1,5 @@
+date,code,direction,net_inflow,amount_remain,threshold,status,source,update_time
+2026-12-23,HK2SH,北向-沪股通,0.0,0.0,5200000.0,3,eastmoney_kamt,02:40:28
+2026-12-23,HK2SZ,北向-深股通,0.0,0.0,5200000.0,3,eastmoney_kamt,02:40:28
+2026-12-23,SH2HK,南向-港股通沪,4200000.0,0.0,4200000.0,3,eastmoney_kamt,02:40:28
+2026-12-23,SZ2HK,南向-港股通深,4200000.0,0.0,4200000.0,3,eastmoney_kamt,02:40:28
