@@ -33,12 +33,13 @@ class Backtester:
 
     def __init__(self, panel: Dict[str, pd.DataFrame], capital: float = 100000.0,
                  cost: CostModel = None, lot: int = 100, calendar: List[str] = None,
-                 rebalance_threshold: float = 0.03):
+                 rebalance_threshold: float = 0.03, is_etf: bool = True):
         self.panel = panel  # {code: DataFrame(index=date, columns=open/high/low/close/volume)}
         self.capital = float(capital)
         self.cost = cost or CostModel()
         self.lot = lot
         self.rebalance_threshold = rebalance_threshold
+        self.is_etf = is_etf  # 股票卖出收0.1%印花税，ETF免；股票开盘跌停拒卖
         all_dates = sorted(set().union(*[set(df.index.strftime("%Y-%m-%d")) for df in panel.values()]))
         self.calendar = [str(d) for d in (calendar or all_dates)]
         self.prices = {}
@@ -109,9 +110,14 @@ class Backtester:
                     op = self.prices[code].loc[nxt, "open"] if nxt in self.prices[code].index else np.nan
                     if not np.isfinite(op):
                         continue
+                    # 股票开盘跌停无法卖出（近似 open <= prev_close*0.905）
+                    if not self.is_etf and t in self.prices[code].index:
+                        prev_c = self.prices[code].loc[t, "close"]
+                        if np.isfinite(prev_c) and op <= prev_c * 0.905:
+                            continue
                     sell_sh = sh_old - sh_new
                     amount = sell_sh * op
-                    fee = self.cost.sell_cost(amount, is_etf=True)
+                    fee = self.cost.sell_cost(amount, is_etf=self.is_etf)
                     cash += amount - fee
                     pos[code] = sh_new
                     if sh_new == 0:
@@ -132,7 +138,7 @@ class Backtester:
                     if sh <= 0:
                         continue
                     amount = sh * op
-                    fee = self.cost.buy_cost(amount, is_etf=True)
+                    fee = self.cost.buy_cost(amount, is_etf=self.is_etf)
                     if amount + fee > cash:
                         continue
                     cash -= amount + fee
