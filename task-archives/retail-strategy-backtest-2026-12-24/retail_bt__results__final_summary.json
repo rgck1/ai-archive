@@ -40,7 +40,7 @@
       "round_trips": 29,
       "total_orders": 58,
       "final_equity": 225347.06,
-      "avg_exposure": 1.741
+      "avg_exposure": 0.9686
     },
     "最近一年": {
       "total_return": 0.0797,
@@ -54,7 +54,7 @@
       "round_trips": 8,
       "total_orders": 16,
       "final_equity": 107968.23,
-      "avg_exposure": 3.7216
+      "avg_exposure": 0.992
     }
   },
   "B_股债50/50再平衡": {
@@ -98,7 +98,7 @@
       "round_trips": 1,
       "total_orders": 2,
       "final_equity": 120060.69,
-      "avg_exposure": 1.2462
+      "avg_exposure": 0.9711
     },
     "最近一年": {
       "total_return": -0.0475,
@@ -112,7 +112,7 @@
       "round_trips": 1,
       "total_orders": 1,
       "final_equity": 95248.88,
-      "avg_exposure": 1.4842
+      "avg_exposure": 0.9176
     }
   },
   "F_分账50%股债+50%动量": {
@@ -156,7 +156,7 @@
       "round_trips": 30,
       "total_orders": 60,
       "final_equity": 181491.83,
-      "avg_exposure": 1.4975
+      "avg_exposure": 0.9722
     },
     "最近一年": {
       "total_return": 0.0414,
@@ -170,7 +170,7 @@
       "round_trips": 9,
       "total_orders": 17,
       "final_equity": 104136.45,
-      "avg_exposure": 2.6081
+      "avg_exposure": 0.9715
     }
   },
   "yearly": {
