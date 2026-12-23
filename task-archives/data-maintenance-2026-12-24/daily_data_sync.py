@@ -19,6 +19,17 @@ from typing import Dict, List, Optional, Set
 import time
 from dataclasses import dataclass
 from concurrent.futures import ThreadPoolExecutor, as_completed
+import re
+import argparse
+
+SINA_HEADERS = {
+    'Referer': 'https://finance.sina.com.cn',
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'
+}
+EM_HEADERS = {
+    'Referer': 'https://data.eastmoney.com/',
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'
+}
 
 @dataclass
 class DataSource:
@@ -195,17 +206,32 @@ class DailyDataSync:
             conn = sqlite3.connect(self.db_path)
             cursor = conn.cursor()
             
-            # 检查今天是否已经同步过
+            # 检查今天是否已经同步过（同时兼容英文源键与中文显示名）
             today = self.get_today_date()
+            ds = self.data_sources.get(source_name)
+            display_name = ds.name if ds else source_name
             cursor.execute('''
-                SELECT COUNT(*) FROM sync_records 
-                WHERE source_name = ? AND sync_date = ? AND status = 'success'
-            ''', (source_name, today))
-            
+                SELECT COUNT(*) FROM sync_records
+                WHERE source_name IN (?, ?) AND sync_date = ? AND status = 'success'
+            ''', (source_name, display_name, today))
+
             count = cursor.fetchone()[0]
-            
+
+            # 当日虽有成功记录但落盘文件为空时，允许重新同步修复
+            if count > 0:
+                cursor.execute('''
+                    SELECT data_type FROM sync_records
+                    WHERE source_name IN (?, ?) AND sync_date = ? AND status = 'success'
+                    ORDER BY id DESC LIMIT 1
+                ''', (source_name, display_name, today))
+                row = cursor.fetchone()
+                if row:
+                    fp = self.data_dir / 'daily' / row[0] / f"{row[0]}_{today}.csv"
+                    if not fp.exists() or fp.stat().st_size < 20:
+                        conn.close()
+                        return True
+
             conn.close()
-            
             return count == 0
             
         except Exception as e:
@@ -234,187 +260,177 @@ class DailyDataSync:
             self.logger.error(f"下载数据失败 {source.name}: {e}")
             return None
     
+    def _download_sina_quotes(self, source: DataSource, codes: List[str], data_type: str) -> Optional[Dict]:
+        """批量解析新浪行情：需 Referer 请求头，GB18030 编码，格式 var hq_str_sh600000="...";"""
+        try:
+            data = []
+            now = datetime.now().strftime('%H:%M:%S')
+            for i in range(0, len(codes), 60):
+                batch = codes[i:i + 60]
+                url = source.url + ','.join(batch)
+                response = requests.get(url, headers=SINA_HEADERS, timeout=source.timeout)
+                if response.status_code != 200:
+                    self.logger.warning(f"新浪行情批量请求失败: HTTP {response.status_code}")
+                    continue
+                response.encoding = 'gb18030'
+                for m in re.finditer(r'var\s+hq_str_([a-z0-9]+)\s*=\s*"([^"]*)"', response.text):
+                    code, content = m.group(1), m.group(2)
+                    parts = content.split(',')
+                    if len(parts) < 32 or not parts[0]:
+                        continue
+                    def fnum(idx):
+                        try:
+                            return float(parts[idx])
+                        except (ValueError, IndexError):
+                            return 0.0
+                    data.append({
+                        'date': parts[30] or self.get_today_date(),
+                        'code': code[2:] + ('.SH' if code.startswith('sh') else '.SZ'),
+                        'name': parts[0],
+                        'open': fnum(1),
+                        'prev_close': fnum(2),
+                        'close': fnum(3),
+                        'high': fnum(4),
+                        'low': fnum(5),
+                        'volume': fnum(8),
+                        'amount': fnum(9),
+                        'time': parts[31],
+                        'source': 'sina',
+                        'update_time': now
+                    })
+            return {
+                'data': data,
+                'data_type': data_type,
+                'source_name': source.name,
+                'record_count': len(data)
+            }
+        except Exception as e:
+            self.logger.error(f"下载新浪{data_type}数据失败: {e}")
+            return None
+
     def download_stock_data(self, source: DataSource) -> Optional[Dict]:
-        """下载股票数据"""
-        try:
-            # 获取股票代码列表
-            stock_codes = self.get_stock_codes()
-            
-            data = []
-            for code in stock_codes[:100]:  # 限制数量避免超时
-                url = f"{source.url}{code}"
-                response = requests.get(url, timeout=source.timeout)
-                
-                if response.status_code == 200:
-                    # 解析新浪数据格式
-                    content = response.text
-                    if content and ',' in content:
-                        parts = content.split(',')
-                        if len(parts) >= 10:
-                            stock_data = {
-                                'code': code,
-                                'name': parts[0],
-                                'open': float(parts[1]) if parts[1] else 0,
-                                'high': float(parts[2]) if parts[2] else 0,
-                                'low': float(parts[3]) if parts[3] else 0,
-                                'close': float(parts[4]) if parts[4] else 0,
-                                'volume': float(parts[5]) if parts[5] else 0,
-                                'amount': float(parts[6]) if parts[6] else 0,
-                                'date': self.get_today_date()
-                            }
-                            data.append(stock_data)
-            
-            return {
-                'data': data,
-                'data_type': 'stock',
-                'source_name': source.name,
-                'record_count': len(data)
-            }
-            
-        except Exception as e:
-            self.logger.error(f"下载股票数据失败: {e}")
-            return None
-    
+        """下载股票日频行情"""
+        return self._download_sina_quotes(source, self.get_stock_codes(), 'stock')
+
     def download_etf_data(self, source: DataSource) -> Optional[Dict]:
-        """下载ETF数据"""
-        try:
-            # 获取ETF代码列表
-            etf_codes = self.get_etf_codes()
-            
-            data = []
-            for code in etf_codes[:50]:  # 限制数量
-                url = f"{source.url}{code}"
-                response = requests.get(url, timeout=source.timeout)
-                
-                if response.status_code == 200:
-                    content = response.text
-                    if content and ',' in content:
-                        parts = content.split(',')
-                        if len(parts) >= 10:
-                            etf_data = {
-                                'code': code,
-                                'name': parts[0],
-                                'open': float(parts[1]) if parts[1] else 0,
-                                'high': float(parts[2]) if parts[2] else 0,
-                                'low': float(parts[3]) if parts[3] else 0,
-                                'close': float(parts[4]) if parts[4] else 0,
-                                'volume': float(parts[5]) if parts[5] else 0,
-                                'amount': float(parts[6]) if parts[6] else 0,
-                                'date': self.get_today_date()
-                            }
-                            data.append(etf_data)
-            
-            return {
-                'data': data,
-                'data_type': 'etf',
-                'source_name': source.name,
-                'record_count': len(data)
-            }
-            
-        except Exception as e:
-            self.logger.error(f"下载ETF数据失败: {e}")
-            return None
-    
+        """下载ETF日频行情"""
+        return self._download_sina_quotes(source, self.get_etf_codes(), 'etf')
+
     def download_northbound_data(self, source: DataSource) -> Optional[Dict]:
-        """下载北向资金数据"""
+        """下载北向/南向资金通道状态（东财 kamt 接口）"""
         try:
-            # 东方财富北向资金API
-            url = f"{source.url}?fields=f12,f14,f62&secid=1.000001"  # 沪深300
-            
-            response = requests.get(url, timeout=source.timeout)
-            
-            if response.status_code == 200:
-                data = response.json()
-                
-                northbound_data = {
-                    'date': self.get_today_date(),
-                    'main_index': '沪深300',
-                    'northbound_inflow': data.get('f62', 0),
-                    'market_cap': data.get('f14', 0),
-                    'update_time': datetime.now().strftime('%H:%M:%S')
-                }
-                
-                return {
-                    'data': [northbound_data],
-                    'data_type': 'northbound',
-                    'source_name': source.name,
-                    'record_count': 1
-                }
-            
+            url = 'https://push2.eastmoney.com/api/qt/kamt/get?fields1=f1,f2,f3,f4&fields2=f51,f52,f53,f54,f55,f56'
+            response = requests.get(url, headers=EM_HEADERS, timeout=source.timeout)
+            if response.status_code != 200:
+                return None
+            payload = response.json().get('data') or {}
+            now = datetime.now().strftime('%H:%M:%S')
+            mapping = [('hk2sh', '北向-沪股通'), ('hk2sz', '北向-深股通'),
+                       ('sh2hk', '南向-港股通沪'), ('sz2hk', '南向-港股通深')]
+            rows = []
+            for key, label in mapping:
+                item = payload.get(key) or {}
+                rows.append({
+                    'date': (item.get('date2') or self.get_today_date())[:10],
+                    'code': key.upper(),
+                    'direction': label,
+                    'net_inflow': item.get('dayNetAmtIn'),
+                    'amount_remain': item.get('dayAmtRemain'),
+                    'threshold': item.get('dayAmtThreshold'),
+                    'status': item.get('status'),
+                    'source': 'eastmoney_kamt',
+                    'update_time': now
+                })
+            return {'data': rows, 'data_type': 'northbound',
+                    'source_name': source.name, 'record_count': len(rows)}
         except Exception as e:
             self.logger.error(f"下载北向资金数据失败: {e}")
             return None
-    
+
     def download_margin_data(self, source: DataSource) -> Optional[Dict]:
-        """下载两融数据"""
+        """下载两融个股余额明细（东财 RPTA_WEB_RZRQ_GGMX，按最新交易日）"""
         try:
-            # 通达信两融数据
-            url = f"{source.url}?fields=f12,f14,f62&secid=1.000001"
-            
-            response = requests.get(url, timeout=source.timeout)
-            
-            if response.status_code == 200:
-                data = response.json()
-                
-                margin_data = {
-                    'date': self.get_today_date(),
-                    'total_margin': data.get('f62', 0),
-                    'market_cap': data.get('f14', 0),
-                    'update_time': datetime.now().strftime('%H:%M:%S')
-                }
-                
-                return {
-                    'data': [margin_data],
-                    'data_type': 'margin',
-                    'source_name': source.name,
-                    'record_count': 1
-                }
-            
+            url = ('https://datacenter-web.eastmoney.com/api/data/v1/get?'
+                   'reportName=RPTA_WEB_RZRQ_GGMX&columns=DATE,MARKET,SCODE,SECNAME,RZYE,RZRQYE,RZMRE,RZCHE,RZJME'
+                   '&pageNumber=1&pageSize=200&sortColumns=DATE&sortTypes=-1&source=WEB&client=WEB')
+            response = requests.get(url, headers=EM_HEADERS, timeout=source.timeout)
+            if response.status_code != 200:
+                return None
+            result = (response.json() or {}).get('result') or {}
+            now = datetime.now().strftime('%H:%M:%S')
+            rows = []
+            for item in result.get('data') or []:
+                rows.append({
+                    'date': str(item.get('DATE', ''))[:10],
+                    'code': str(item.get('SCODE', '')) + ('.SH' if '沪' in str(item.get('MARKET', '')) else '.SZ'),
+                    'name': item.get('SECNAME'),
+                    'market': item.get('MARKET'),
+                    'rz_ye': item.get('RZYE'),
+                    'rzrq_ye': item.get('RZRQYE'),
+                    'rz_mre': item.get('RZMRE'),
+                    'rz_che': item.get('RZCHE'),
+                    'rz_jme': item.get('RZJME'),
+                    'source': 'eastmoney_margin',
+                    'update_time': now
+                })
+            return {'data': rows, 'data_type': 'margin',
+                    'source_name': source.name, 'record_count': len(rows)}
         except Exception as e:
             self.logger.error(f"下载两融数据失败: {e}")
             return None
-    
+
     def download_dragon_tiger_data(self, source: DataSource) -> Optional[Dict]:
-        """下载龙虎榜数据"""
+        """下载龙虎榜明细（东财 RPT_DAILYBILLBOARD_DETAILSNEW，按最新交易日）"""
         try:
-            # 通达信龙虎榜数据
-            url = f"{source.url}?fields=f12,f14,f62&secid=1.000001"
-            
-            response = requests.get(url, timeout=source.timeout)
-            
-            if response.status_code == 200:
-                data = response.json()
-                
-                dragon_tiger_data = {
-                    'date': self.get_today_date(),
-                    'total_amount': data.get('f62', 0),
-                    'update_time': datetime.now().strftime('%H:%M:%S')
-                }
-                
-                return {
-                    'data': [dragon_tiger_data],
-                    'data_type': 'dragon_tiger',
-                    'source_name': source.name,
-                    'record_count': 1
-                }
-            
+            url = ('https://datacenter-web.eastmoney.com/api/data/v1/get?'
+                   'reportName=RPT_DAILYBILLBOARD_DETAILSNEW&columns=ALL'
+                   '&pageNumber=1&pageSize=200&sortColumns=TRADE_DATE&sortTypes=-1&source=WEB&client=WEB')
+            response = requests.get(url, headers=EM_HEADERS, timeout=source.timeout)
+            if response.status_code != 200:
+                return None
+            result = (response.json() or {}).get('result') or {}
+            now = datetime.now().strftime('%H:%M:%S')
+            rows = []
+            for item in result.get('data') or []:
+                rows.append({
+                    'date': str(item.get('TRADE_DATE', ''))[:10],
+                    'code': str(item.get('SECUCODE') or (str(item.get('SECURITY_CODE', '')) + '.SZ')),
+                    'name': item.get('SECURITY_NAME_ABBR'),
+                    'change_rate': item.get('CHANGE_RATE'),
+                    'billboard_deal_amt': item.get('BILLBOARD_DEAL_AMT'),
+                    'billboard_buy_amt': item.get('BILLBOARD_BUY_AMT'),
+                    'billboard_sell_amt': item.get('BILLBOARD_SELL_AMT'),
+                    'deal_amount_ratio': item.get('DEAL_AMOUNT_RATIO'),
+                    'explanation': item.get('EXPLANATION'),
+                    'source': 'eastmoney_lhb',
+                    'update_time': now
+                })
+            return {'data': rows, 'data_type': 'dragon_tiger',
+                    'source_name': source.name, 'record_count': len(rows)}
         except Exception as e:
             self.logger.error(f"下载龙虎榜数据失败: {e}")
             return None
-    
-    def get_stock_codes(self) -> List[str]:
-        """获取股票代码列表"""
-        # 这里可以从配置文件或数据库中获取
-        return [
-            'sh600000', 'sh600001', 'sh600002', 'sh600003', 'sh600004',
-            'sz000001', 'sz000002', 'sz000003', 'sz000004', 'sz000005'
-        ]
-    
-    def get_etf_codes(self) -> List[str]:
-        """获取ETF代码列表"""
-        return [
-            'sh510050', 'sh510300', 'sh510500', 'sz159915', 'sz159919'
-        ]
+
+    def _sina_symbol(self, code: str) -> str:
+        """6位代码转新浪带交易所前缀代码"""
+        code = code.zfill(6)
+        return ('sh' if code[0] in ('5', '6') or code.startswith('11') else 'sz') + code
+
+    def get_stock_codes(self, limit: int = 100) -> List[str]:
+        """从本地核心股票清单读取代码，转为新浪代码格式"""
+        p = self.project_root / 'output' / 'wudim_data' / 'core_stocks_expanded'
+        codes = sorted({f.name.split('_')[0] for f in p.glob('*_daily.csv')}) if p.exists() else []
+        if not codes:
+            codes = ['600000', '000001', '000002', '000858', '600519']
+        return [self._sina_symbol(c) for c in codes[:limit]]
+
+    def get_etf_codes(self, limit: int = 100) -> List[str]:
+        """从本地ETF池读取代码，转为新浪代码格式"""
+        p = self.project_root / 'output' / 'wudim_data' / 'etf_universe'
+        codes = sorted({f.stem for f in p.glob('*.csv') if f.stem.isdigit()}) if p.exists() else []
+        if not codes:
+            codes = ['510300', '510050', '510500', '159915', '159919']
+        return [self._sina_symbol(c) for c in codes[:limit]]
     
     def save_data(self, download_result: Dict) -> bool:
         """保存数据"""
@@ -443,10 +459,22 @@ class DailyDataSync:
             filename = f"{data_type}_{self.get_today_date()}.csv"
             filepath = save_dir / filename
             
-            # 保存为CSV
+            # 统一结构：date/code 必填、按(date,code)去重、列名稳定排序
             df = pd.DataFrame(data)
+            if df.empty:
+                self.logger.error(f"无有效数据可保存: {data_type}")
+                return False
+            if 'date' not in df.columns:
+                df['date'] = self.get_today_date()
+            if 'code' not in df.columns:
+                df['code'] = data_type.upper()
+            df['date'] = df['date'].astype(str).str[:10]
+            df['code'] = df['code'].astype(str)
+            df = df.drop_duplicates(subset=['date', 'code'], keep='last')
+            ordered = ['date', 'code'] + [c for c in df.columns if c not in ('date', 'code')]
+            df = df[ordered].sort_values(['date', 'code']).reset_index(drop=True)
             df.to_csv(filepath, index=False, encoding='utf-8')
-            
+
             # 计算文件哈希
             file_hash = self.calculate_file_hash(filepath)
             file_size = filepath.stat().st_size
@@ -475,52 +503,61 @@ class DailyDataSync:
             conn = sqlite3.connect(self.db_path)
             cursor = conn.cursor()
             
+            today = self.get_today_date()
+            # 同日同哈希同状态不重复记账
             cursor.execute('''
-                INSERT INTO sync_records (source_name, data_type, sync_date, file_hash, file_size, status, error_message)
-                VALUES (?, ?, ?, ?, ?, ?, ?)
-            ''', (source_name, data_type, self.get_today_date(), file_hash, file_size, status, error_message))
-            
-            # 更新数据源状态
+                SELECT COUNT(*) FROM sync_records
+                WHERE source_name = ? AND sync_date = ? AND file_hash = ? AND status = ?
+            ''', (source_name, today, file_hash, status))
+            if cursor.fetchone()[0] == 0:
+                cursor.execute('''
+                    INSERT INTO sync_records (source_name, data_type, sync_date, file_hash, file_size, status, error_message)
+                    VALUES (?, ?, ?, ?, ?, ?, ?)
+                ''', (source_name, data_type, today, file_hash, file_size, status, error_message))
+
+            # 更新数据源状态（原子计数，避免 INSERT OR REPLACE 导致计数归零）
             cursor.execute('''
-                INSERT OR REPLACE INTO source_status (source_name, last_update, last_status, error_count, success_count, updated_at)
-                VALUES (?, ?, ?, 
-                    (SELECT error_count FROM source_status WHERE source_name = ?) + 
-                    CASE WHEN ? = 'failed' THEN 1 ELSE 0 END,
-                    (SELECT success_count FROM source_status WHERE source_name = ?) + 
-                    CASE WHEN ? = 'success' THEN 1 ELSE 0 END,
-                    CURRENT_TIMESTAMP)
-            ''', (source_name, self.get_today_date(), status, source_name, status, source_name, status))
-            
+                INSERT INTO source_status (source_name, last_update, last_status, error_count, success_count, updated_at)
+                VALUES (?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
+                ON CONFLICT(source_name) DO UPDATE SET
+                    last_update = excluded.last_update,
+                    last_status = excluded.last_status,
+                    error_count = COALESCE(source_status.error_count, 0) + excluded.error_count,
+                    success_count = COALESCE(source_status.success_count, 0) + excluded.success_count,
+                    updated_at = CURRENT_TIMESTAMP
+            ''', (source_name, today, status,
+                  1 if status == 'failed' else 0,
+                  1 if status == 'success' else 0))
+
             conn.commit()
             conn.close()
             
         except Exception as e:
             self.logger.error(f"记录同步结果失败: {e}")
     
-    def sync_single_source(self, source_name: str) -> Dict:
-        """同步单个数据源"""
+    def sync_single_source(self, source_name: str, force: bool = False) -> Dict:
+        """同步单个数据源；force=True 时忽略当日去重标记强制重拉"""
         source = self.data_sources.get(source_name)
         if not source:
             return {'success': False, 'error': '数据源不存在'}
-        
+
         if not source.enabled:
             return {'success': False, 'error': '数据源已禁用'}
-        
-        if not self.check_need_sync(source_name):
-            return {'success': False, 'error': '今天已经同步过'}
-        
+
+        if not force and not self.check_need_sync(source_name):
+            return {'success': False, 'skipped': True,
+                    'source_name': source_name, 'error': '今天已经同步过'}
+
+        start_time = time.time()
         try:
-            start_time = time.time()
-            
             # 下载数据
             download_result = self.download_data(source)
-            
-            if download_result:
+
+            if download_result and download_result.get('record_count', 0) > 0:
                 # 保存数据
                 save_success = self.save_data(download_result)
-                
                 execution_time = time.time() - start_time
-                
+
                 if save_success:
                     self.sync_status['successful_syncs'] += 1
                     return {
@@ -531,6 +568,7 @@ class DailyDataSync:
                     }
                 else:
                     self.sync_status['failed_syncs'] += 1
+                    self.record_sync(source_name, source.type, '', 0, 'failed', '数据保存失败')
                     return {
                         'success': False,
                         'source_name': source_name,
@@ -539,35 +577,38 @@ class DailyDataSync:
                     }
             else:
                 self.sync_status['failed_syncs'] += 1
+                self.record_sync(source_name, source.type, '', 0, 'failed', '数据下载失败或返回0条')
                 return {
                     'success': False,
                     'source_name': source_name,
-                    'error': '数据下载失败',
+                    'error': '数据下载失败或返回0条',
                     'execution_time': time.time() - start_time
                 }
-                
+
         except Exception as e:
             self.sync_status['failed_syncs'] += 1
             self.logger.error(f"同步数据源失败 {source_name}: {e}")
+            self.record_sync(source_name, source.type, '', 0, 'failed', str(e)[:200])
             return {
                 'success': False,
                 'source_name': source_name,
                 'error': str(e),
                 'execution_time': time.time() - start_time
             }
-    
-    def sync_all_sources(self) -> Dict:
+
+    def sync_all_sources(self, force: bool = False) -> Dict:
         """同步所有数据源"""
-        self.logger.info("开始同步所有数据源")
-        
+        self.logger.info(f"开始同步所有数据源(force={force})")
+
         results = []
         successful_count = 0
         failed_count = 0
-        
+        skipped_count = 0
+
         # 使用线程池并行同步
         with ThreadPoolExecutor(max_workers=5) as executor:
             future_to_source = {
-                executor.submit(self.sync_single_source, source_name): source_name
+                executor.submit(self.sync_single_source, source_name, force): source_name
                 for source_name in self.data_sources.keys()
             }
             
@@ -579,9 +620,11 @@ class DailyDataSync:
                     
                     if result['success']:
                         successful_count += 1
+                    elif result.get('skipped'):
+                        skipped_count += 1
                     else:
                         failed_count += 1
-                        
+
                 except Exception as e:
                     self.logger.error(f"同步任务失败 {source_name}: {e}")
                     results.append({
@@ -596,13 +639,15 @@ class DailyDataSync:
         self.sync_status['total_syncs'] = len(results)
         self.sync_status['successful_syncs'] = successful_count
         self.sync_status['failed_syncs'] = failed_count
-        
+        self.sync_status['skipped_syncs'] = skipped_count
+
         # 生成同步报告
         sync_report = {
             'sync_time': datetime.now().isoformat(),
             'total_sources': len(self.data_sources),
             'successful_count': successful_count,
             'failed_count': failed_count,
+            'skipped_count': skipped_count,
             'success_rate': successful_count / len(self.data_sources) if self.data_sources else 0,
             'results': results,
             'summary': self.generate_sync_summary(results)
@@ -643,12 +688,12 @@ class DailyDataSync:
                         'name': result['source_name'],
                         'time': result.get('execution_time', 0)
                     }
-            else:
+            elif not result.get('skipped'):
                 summary['sources_with_errors'].append({
                     'name': result['source_name'],
                     'error': result.get('error', 'Unknown error')
                 })
-        
+
         return summary
     
     def get_sync_status(self) -> Dict:
@@ -703,20 +748,20 @@ class DailyDataSync:
             self.logger.error(f"获取同步状态失败: {e}")
             return {'error': str(e)}
     
-    def run_sync_job(self):
+    def run_sync_job(self, force: bool = False):
         """运行同步任务"""
         try:
-            self.logger.info("开始执行每日同步任务")
-            
+            self.logger.info(f"开始执行每日同步任务(force={force})")
+
             # 同步所有数据源
-            sync_report = self.sync_all_sources()
-            
+            sync_report = self.sync_all_sources(force=force)
+
             # 检查是否有失败的同步
-            failed_sources = [r for r in sync_report['results'] if not r['success']]
-            
+            failed_sources = [r for r in sync_report['results']
+                              if not r['success'] and not r.get('skipped')]
+
             if failed_sources:
                 self.logger.warning(f"发现 {len(failed_sources)} 个数据源同步失败")
-                # 可以在这里添加通知逻辑
             
             self.logger.info("每日同步任务完成")
             return sync_report
@@ -758,22 +803,28 @@ class DailyDataSync:
 
 def main():
     """主函数"""
+    ap = argparse.ArgumentParser(description='每日数据自动下载与同步')
+    ap.add_argument('--force', action='store_true', help='忽略当日去重标记，强制重新同步')
+    ap.add_argument('--status', action='store_true', help='仅打印同步状态')
+    ap.add_argument('--schedule', action='store_true', help='常驻调度模式(需schedule包)')
+    args = ap.parse_args()
+
     project_root = "D:/新建文件夹/2026-12-18-21-58-36"
-    
-    # 创建同步管理器
     sync_manager = DailyDataSync(project_root)
-    
-    # 执行同步
+
     try:
-        # 单次同步测试
-        print("开始执行数据同步...")
-        result = sync_manager.run_sync_job()
-        print(f"同步完成: {result}")
-        
-        # 获取同步状态
-        status = sync_manager.get_sync_status()
-        print(f"同步状态: {status}")
-        
+        if args.status:
+            print(json.dumps(sync_manager.get_sync_status(), ensure_ascii=False, indent=2))
+        elif args.schedule:
+            sync_manager.run_scheduler()
+        else:
+            print("开始执行数据同步...")
+            result = sync_manager.run_sync_job(force=args.force)
+            print(f"同步完成: {result['successful_count']}成功 / "
+                  f"{result['failed_count']}失败 / {result['skipped_count']}跳过")
+            for r in result['results']:
+                print(f"  - {r.get('source_name', r.get('error'))}: "
+                      f"{r.get('record_count', r.get('error', ''))}")
     except KeyboardInterrupt:
         print("用户中断同步任务")
     except Exception as e:
