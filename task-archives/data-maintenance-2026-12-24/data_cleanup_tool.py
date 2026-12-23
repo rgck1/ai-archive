@@ -618,23 +618,34 @@ class DataCleanupTool:
             conn = sqlite3.connect(self.db_path)
             cursor = conn.cursor()
             
-            cursor.execute('''
-                SELECT session_id, start_time, end_time, total_files_cleaned, total_space_freed, status
-                FROM cleanup_sessions
-                ORDER BY start_time DESC
-                LIMIT ?
-            ''', (limit,))
-            
-            history = []
-            for row in cursor.fetchall():
-                history.append({
-                    'session_id': row[0],
-                    'start_time': row[1],
-                    'end_time': row[2],
-                    'files_cleaned': row[3],
-                    'space_freed_mb': round(row[4] / (1024 * 1024), 2),
-                    'status': row[5]
-                })
+            cols = {r[1] for r in cursor.execute('PRAGMA table_info(cleanup_sessions)').fetchall()}
+            if 'cleaned' in cols and 'freed_mb' in cols:
+                cursor.execute('''
+                    SELECT session_id, start_time, end_time,
+                           COALESCE(NULLIF(cleaned, 0), total_files_cleaned, 0),
+                           COALESCE(NULLIF(freed_mb, 0), total_space_freed / 1048576, 0),
+                           status
+                    FROM cleanup_sessions
+                    ORDER BY start_time DESC
+                    LIMIT ?
+                ''', (limit,))
+                history = [{
+                    'session_id': r[0], 'start_time': r[1], 'end_time': r[2],
+                    'files_cleaned': r[3], 'space_freed_mb': round(float(r[4] or 0), 2),
+                    'status': r[5]
+                } for r in cursor.fetchall()]
+            else:
+                cursor.execute('''
+                    SELECT session_id, start_time, end_time, total_files_cleaned, total_space_freed, status
+                    FROM cleanup_sessions
+                    ORDER BY start_time DESC
+                    LIMIT ?
+                ''', (limit,))
+                history = [{
+                    'session_id': r[0], 'start_time': r[1], 'end_time': r[2],
+                    'files_cleaned': r[3], 'space_freed_mb': round(float(r[4] or 0) / (1024 * 1024), 2),
+                    'status': r[5]
+                } for r in cursor.fetchall()]
             
             conn.close()
             return history
