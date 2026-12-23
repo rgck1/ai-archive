@@ -1,0 +1,605 @@
+{
+  "param_grid": [
+    {
+      "window": 15,
+      "freq": "M",
+      "topn": 1,
+      "annual": 0.1701,
+      "max_dd": -0.5104,
+      "sharpe": 0.62,
+      "win_rate": 0.6447,
+      "round_trips": 76
+    },
+    {
+      "window": 15,
+      "freq": "M",
+      "topn": 2,
+      "annual": 0.0174,
+      "max_dd": -0.5043,
+      "sharpe": 0.096,
+      "win_rate": 0.5714,
+      "round_trips": 161
+    },
+    {
+      "window": 15,
+      "freq": "W",
+      "topn": 1,
+      "annual": 0.0833,
+      "max_dd": -0.3712,
+      "sharpe": 0.352,
+      "win_rate": 0.4346,
+      "round_trips": 214
+    },
+    {
+      "window": 15,
+      "freq": "W",
+      "topn": 2,
+      "annual": 0.0179,
+      "max_dd": -0.504,
+      "sharpe": 0.103,
+      "win_rate": 0.5032,
+      "round_trips": 475
+    },
+    {
+      "window": 20,
+      "freq": "M",
+      "topn": 1,
+      "annual": 0.1482,
+      "max_dd": -0.4187,
+      "sharpe": 0.552,
+      "win_rate": 0.6164,
+      "round_trips": 73
+    },
+    {
+      "window": 20,
+      "freq": "M",
+      "topn": 2,
+      "annual": 0.0636,
+      "max_dd": -0.3511,
+      "sharpe": 0.299,
+      "win_rate": 0.6012,
+      "round_trips": 163
+    },
+    {
+      "window": 20,
+      "freq": "W",
+      "topn": 1,
+      "annual": 0.0211,
+      "max_dd": -0.4317,
+      "sharpe": 0.145,
+      "win_rate": 0.4307,
+      "round_trips": 202
+    },
+    {
+      "window": 20,
+      "freq": "W",
+      "topn": 2,
+      "annual": 0.0012,
+      "max_dd": -0.4599,
+      "sharpe": 0.027,
+      "win_rate": 0.5077,
+      "round_trips": 455
+    },
+    {
+      "window": 25,
+      "freq": "M",
+      "topn": 1,
+      "annual": 0.2001,
+      "max_dd": -0.3694,
+      "sharpe": 0.714,
+      "win_rate": 0.6197,
+      "round_trips": 71
+    },
+    {
+      "window": 25,
+      "freq": "M",
+      "topn": 2,
+      "annual": 0.1503,
+      "max_dd": -0.2557,
+      "sharpe": 0.654,
+      "win_rate": 0.6667,
+      "round_trips": 150
+    },
+    {
+      "window": 25,
+      "freq": "W",
+      "topn": 1,
+      "annual": 0.0111,
+      "max_dd": -0.4834,
+      "sharpe": 0.108,
+      "win_rate": 0.4365,
+      "round_trips": 181
+    },
+    {
+      "window": 25,
+      "freq": "W",
+      "topn": 2,
+      "annual": 0.0044,
+      "max_dd": -0.5609,
+      "sharpe": 0.042,
+      "win_rate": 0.5108,
+      "round_trips": 417
+    },
+    {
+      "window": 30,
+      "freq": "M",
+      "topn": 1,
+      "annual": 0.1756,
+      "max_dd": -0.3694,
+      "sharpe": 0.646,
+      "win_rate": 0.6333,
+      "round_trips": 60
+    },
+    {
+      "window": 30,
+      "freq": "M",
+      "topn": 2,
+      "annual": 0.1194,
+      "max_dd": -0.2807,
+      "sharpe": 0.53,
+      "win_rate": 0.6513,
+      "round_trips": 152
+    },
+    {
+      "window": 30,
+      "freq": "W",
+      "topn": 1,
+      "annual": -0.0258,
+      "max_dd": -0.6456,
+      "sharpe": -0.023,
+      "win_rate": 0.4437,
+      "round_trips": 160
+    },
+    {
+      "window": 30,
+      "freq": "W",
+      "topn": 2,
+      "annual": -0.0237,
+      "max_dd": -0.5602,
+      "sharpe": -0.08,
+      "win_rate": 0.5063,
+      "round_trips": 399
+    },
+    {
+      "window": 35,
+      "freq": "M",
+      "topn": 1,
+      "annual": 0.2278,
+      "max_dd": -0.3396,
+      "sharpe": 0.775,
+      "win_rate": 0.541,
+      "round_trips": 61
+    },
+    {
+      "window": 35,
+      "freq": "M",
+      "topn": 2,
+      "annual": 0.1395,
+      "max_dd": -0.2962,
+      "sharpe": 0.599,
+      "win_rate": 0.6978,
+      "round_trips": 139
+    },
+    {
+      "window": 35,
+      "freq": "W",
+      "topn": 1,
+      "annual": 0.0329,
+      "max_dd": -0.5308,
+      "sharpe": 0.183,
+      "win_rate": 0.4254,
+      "round_trips": 134
+    },
+    {
+      "window": 35,
+      "freq": "W",
+      "topn": 2,
+      "annual": 0.0426,
+      "max_dd": -0.4508,
+      "sharpe": 0.209,
+      "win_rate": 0.5193,
+      "round_trips": 362
+    },
+    {
+      "window": 60,
+      "freq": "M",
+      "topn": 1,
+      "annual": 0.1203,
+      "max_dd": -0.3546,
+      "sharpe": 0.479,
+      "win_rate": 0.5682,
+      "round_trips": 44
+    },
+    {
+      "window": 60,
+      "freq": "M",
+      "topn": 2,
+      "annual": 0.0554,
+      "max_dd": -0.3728,
+      "sharpe": 0.265,
+      "win_rate": 0.5872,
+      "round_trips": 109
+    },
+    {
+      "window": 60,
+      "freq": "W",
+      "topn": 1,
+      "annual": -0.0097,
+      "max_dd": -0.5108,
+      "sharpe": 0.031,
+      "win_rate": 0.4434,
+      "round_trips": 106
+    },
+    {
+      "window": 60,
+      "freq": "W",
+      "topn": 2,
+      "annual": 0.0273,
+      "max_dd": -0.4797,
+      "sharpe": 0.145,
+      "win_rate": 0.4982,
+      "round_trips": 277
+    }
+  ],
+  "cost_sensitivity": [
+    {
+      "slippage_per_side": 0.0005,
+      "annual": 0.2001,
+      "max_dd": -0.3694,
+      "sharpe": 0.714,
+      "total_return": 3.0506
+    },
+    {
+      "slippage_per_side": 0.001,
+      "annual": 0.1891,
+      "max_dd": -0.3714,
+      "sharpe": 0.681,
+      "total_return": 2.7759
+    },
+    {
+      "slippage_per_side": 0.002,
+      "annual": 0.1676,
+      "max_dd": -0.3753,
+      "sharpe": 0.617,
+      "total_return": 2.2825
+    },
+    {
+      "slippage_per_side": 0.003,
+      "annual": 0.1463,
+      "max_dd": -0.3794,
+      "sharpe": 0.552,
+      "total_return": 1.8507
+    }
+  ],
+  "pool_perturbation": [
+    {
+      "pool_size": 12,
+      "seed": 0,
+      "annual": 0.1573,
+      "max_dd": -0.4121,
+      "sharpe": 0.615
+    },
+    {
+      "pool_size": 12,
+      "seed": 1,
+      "annual": 0.1723,
+      "max_dd": -0.3189,
+      "sharpe": 0.68
+    },
+    {
+      "pool_size": 12,
+      "seed": 2,
+      "annual": 0.2465,
+      "max_dd": -0.2664,
+      "sharpe": 0.933
+    },
+    {
+      "pool_size": 12,
+      "seed": 3,
+      "annual": 0.076,
+      "max_dd": -0.4732,
+      "sharpe": 0.357
+    },
+    {
+      "pool_size": 12,
+      "seed": 4,
+      "annual": 0.1118,
+      "max_dd": -0.4728,
+      "sharpe": 0.473
+    },
+    {
+      "pool_size": 12,
+      "seed": 5,
+      "annual": 0.0525,
+      "max_dd": -0.4854,
+      "sharpe": 0.25
+    },
+    {
+      "pool_size": 12,
+      "seed": 6,
+      "annual": 0.0663,
+      "max_dd": -0.4019,
+      "sharpe": 0.302
+    },
+    {
+      "pool_size": 12,
+      "seed": 7,
+      "annual": 0.1415,
+      "max_dd": -0.4174,
+      "sharpe": 0.57
+    },
+    {
+      "pool_size": 12,
+      "seed": 8,
+      "annual": 0.0883,
+      "max_dd": -0.3772,
+      "sharpe": 0.401
+    },
+    {
+      "pool_size": 12,
+      "seed": 9,
+      "annual": 0.1769,
+      "max_dd": -0.4085,
+      "sharpe": 0.643
+    },
+    {
+      "pool_size": 12,
+      "seed": 10,
+      "annual": 0.0868,
+      "max_dd": -0.4935,
+      "sharpe": 0.399
+    },
+    {
+      "pool_size": 12,
+      "seed": 11,
+      "annual": 0.0854,
+      "max_dd": -0.4093,
+      "sharpe": 0.366
+    },
+    {
+      "pool_size": 12,
+      "seed": 12,
+      "annual": 0.1172,
+      "max_dd": -0.3053,
+      "sharpe": 0.525
+    },
+    {
+      "pool_size": 12,
+      "seed": 13,
+      "annual": 0.2014,
+      "max_dd": -0.368,
+      "sharpe": 0.761
+    },
+    {
+      "pool_size": 12,
+      "seed": 14,
+      "annual": 0.2057,
+      "max_dd": -0.4094,
+      "sharpe": 0.736
+    },
+    {
+      "pool_size": 12,
+      "seed": 15,
+      "annual": 0.2282,
+      "max_dd": -0.4096,
+      "sharpe": 0.794
+    },
+    {
+      "pool_size": 12,
+      "seed": 16,
+      "annual": 0.1415,
+      "max_dd": -0.4094,
+      "sharpe": 0.56
+    },
+    {
+      "pool_size": 12,
+      "seed": 17,
+      "annual": 0.2195,
+      "max_dd": -0.3688,
+      "sharpe": 0.779
+    },
+    {
+      "pool_size": 12,
+      "seed": 18,
+      "annual": 0.1715,
+      "max_dd": -0.4442,
+      "sharpe": 0.632
+    },
+    {
+      "pool_size": 12,
+      "seed": 19,
+      "annual": 0.0726,
+      "max_dd": -0.4339,
+      "sharpe": 0.319
+    },
+    {
+      "pool_size": 16,
+      "seed": 0,
+      "annual": 0.2021,
+      "max_dd": -0.4094,
+      "sharpe": 0.717
+    },
+    {
+      "pool_size": 16,
+      "seed": 1,
+      "annual": 0.1671,
+      "max_dd": -0.4174,
+      "sharpe": 0.657
+    },
+    {
+      "pool_size": 16,
+      "seed": 2,
+      "annual": 0.2005,
+      "max_dd": -0.4086,
+      "sharpe": 0.716
+    },
+    {
+      "pool_size": 16,
+      "seed": 3,
+      "annual": 0.2227,
+      "max_dd": -0.4094,
+      "sharpe": 0.782
+    },
+    {
+      "pool_size": 16,
+      "seed": 4,
+      "annual": 0.0647,
+      "max_dd": -0.4093,
+      "sharpe": 0.294
+    },
+    {
+      "pool_size": 16,
+      "seed": 5,
+      "annual": 0.1995,
+      "max_dd": -0.4094,
+      "sharpe": 0.713
+    },
+    {
+      "pool_size": 16,
+      "seed": 6,
+      "annual": 0.2293,
+      "max_dd": -0.4094,
+      "sharpe": 0.797
+    },
+    {
+      "pool_size": 16,
+      "seed": 7,
+      "annual": 0.1844,
+      "max_dd": -0.4094,
+      "sharpe": 0.667
+    },
+    {
+      "pool_size": 16,
+      "seed": 8,
+      "annual": 0.243,
+      "max_dd": -0.3688,
+      "sharpe": 0.843
+    },
+    {
+      "pool_size": 16,
+      "seed": 9,
+      "annual": 0.0461,
+      "max_dd": -0.4445,
+      "sharpe": 0.227
+    },
+    {
+      "pool_size": 16,
+      "seed": 10,
+      "annual": 0.2291,
+      "max_dd": -0.4094,
+      "sharpe": 0.8
+    },
+    {
+      "pool_size": 16,
+      "seed": 11,
+      "annual": 0.1446,
+      "max_dd": -0.4093,
+      "sharpe": 0.552
+    },
+    {
+      "pool_size": 16,
+      "seed": 12,
+      "annual": 0.1142,
+      "max_dd": -0.4441,
+      "sharpe": 0.453
+    },
+    {
+      "pool_size": 16,
+      "seed": 13,
+      "annual": 0.1815,
+      "max_dd": -0.4094,
+      "sharpe": 0.658
+    },
+    {
+      "pool_size": 16,
+      "seed": 14,
+      "annual": 0.1193,
+      "max_dd": -0.4439,
+      "sharpe": 0.469
+    },
+    {
+      "pool_size": 16,
+      "seed": 15,
+      "annual": 0.1617,
+      "max_dd": -0.4173,
+      "sharpe": 0.636
+    },
+    {
+      "pool_size": 16,
+      "seed": 16,
+      "annual": 0.2446,
+      "max_dd": -0.3688,
+      "sharpe": 0.843
+    },
+    {
+      "pool_size": 16,
+      "seed": 17,
+      "annual": 0.1155,
+      "max_dd": -0.4093,
+      "sharpe": 0.468
+    },
+    {
+      "pool_size": 16,
+      "seed": 18,
+      "annual": 0.1251,
+      "max_dd": -0.444,
+      "sharpe": 0.486
+    },
+    {
+      "pool_size": 16,
+      "seed": 19,
+      "annual": 0.1035,
+      "max_dd": -0.5066,
+      "sharpe": 0.458
+    }
+  ],
+  "yearly_returns": {
+    "2019": -0.0431,
+    "2020": 0.3042,
+    "2021": 0.4883,
+    "2022": 0.0591,
+    "2023": -0.0817,
+    "2024": 0.2749,
+    "2025": 0.6995,
+    "2026": 0.0347
+  },
+  "base_metrics": {
+    "total_return": 3.0506,
+    "annual_return": 0.2001,
+    "max_drawdown": -0.3694,
+    "volatility": 0.2843,
+    "sharpe": 0.714,
+    "calmar": 0.542,
+    "win_rate": 0.6197,
+    "profit_loss_ratio": 1.509,
+    "round_trips": 71,
+    "total_orders": 143,
+    "final_equity": 405058.02,
+    "avg_exposure": 0.9469
+  },
+  "ex_best_year_return": 1.4334,
+  "rebalance_metrics": {
+    "total_return": 0.5151,
+    "annual_return": 0.0557,
+    "max_drawdown": -0.2104,
+    "volatility": 0.1043,
+    "sharpe": 0.38,
+    "calmar": 0.265,
+    "win_rate": 1.0,
+    "profit_loss_ratio": null,
+    "round_trips": 6,
+    "total_orders": 14,
+    "final_equity": 151506.8,
+    "avg_exposure": 0.9536
+  },
+  "rebalance_yearly": {
+    "2019": 0.2622,
+    "2020": 0.1625,
+    "2021": -0.0048,
+    "2022": -0.0957,
+    "2023": -0.0375,
+    "2024": 0.1254,
+    "2025": 0.1285,
+    "2026": -0.0604
+  }
+}
