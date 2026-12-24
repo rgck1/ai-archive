@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "script": "reproduce_all.py",
+    "generated_at": "2026-12-24 21:47:12",
+    "capital": 100000.0,
+    "warmup_start": "2020-01-01",
+    "eval_start": "2021-01-04",
+    "end": "2026-12-24",
+    "cost_model": {
+      "commission_rate": 0.00025,
+      "min_commission": 5.0,
+      "slippage_rate_per_side": 0.0005,
+      "stamp_duty_sell_stock": 0.001,
+      "stamp_duty_etf": 0.0
+    },
+    "lot": 100,
+    "rebalance_threshold": 0.03,
+    "execution": "T日收盘信号 / T+1开盘成交 / 无未来函数 / 仅ffill不bfill",
+    "clean_rules": {
+      "adj": "qfq_only",
+      "history_basis": "full_history_before_slice",
+      "etf_max_jump": 0.3,
+      "etf_max_cum": 10.0,
+      "etf_min_first_px": 0.1,
+      "etf_min_days": 250,
+      "stock_max_jump": 0.3,
+      "stock_max_cum": 20.0,
+      "stock_min_first_px": 1.0,
+      "stock_min_days": 800,
+      "volume_unit": "shares_or_units_not_lots",
+      "volume_lot_batch_cutoff": "2019-12-31",
+      "forward_fill_only": true
+    },
+    "random_seed": 42,
+    "numpy_seed": 20261224,
+    "data_fingerprint": "f5f3f10f6d03c156",
+    "full": false
+  },
+  "started_at": "2026-12-24 21:47:12",
+  "runs": [
+    {
+      "script": "unified_benchmark.py",
+      "exit_code": 0,
+      "seconds": 4.08,
+      "stdout_tail": "[数据清洗] 剔除异常标的: {'513100': 'qfq失真(最大日跳80.5%)', '513500': 'qfq失真(最大日跳49.2%)', '512660': 'qfq失真(最大日跳44.6%)', '516160': 'qfq失真(最大日跳221.3%)'}\nB0_ETF动量25日月频Top1: 收益=262.52% 年化=25.12% 回撤=-40.92% 胜率=0.58 回合=50\nB1_沪深300ETF持有: 收益=-17.05% 年化=-3.20% 回撤=-44.58% 回合=0\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "unified_11_strategies.py",
+      "exit_code": 0,
+      "seconds": 23.39,
+      "stdout_tail": "      收益=   20.84% 年化=   3.35% 回撤= -11.95% 回合=  18\nETF动量Top1_25日月频                      收益=  262.52% 年化=  25.12% 回撤= -40.92% 回合=  50\nETF动量Top1_25日周频                      收益=   25.94% 年化=   4.10% 回撤= -37.53% 回合= 132\nETF加权动量Top1_25日周频                    收益=  -36.44% 年化=  -7.58% 回撤= -48.06% 回合= 219\nETF双动量Top1_25日止损8%                   收益=  -78.63% 年化= -23.55% 回撤= -79.79% 回合= 565\nETF短期反转Top3_20日月频                    收益=   14.83% 年化=   2.44% 回撤= -33.61% 回合= 151\n已写入 results/unified_11_strategies.json\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "risk_and_target_analysis.py",
+      "exit_code": 0,
+      "seconds": 17.64,
+      "stdout_tail": "撤=-0.1804 风险事件=0\nB0_ETF动量25日月频Top1          base             收益= 262.52% 回撤= -40.92% 翻倍前回撤=-0.2602 风险事件=0\nB0_ETF动量25日月频Top1          strict           收益= 209.34% 回撤= -40.91% 翻倍前回撤=-0.264 风险事件=0\nB0_ETF动量25日月频Top1          strict_guard     收益= 247.96% 回撤= -32.15% 翻倍前回撤=-0.264 风险事件=1\nB0_ETF动量25日月频Top1          strict_slip010   收益= 233.77% 回撤= -32.16% 翻倍前回撤=-0.2677 风险事件=1\nB0_ETF动量25日月频Top1          strict_slip020   收益= 224.92% 回撤= -32.18% 翻倍前回撤=-0.2752 风险事件=1\n已写入 results/risk_and_target_report.json\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "bias_analysis.py",
+      "exit_code": 0,
+      "seconds": 54.04,
+      "stdout_tail": "[screened] 策略=46 月份=71 PBO(top1)=0.3636 样本内外排名相关=0.1929\n[stock_aggressive] 策略=18 月份=71 PBO(top1)=0.0249 样本内外排名相关=0.5294\n[aggressive] 策略=9 月份=95 PBO(top1)=0.0519 样本内外排名相关=0.9167\n已写入 results/bias_analysis_report.json\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "survivorship_stress.py",
+      "exit_code": 0,
+      "seconds": 42.63,
+      "stdout_tail": "stress p=2%: 中位收益=1100.04% P5=638.60% 中位回撤=-53.66% 亏损概率=0.0%\nstress p=5%: 中位收益=870.81% P5=76.97% 中位回撤=-86.44% 亏损概率=5.0%\nstress p=10%: 中位收益=488.79% P5=-50.76% 中位回撤=-100.00% 亏损概率=10.0%\n已写入 results/survivorship_stress_report.json\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "metadata_and_reproduce.py",
+      "exit_code": 0,
+      "seconds": 10.52,
+      "stdout_tail": "元数据审计完成: 16 个文件, 补齐 1 个\n",
+      "stderr_tail": ""
+    }
+  ],
+  "finished_at": "2026-12-24 21:49:45",
+  "all_ok": true,
+  "data_fingerprint_end": "f5f3f10f6d03c156"
+}
