@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "script": "stock_robustness_report",
+    "generated_at": "2026-12-24 21:41:49",
+    "capital": 100000.0,
+    "warmup_start": "2020-01-01",
+    "eval_start": "2021-01-04",
+    "end": "2026-12-22",
+    "cost_model": {
+      "commission_rate": 0.00025,
+      "min_commission": 5.0,
+      "slippage_rate_per_side": 0.0005,
+      "stamp_duty_sell_stock": 0.001,
+      "stamp_duty_etf": 0.0
+    },
+    "lot": 100,
+    "rebalance_threshold": 0.03,
+    "execution": "T日收盘信号 / T+1开盘成交 / 无未来函数 / 仅ffill不bfill",
+    "clean_rules": {
+      "adj": "qfq_only",
+      "history_basis": "full_history_before_slice",
+      "etf_max_jump": 0.3,
+      "etf_max_cum": 10.0,
+      "etf_min_first_px": 0.1,
+      "etf_min_days": 250,
+      "stock_max_jump": 0.3,
+      "stock_max_cum": 20.0,
+      "stock_min_first_px": 1.0,
+      "stock_min_days": 800,
+      "volume_unit": "shares_or_units_not_lots",
+      "volume_lot_batch_cutoff": "2019-12-31",
+      "forward_fill_only": true
+    },
+    "random_seed": 42,
+    "numpy_seed": 20261224,
+    "data_fingerprint": "f5f3f10f6d03c156",
+    "start": "2021-01-04",
+    "clean": 1635
+  },
+  "param_grid": {
+    "W15_T1": {
+      "total_return": -0.5501,
+      "annual_return": -0.1299,
+      "max_drawdown": -0.7456,
+      "pct_ge_100": 0.0092
+    },
+    "W15_T2": {
+      "total_return": -0.2248,
+      "annual_return": -0.0434,
+      "max_drawdown": -0.7251,
+      "pct_ge_100": 0.0887
+    },
+    "W15_T3": {
+      "total_return": 0.0688,
+      "annual_return": 0.0117,
+      "max_drawdown": -0.598,
+      "pct_ge_100": 0.0653
+    },
+    "W18_T1": {
+      "total_return": 0.7831,
+      "annual_return": 0.106,
+      "max_drawdown": -0.7037,
+      "pct_ge_100": 0.0996
+    },
+    "W18_T2": {
+      "total_return": 0.4425,
+      "annual_return": 0.0659,
+      "max_drawdown": -0.6715,
+      "pct_ge_100": 0.0435
+    },
+    "W18_T3": {
+      "total_return": 1.311,
+      "annual_return": 0.1572,
+      "max_drawdown": -0.4754,
+      "pct_ge_100": 0.0795
+    },
+    "W20_T1": {
+      "total_return": 5.4356,
+      "annual_return": 0.3833,
+      "max_drawdown": -0.6012,
+      "pct_ge_100": 0.1833
+    },
+    "W20_T2": {
+      "total_return": 1.2475,
+      "annual_return": 0.1516,
+      "max_drawdown": -0.6007,
+      "pct_ge_100": 0.0067
+    },
+    "W20_T3": {
+      "total_return": 1.1837,
+      "annual_return": 0.1458,
+      "max_drawdown": -0.5415,
+      "pct_ge_100": 0.0092
+    },
+    "W22_T1": {
+      "total_return": -0.0141,
+      "annual_return": -0.0025,
+      "max_drawdown": -0.671,
+      "pct_ge_100": 0.1071
+    },
+    "W22_T2": {
+      "total_return": 0.1282,
+      "annual_return": 0.0212,
+      "max_drawdown": -0.5894,
+      "pct_ge_100": 0.0025
+    },
+    "W22_T3": {
+      "total_return": 0.5178,
+      "annual_return": 0.0754,
+      "max_drawdown": -0.4553,
+      "pct_ge_100": 0.0
+    },
+    "W25_T1": {
+      "total_return": 0.5015,
+      "annual_return": 0.0734,
+      "max_drawdown": -0.6797,
+      "pct_ge_100": 0.1029
+    },
+    "W25_T2": {
+      "total_return": 0.1924,
+      "annual_return": 0.0311,
+      "max_drawdown": -0.6297,
+      "pct_ge_100": 0.0385
+    },
+    "W25_T3": {
+      "total_return": 0.2638,
+      "annual_return": 0.0416,
+      "max_drawdown": -0.5603,
+      "pct_ge_100": 0.0
+    },
+    "W30_T1": {
+      "total_return": 1.6187,
+      "annual_return": 0.1827,
+      "max_drawdown": -0.7745,
+      "pct_ge_100": 0.2142
+    },
+    "W30_T2": {
+      "total_return": 2.0774,
+      "annual_return": 0.2164,
+      "max_drawdown": -0.5825,
+      "pct_ge_100": 0.1439
+    },
+    "W30_T3": {
+      "total_return": 1.029,
+      "annual_return": 0.1312,
+      "max_drawdown": -0.5631,
+      "pct_ge_100": 0.0937
+    }
+  },
+  "cost_sensitivity": {
+    "单边滑点0.05%": {
+      "total_return": 5.4356,
+      "annual_return": 0.3833,
+      "max_drawdown": -0.6012,
+      "volatility": 0.5473,
+      "sharpe": 0.828,
+      "calmar": 0.638,
+      "win_rate": 0.5217,
+      "profit_loss_ratio": 1.597,
+      "round_trips": 69,
+      "total_orders": 139,
+      "final_equity": 643557.45,
+      "avg_exposure": 0.9633,
+      "rolling_1y": {
+        "windows": 1195,
+        "pct_ge_100": 0.1833,
+        "pct_ge_50": 0.4151,
+        "pct_le_minus_30": 0.0351,
+        "best_1y": 2.6399,
+        "median_1y": 0.4094,
+        "worst_1y": -0.5784
+      }
+    },
+    "单边滑点0.10%": {
+      "total_return": 5.0492,
+      "annual_return": 0.3685,
+      "max_drawdown": -0.6046,
+      "volatility": 0.5473,
+      "sharpe": 0.808,
+      "calmar": 0.609,
+      "win_rate": 0.5217,
+      "profit_loss_ratio": 1.573,
+      "round_trips": 69,
+      "total_orders": 139,
+      "final_equity": 604924.15,
+      "avg_exposure": 0.9634,
+      "rolling_1y": {
+        "windows": 1195,
+        "pct_ge_100": 0.1791,
+        "pct_ge_50": 0.3983,
+        "pct_le_minus_30": 0.0351,
+        "best_1y": 2.5907,
+        "median_1y": 0.3926,
+        "worst_1y": -0.582
+      }
+    },
+    "单边滑点0.20%": {
+      "total_return": 4.3318,
+      "annual_return": 0.3387,
+      "max_drawdown": -0.6138,
+      "volatility": 0.5475,
+      "sharpe": 0.768,
+      "calmar": 0.552,
+      "win_rate": 0.5217,
+      "profit_loss_ratio": 1.522,
+      "round_trips": 69,
+      "total_orders": 139,
+      "final_equity": 533180.88,
+      "avg_exposure": 0.9638,
+      "rolling_1y": {
+        "windows": 1195,
+        "pct_ge_100": 0.1582,
+        "pct_ge_50": 0.3741,
+        "pct_le_minus_30": 0.0368,
+        "best_1y": 2.5021,
+        "median_1y": 0.366,
+        "worst_1y": -0.5917
+      }
+    },
+    "单边滑点0.30%": {
+      "total_return": 3.6248,
+      "annual_return": 0.3059,
+      "max_drawdown": -0.623,
+      "volatility": 0.5476,
+      "sharpe": 0.722,
+      "calmar": 0.491,
+      "win_rate": 0.5217,
+      "profit_loss_ratio": 1.469,
+      "round_trips": 69,
+      "total_orders": 139,
+      "final_equity": 462481.29,
+      "avg_exposure": 0.965,
+      "rolling_1y": {
+        "windows": 1195,
+        "pct_ge_100": 0.1448,
+        "pct_ge_50": 0.3456,
+        "pct_le_minus_30": 0.0377,
+        "best_1y": 2.4171,
+        "median_1y": 0.33,
+        "worst_1y": -0.6015
+      }
+    }
+  },
+  "yearly": {
+    "2021": 0.2396,
+    "2022": 0.9632,
+    "2023": -0.1104,
+    "2024": 0.1523,
+    "2025": 1.2001,
+    "2026": 0.0875
+  },
+  "drop_best_years": {
+    "剔除2025年": 1.6783,
+    "剔除2022年": 2.2378
+  },
+  "in_sample_2021_2023": {
+    "total_return": 1.2172,
+    "annual_return": 0.3184,
+    "max_drawdown": -0.4815,
+    "volatility": 0.459,
+    "sharpe": 0.786,
+    "calmar": 0.661,
+    "win_rate": 0.5152,
+    "profit_loss_ratio": 1.342,
+    "round_trips": 33,
+    "total_orders": 67,
+    "final_equity": 221721.07,
+    "avg_exposure": 0.9403,
+    "rolling_1y": {
+      "windows": 475,
+      "pct_ge_100": 0.0611,
+      "pct_ge_50": 0.2884,
+      "pct_le_minus_30": 0.0,
+      "best_1y": 1.5562,
+      "median_1y": 0.3062,
+      "worst_1y": -0.1472
+    }
+  },
+  "out_sample_2024_2026": {
+    "total_return": 2.0168,
+    "annual_return": 0.4726,
+    "max_drawdown": -0.4736,
+    "volatility": 0.6241,
+    "sharpe": 0.897,
+    "calmar": 0.998,
+    "win_rate": 0.5278,
+    "profit_loss_ratio": 1.88,
+    "round_trips": 36,
+    "total_orders": 72,
+    "final_equity": 301676.49,
+    "avg_exposure": 2.1047,
+    "rolling_1y": {
+      "windows": 468,
+      "pct_ge_100": 0.406,
+      "pct_ge_50": 0.7265,
+      "pct_le_minus_30": 0.0,
+      "best_1y": 2.6399,
+      "median_1y": 0.8143,
+      "worst_1y": -0.1098
+    }
+  },
+  "pool_perturbation": {
+    "随机800只": {
+      "median_return": 1.5928,
+      "p10_return": -0.383,
+      "p90_return": 5.6035,
+      "positive_share": 0.85,
+      "median_max_dd": -0.6238
+    },
+    "随机1200只": {
+      "median_return": 2.179,
+      "p10_return": 1.024,
+      "p90_return": 3.6601,
+      "positive_share": 1.0,
+      "median_max_dd": -0.5992
+    }
+  },
+  "buy_next_day_jump": {
+    "median": 0.0182,
+    "max": 0.1001,
+    "pct_gt_20": 0.0
+  },
+  "s11_extra_risk": {
+    "worst_single_day": -0.0997,
+    "worst_round_pnl": -142305.53,
+    "avg_positions": 0.98
+  }
+}
