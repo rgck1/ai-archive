@@ -301,7 +301,10 @@ def main():
     bt_core = Backtester(core, capital=CAP, calendar=[d for d in ccal if d >= START], is_etf=True)
     from strategies import momentum_rotation, buy_hold
     b0, b0eq = evaluate(bt_core, momentum_rotation(core, window=25, freq="M", topn=1), "B0_人工核心池动量Top1")
-    b1, b1eq = evaluate(bt_core, buy_hold(core, main="510300"), "B1_沪深300ETF持有")
+    # 在评估日历首日建仓；buy_hold() 用预热日历首日会落在评估区间之前导致空仓
+    eval_ccal = [d for d in ccal if d >= START]
+    b1w = {d: ({"510300": 1.0} if i == 0 else None) for i, d in enumerate(eval_ccal)}
+    b1, b1eq = evaluate(bt_core, b1w, "B1_沪深300ETF持有")
     report["BENCH|B0_人工核心池动量Top1"] = b0
     report["BENCH|B1_沪深300ETF持有"] = b1
     curves["BENCH|B0_人工核心池动量Top1"] = b0eq
