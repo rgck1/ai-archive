@@ -105,7 +105,7 @@ ul,ol{padding-left:22px}li{margin:5px 0}
 <ul>
 <li><strong>收益来源</strong>：2022 年（+96.32%）与 2025 年（+120.01%）两段急跌后的强反弹行情；剔除最好的 2025 年后累计仍为 <span class="up">167.83%</span>，剔除 2022 年后仍为 <span class="up">223.78%</span>，说明并非单一年度巧合。</li>
 <li><strong>样本外</strong>：2021–2023 样本内年化 31.84%（回撤 -48.15%），2024–2026 样本外年化 47.26%（回撤 -47.36%，滚动1Y翻倍率 40.6%）。"样本外"仅检验时间泛化，不能排除参数挑选偏差。</li>
-<li><strong>代价与尾部</strong>：最差单日 -9.97%、99% 日 VaR/CVaR 为 -9.93%，最差单笔回合浮亏 -142,306 元（绝对金额，出现在权益已增长后）；平均持仓 0.98 只，几乎全程单票满仓，无分散缓冲。</li>
+<li><strong>代价与尾部</strong>：最差单日 -9.97%、99% 日 VaR/CVaR 为 -9.93%，最差单笔回合浮亏 -142,306 元（绝对金额，出现在权益已增长后，非相对初始 10 万元本金的百分比亏损）；平均持仓 0.98 只，几乎全程单票满仓，无分散缓冲。</li>
 <li><strong>数据真实性核查</strong>：买入次日至收盘价跳变中位数 1.82%、最大 10.01%，无 &gt;20% 异常跳空，排除了脏数据制造假收益的可能；收益来自真实高波动而非复权错误。</li>
 </ul>
 </div>
@@ -155,6 +155,25 @@ ul,ol{padding-left:22px}li{margin:5px 0}
 <li><strong>成本与纪律</strong>：T+1 无法当日止损，单票黑天鹅无法靠止损单规避；每笔按 0.1% 印花税 + 双边滑点计入预期；不使用融资、场外期权、配资等不合规或超高风险通道。</li>
 </ol>
 </div>
+</div>
+
+
+<div class="card">
+<h2>附：输入、输出、约束、边界与验收标准（完整性补充）</h2>
+<div class="note"><strong>补充说明范围</strong>：本节仅补齐背景、输入输出、约束条件、边界情况、验收标准与待确认项；原有章节编号、已确认回测指标、图表与结论均保持不变。占位符 <code>【待确认：…】</code> 表示无法由本地数据或已核实资料确定的信息，未作推测填充。</div>
+<h3>1. 输入</h3>
+<table><thead><tr><th>输入项</th><th>内容</th></tr></thead><tbody><tr><td>原始行情</td><td><code>output/wudim_data/mainboard_stocks/*_daily.csv</code> 3193 只主板 A 股前复权日线（Baostock 口径，含 <code>date/code/open/high/low/close/volume/adjustflag</code>）；<code>universe/universe_mainboard.json</code> 提供名称与 ST 标识</td></tr><tr><td>清洗规则</td><td>剔除 ST/*ST/退市、上市不足 800 交易日、起止日期异常、qfq 失真、近 250 日中位成交额 &lt;3000 万、停牌比例 &gt;5%，保留 1635 只</td></tr><tr><td>辅助行情</td><td><code>practical_data/000300_index.csv</code>（沪深300择时）、<code>etf_universe</code>（B0/B1 同区间 ETF 基准）</td></tr><tr><td>区间</td><td>2021-01-04 ~ 2026-12-22，共 1447 个交易日；预热与评估区间一致</td></tr></tbody></table>
+<h3>2. 输出</h3>
+<table><thead><tr><th>输出项</th><th>路径</th></tr></thead><tbody><tr><td>HTML 报告</td><td><code>A股个股激进策略回测与稳健性报告.html</code></td></tr><tr><td>回测脚本</td><td><code>retail_bt/engine.py</code>（含 <code>is_etf</code> 印花税与跌停拒卖扩展）、<code>stock_data.py</code>、<code>stock_aggressive.py</code>、<code>stock_robustness.py</code>、<code>build_stock_report.py</code></td></tr><tr><td>结果与曲线</td><td><code>retail_bt/results/stock_aggressive_report.json</code>、<code>stock_aggressive_equity_curves.csv</code>、<code>stock_robustness_report.json</code></td></tr></tbody></table>
+<h3>3. 约束条件</h3>
+<ul><li><strong>资金与权限</strong>：10 万元本金、入市不足两年；仅主板 A 股与场内 ETF 现货，无融资、无杠杆、无期权/可转债/港股通。</li><li><strong>成本模型</strong>：佣金 0.025%（最低 5 元/笔）+ 双边滑点 0.05%/边 + <strong>股票卖出印花税 0.1%</strong>（ETF 免）；100 股整手；T+1；开盘涨停（≥前收×1.095）拒买、跌停（≤前收×0.905）拒卖；权重偏差 &lt;3% 不调仓。</li><li><strong>无未来函数</strong>：T 日收盘确认信号、T+1 开盘成交；缺失值仅 ffill。</li></ul>
+<h3>4. 边界情况与已知偏差</h3>
+<ul><li>按当前名称一次性剔除 ST/退市属于事后不可得信息，构成幸存者偏差，回测结果应视为乐观上界（正文第一节已声明）。</li><li>退市个股历史行情是否完整、【待确认：退市股数据完备性】；T+1 制度下无法当日止损，单票黑天鹅无法靠止损单规避。</li><li>滚动 1 年翻倍率基于 1195 个滚动 252 交易日窗口计算；样本内 2021–2023、样本外 2024–2026 仅检验时间泛化，不能排除参数挑选偏差。</li><li>S11 参数邻域呈尖锐单峰（18 日 +78.3%、20 日 +543.6%、22 日 -1.4%），属脆弱高收益，不应作为稳定方案。</li><li>回测按开盘价成交，实盘涨跌停/停牌/冲击成本会产生偏离；数据截止 2026-12-22，未覆盖 12-23/12-24。</li></ul>
+<h3>5. 验收标准（可复核）</h3>
+<table><thead><tr><th>检查项</th><th>验收标准</th><th>当前状态</th></tr></thead><tbody><tr><td>池规模与区间</td><td>3193 只原始 → 1635 只清洗后；2021-01-04 ~ 2026-12-22（1447 交易日）</td><td>满足</td></tr><tr><td>成本完整性</td><td>佣金+最低 5 元+双边滑点+股票卖出印花税 0.1%+涨跌停拒买/拒卖</td><td>满足</td></tr><tr><td>无未来函数</td><td>信号 T 日收盘、成交 T+1 开盘、仅 ffill</td><td>满足（代码审查）</td></tr><tr><td>稳健性覆盖</td><td>参数邻域 + 成本敏感性 + 随机池扰动 + 样本内外 + 买入次日跳变核查</td><td>满足</td></tr><tr><td>指标可复算</td><td><code>stock_aggressive_report.json</code> 与 HTML 表格一致</td><td>满足</td></tr><tr><td>图表脚本</td><td>内联 JS 通过 <code>node --check</code></td><td>满足</td></tr><tr><td>数据时效</td><td>回测截止日覆盖当前交易日</td><td>【待确认：截止 2026-12-22，未覆盖 12-23/12-24】</td></tr></tbody></table>
+<h3>6. 待确认项汇总</h3>
+<ol><li>【待确认：ST/*ST 名单的时点口径与退市股历史数据完备性（当前按最新名称一次性剔除，含事后信息）】</li><li>【待确认：实盘冲击成本、涨跌停无法成交比例与 0.05%/边滑点假设的偏离】</li><li>【待确认：是否允许以不超过总资金 20%~30% 的卫星仓执行个股反转策略，以及 -30%/-40% 停机线是否由用户确认】</li><li>【待确认：2026-12-22 之后（12-23、12-24）的行情增量更新】</li></ol>
+
 </div>
 
 <div class="card">
