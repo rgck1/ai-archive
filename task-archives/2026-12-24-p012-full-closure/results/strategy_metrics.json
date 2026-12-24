@@ -1,0 +1,699 @@
+{
+  "基准_沪深300买入持有": {
+    "periods": {
+      "全区间_2019-2026": {
+        "total_return": 0.6716,
+        "annual_return": 0.0693,
+        "max_drawdown": -0.4462,
+        "volatility": 0.2081,
+        "sharpe": 0.33,
+        "calmar": 0.155,
+        "win_rate": null,
+        "profit_loss_ratio": null,
+        "round_trips": 0,
+        "total_orders": 1,
+        "final_equity": 167161.94,
+        "avg_exposure": 0.9955
+      },
+      "样本内_2019-2023": {
+        "total_return": 0.3359,
+        "annual_return": 0.062,
+        "max_drawdown": -0.4255,
+        "volatility": 0.216,
+        "sharpe": 0.294,
+        "calmar": 0.146,
+        "win_rate": null,
+        "profit_loss_ratio": null,
+        "round_trips": 0,
+        "total_orders": 1,
+        "final_equity": 133585.04,
+        "avg_exposure": 0.9951
+      },
+      "样本外_2024-2026": {
+        "total_return": 0.2694,
+        "annual_return": 0.0872,
+        "max_drawdown": -0.2217,
+        "volatility": 0.1942,
+        "sharpe": 0.424,
+        "calmar": 0.393,
+        "win_rate": null,
+        "profit_loss_ratio": null,
+        "round_trips": 0,
+        "total_orders": 0,
+        "final_equity": 126940.53,
+        "avg_exposure": 1.3117
+      },
+      "最近一年_2025-12至2026-12": {
+        "total_return": -0.1244,
+        "annual_return": -0.1292,
+        "max_drawdown": -0.2217,
+        "volatility": 0.178,
+        "sharpe": -0.801,
+        "calmar": -0.583,
+        "win_rate": null,
+        "profit_loss_ratio": null,
+        "round_trips": 0,
+        "total_orders": 0,
+        "final_equity": 87560.86,
+        "avg_exposure": 1.9026
+      }
+    }
+  },
+  "股债50/50年度再平衡": {
+    "periods": {
+      "全区间_2019-2026": {
+        "total_return": 0.5151,
+        "annual_return": 0.0557,
+        "max_drawdown": -0.2104,
+        "volatility": 0.1043,
+        "sharpe": 0.38,
+        "calmar": 0.265,
+        "win_rate": 1.0,
+        "profit_loss_ratio": null,
+        "round_trips": 6,
+        "total_orders": 14,
+        "final_equity": 151506.8,
+        "avg_exposure": 0.9536
+      },
+      "样本内_2019-2023": {
+        "total_return": 0.285,
+        "annual_return": 0.0535,
+        "max_drawdown": -0.1994,
+        "volatility": 0.1073,
+        "sharpe": 0.353,
+        "calmar": 0.268,
+        "win_rate": 1.0,
+        "profit_loss_ratio": null,
+        "round_trips": 3,
+        "total_orders": 9,
+        "final_equity": 128500.76,
+        "avg_exposure": 0.9637
+      },
+      "样本外_2024-2026": {
+        "total_return": 0.1874,
+        "annual_return": 0.0621,
+        "max_drawdown": -0.1101,
+        "volatility": 0.0991,
+        "sharpe": 0.455,
+        "calmar": 0.563,
+        "win_rate": 1.0,
+        "profit_loss_ratio": null,
+        "round_trips": 3,
+        "total_orders": 5,
+        "final_equity": 118741.08,
+        "avg_exposure": 1.1952
+      },
+      "最近一年_2025-12至2026-12": {
+        "total_return": -0.0478,
+        "annual_return": -0.0497,
+        "max_drawdown": -0.1101,
+        "volatility": 0.0874,
+        "sharpe": -0.769,
+        "calmar": -0.452,
+        "win_rate": 1.0,
+        "profit_loss_ratio": null,
+        "round_trips": 1,
+        "total_orders": 1,
+        "final_equity": 95219.47,
+        "avg_exposure": 1.4698
+      }
+    }
+  },
+  "双均线MA20/60持币": {
+    "periods": {
+      "全区间_2019-2026": {
+        "total_return": -0.2003,
+        "annual_return": -0.0287,
+        "max_drawdown": -0.4109,
+        "volatility": 0.1458,
+        "sharpe": -0.264,
+        "calmar": -0.07,
+        "win_rate": 0.2609,
+        "profit_loss_ratio": 1.899,
+        "round_trips": 23,
+        "total_orders": 46,
+        "final_equity": 79965.2,
+        "avg_exposure": 0.5019
+      },
+      "样本内_2019-2023": {
+        "total_return": -0.2095,
+        "annual_return": -0.0477,
+        "max_drawdown": -0.3048,
+        "volatility": 0.1516,
+        "sharpe": -0.378,
+        "calmar": -0.156,
+        "win_rate": 0.3125,
+        "profit_loss_ratio": 1.204,
+        "round_trips": 16,
+        "total_orders": 32,
+        "final_equity": 79052.85,
+        "avg_exposure": 0.4745
+      },
+      "样本外_2024-2026": {
+        "total_return": 0.0115,
+        "annual_return": 0.004,
+        "max_drawdown": -0.2158,
+        "volatility": 0.1357,
+        "sharpe": -0.049,
+        "calmar": 0.019,
+        "win_rate": 0.1429,
+        "profit_loss_ratio": 6.377,
+        "round_trips": 7,
+        "total_orders": 14,
+        "final_equity": 101154.1,
+        "avg_exposure": 0.4333
+      },
+      "最近一年_2025-12至2026-12": {
+        "total_return": -0.0458,
+        "annual_return": -0.0477,
+        "max_drawdown": -0.098,
+        "volatility": 0.1221,
+        "sharpe": -0.503,
+        "calmar": -0.486,
+        "win_rate": 0.0,
+        "profit_loss_ratio": null,
+        "round_trips": 2,
+        "total_orders": 4,
+        "final_equity": 95418.23,
+        "avg_exposure": 0.3495
+      }
+    }
+  },
+  "双均线MA20/60空仓持债": {
+    "periods": {
+      "全区间_2019-2026": {
+        "total_return": -0.1372,
+        "annual_return": -0.019,
+        "max_drawdown": -0.3914,
+        "volatility": 0.1464,
+        "sharpe": -0.194,
+        "calmar": -0.049,
+        "win_rate": 0.3913,
+        "profit_loss_ratio": 1.205,
+        "round_trips": 46,
+        "total_orders": 93,
+        "final_equity": 86284.54,
+        "avg_exposure": 0.9618
+      },
+      "样本内_2019-2023": {
+        "total_return": -0.1611,
+        "annual_return": -0.0358,
+        "max_drawdown": -0.2913,
+        "volatility": 0.1524,
+        "sharpe": -0.294,
+        "calmar": -0.123,
+        "win_rate": 0.4062,
+        "profit_loss_ratio": 0.959,
+        "round_trips": 32,
+        "total_orders": 65,
+        "final_equity": 83894.3,
+        "avg_exposure": 0.9569
+      },
+      "样本外_2024-2026": {
+        "total_return": 0.0293,
+        "annual_return": 0.0102,
+        "max_drawdown": -0.2169,
+        "volatility": 0.136,
+        "sharpe": -0.004,
+        "calmar": 0.047,
+        "win_rate": 0.3571,
+        "profit_loss_ratio": 10.23,
+        "round_trips": 14,
+        "total_orders": 28,
+        "final_equity": 102930.82,
+        "avg_exposure": 0.8133
+      },
+      "最近一年_2025-12至2026-12": {
+        "total_return": -0.0342,
+        "annual_return": -0.0356,
+        "max_drawdown": -0.0978,
+        "volatility": 0.1218,
+        "sharpe": -0.4,
+        "calmar": -0.363,
+        "win_rate": 0.5,
+        "profit_loss_ratio": 20.141,
+        "round_trips": 4,
+        "total_orders": 8,
+        "final_equity": 96583.57,
+        "avg_exposure": 0.8749
+      }
+    }
+  },
+  "唐奇安20日突破": {
+    "periods": {
+      "全区间_2019-2026": {
+        "total_return": 0.2112,
+        "annual_return": 0.0253,
+        "max_drawdown": -0.3248,
+        "volatility": 0.1566,
+        "sharpe": 0.11,
+        "calmar": 0.078,
+        "win_rate": 0.3333,
+        "profit_loss_ratio": 2.594,
+        "round_trips": 21,
+        "total_orders": 42,
+        "final_equity": 121117.59,
+        "avg_exposure": 0.4808
+      },
+      "样本内_2019-2023": {
+        "total_return": 0.0838,
+        "annual_return": 0.0169,
+        "max_drawdown": -0.3248,
+        "volatility": 0.1595,
+        "sharpe": 0.059,
+        "calmar": 0.052,
+        "win_rate": 0.3333,
+        "profit_loss_ratio": 2.345,
+        "round_trips": 12,
+        "total_orders": 24,
+        "final_equity": 108383.83,
+        "avg_exposure": 0.4818
+      },
+      "样本外_2024-2026": {
+        "total_return": 0.1175,
+        "annual_return": 0.0397,
+        "max_drawdown": -0.1892,
+        "volatility": 0.1518,
+        "sharpe": 0.2,
+        "calmar": 0.21,
+        "win_rate": 0.3333,
+        "profit_loss_ratio": 3.13,
+        "round_trips": 9,
+        "total_orders": 18,
+        "final_equity": 111748.76,
+        "avg_exposure": 0.5193
+      },
+      "最近一年_2025-12至2026-12": {
+        "total_return": -0.0704,
+        "annual_return": -0.0732,
+        "max_drawdown": -0.1144,
+        "volatility": 0.0977,
+        "sharpe": -0.933,
+        "calmar": -0.639,
+        "win_rate": 0.0,
+        "profit_loss_ratio": null,
+        "round_trips": 3,
+        "total_orders": 6,
+        "final_equity": 92963.34,
+        "avg_exposure": 0.3839
+      }
+    }
+  },
+  "沪深300静态网格5%": {
+    "periods": {
+      "全区间_2019-2026": {
+        "total_return": 0.0888,
+        "annual_return": 0.0111,
+        "max_drawdown": -0.0074,
+        "volatility": 0.0111,
+        "sharpe": -0.794,
+        "calmar": 1.504,
+        "win_rate": 1.0,
+        "profit_loss_ratio": null,
+        "round_trips": 5,
+        "total_orders": 6,
+        "final_equity": 108875.81,
+        "avg_exposure": 0.0062
+      },
+      "样本内_2019-2023": {
+        "total_return": 0.0888,
+        "annual_return": 0.0178,
+        "max_drawdown": -0.0074,
+        "volatility": 0.0141,
+        "sharpe": -0.159,
+        "calmar": 2.404,
+        "win_rate": 1.0,
+        "profit_loss_ratio": null,
+        "round_trips": 5,
+        "total_orders": 6,
+        "final_equity": 108875.81,
+        "avg_exposure": 0.0099
+      },
+      "样本外_2024-2026": {
+        "total_return": 0.0,
+        "annual_return": 0.0,
+        "max_drawdown": 0.0,
+        "volatility": 0.0,
+        "sharpe": 0.0,
+        "calmar": null,
+        "win_rate": null,
+        "profit_loss_ratio": null,
+        "round_trips": 0,
+        "total_orders": 0,
+        "final_equity": 100000.0,
+        "avg_exposure": 0.0
+      },
+      "最近一年_2025-12至2026-12": {
+        "total_return": 0.0,
+        "annual_return": 0.0,
+        "max_drawdown": 0.0,
+        "volatility": 0.0,
+        "sharpe": 0.0,
+        "calmar": null,
+        "win_rate": null,
+        "profit_loss_ratio": null,
+        "round_trips": 0,
+        "total_orders": 0,
+        "final_equity": 100000.0,
+        "avg_exposure": 0.0
+      }
+    }
+  },
+  "ETF动量Top1_25日月频": {
+    "periods": {
+      "全区间_2019-2026": {
+        "total_return": 3.0506,
+        "annual_return": 0.2001,
+        "max_drawdown": -0.3694,
+        "volatility": 0.2843,
+        "sharpe": 0.714,
+        "calmar": 0.542,
+        "win_rate": 0.6197,
+        "profit_loss_ratio": 1.509,
+        "round_trips": 71,
+        "total_orders": 143,
+        "final_equity": 405058.02,
+        "avg_exposure": 0.9469
+      },
+      "样本内_2019-2023": {
+        "total_return": 0.7913,
+        "annual_return": 0.1288,
+        "max_drawdown": -0.3297,
+        "volatility": 0.2738,
+        "sharpe": 0.506,
+        "calmar": 0.391,
+        "win_rate": 0.5476,
+        "profit_loss_ratio": 1.417,
+        "round_trips": 42,
+        "total_orders": 85,
+        "final_equity": 179134.73,
+        "avg_exposure": 0.9341
+      },
+      "样本外_2024-2026": {
+        "total_return": 1.2535,
+        "annual_return": 0.3294,
+        "max_drawdown": -0.3694,
+        "volatility": 0.3013,
+        "sharpe": 1.029,
+        "calmar": 0.892,
+        "win_rate": 0.7586,
+        "profit_loss_ratio": 2.048,
+        "round_trips": 29,
+        "total_orders": 58,
+        "final_equity": 225347.06,
+        "avg_exposure": 1.741
+      },
+      "最近一年_2025-12至2026-12": {
+        "total_return": 0.0797,
+        "annual_return": 0.0831,
+        "max_drawdown": -0.3694,
+        "volatility": 0.3765,
+        "sharpe": 0.347,
+        "calmar": 0.225,
+        "win_rate": 0.625,
+        "profit_loss_ratio": 5.26,
+        "round_trips": 8,
+        "total_orders": 16,
+        "final_equity": 107968.23,
+        "avg_exposure": 3.7216
+      }
+    }
+  },
+  "ETF动量Top1_25日周频": {
+    "periods": {
+      "全区间_2019-2026": {
+        "total_return": 0.0887,
+        "annual_return": 0.0111,
+        "max_drawdown": -0.4834,
+        "volatility": 0.2806,
+        "sharpe": 0.108,
+        "calmar": 0.023,
+        "win_rate": 0.4365,
+        "profit_loss_ratio": 1.332,
+        "round_trips": 181,
+        "total_orders": 363,
+        "final_equity": 108865.71,
+        "avg_exposure": 0.95
+      },
+      "样本内_2019-2023": {
+        "total_return": 0.0362,
+        "annual_return": 0.0074,
+        "max_drawdown": -0.368,
+        "volatility": 0.2799,
+        "sharpe": 0.095,
+        "calmar": 0.02,
+        "win_rate": 0.453,
+        "profit_loss_ratio": 1.22,
+        "round_trips": 117,
+        "total_orders": 235,
+        "final_equity": 103624.37,
+        "avg_exposure": 0.9454
+      },
+      "样本外_2024-2026": {
+        "total_return": 0.0465,
+        "annual_return": 0.0161,
+        "max_drawdown": -0.3541,
+        "volatility": 0.2822,
+        "sharpe": 0.127,
+        "calmar": 0.045,
+        "win_rate": 0.4062,
+        "profit_loss_ratio": 2.685,
+        "round_trips": 64,
+        "total_orders": 128,
+        "final_equity": 104654.45,
+        "avg_exposure": 0.9962
+      },
+      "最近一年_2025-12至2026-12": {
+        "total_return": 0.1174,
+        "annual_return": 0.1225,
+        "max_drawdown": -0.3541,
+        "volatility": 0.3314,
+        "sharpe": 0.453,
+        "calmar": 0.346,
+        "win_rate": 0.3043,
+        "profit_loss_ratio": 6.259,
+        "round_trips": 23,
+        "total_orders": 46,
+        "final_equity": 111737.26,
+        "avg_exposure": 0.9634
+      }
+    }
+  },
+  "ETF加权动量Top1_25日周频": {
+    "periods": {
+      "全区间_2019-2026": {
+        "total_return": -0.2558,
+        "annual_return": -0.0378,
+        "max_drawdown": -0.542,
+        "volatility": 0.2686,
+        "sharpe": -0.084,
+        "calmar": -0.07,
+        "win_rate": 0.4343,
+        "profit_loss_ratio": 1.211,
+        "round_trips": 274,
+        "total_orders": 549,
+        "final_equity": 74423.11,
+        "avg_exposure": 0.9372
+      },
+      "样本内_2019-2023": {
+        "total_return": -0.3288,
+        "annual_return": -0.0795,
+        "max_drawdown": -0.542,
+        "volatility": 0.2533,
+        "sharpe": -0.279,
+        "calmar": -0.147,
+        "win_rate": 0.4192,
+        "profit_loss_ratio": 1.143,
+        "round_trips": 167,
+        "total_orders": 335,
+        "final_equity": 67121.13,
+        "avg_exposure": 0.9139
+      },
+      "样本外_2024-2026": {
+        "total_return": 0.1316,
+        "annual_return": 0.0443,
+        "max_drawdown": -0.3429,
+        "volatility": 0.2927,
+        "sharpe": 0.225,
+        "calmar": 0.129,
+        "win_rate": 0.4579,
+        "profit_loss_ratio": 1.88,
+        "round_trips": 107,
+        "total_orders": 214,
+        "final_equity": 113157.78,
+        "avg_exposure": 0.6423
+      },
+      "最近一年_2025-12至2026-12": {
+        "total_return": -0.1578,
+        "annual_return": -0.1638,
+        "max_drawdown": -0.3429,
+        "volatility": 0.31,
+        "sharpe": -0.486,
+        "calmar": -0.478,
+        "win_rate": 0.4615,
+        "profit_loss_ratio": 2.372,
+        "round_trips": 39,
+        "total_orders": 78,
+        "final_equity": 84220.27,
+        "avg_exposure": 0.8577
+      }
+    }
+  },
+  "ETF双动量Top1_25日止损8%": {
+    "periods": {
+      "全区间_2019-2026": {
+        "total_return": -0.8581,
+        "annual_return": -0.2248,
+        "max_drawdown": -0.8778,
+        "volatility": 0.2725,
+        "sharpe": -0.871,
+        "calmar": -0.256,
+        "win_rate": 0.3743,
+        "profit_loss_ratio": 1.226,
+        "round_trips": 708,
+        "total_orders": 1417,
+        "final_equity": 14187.1,
+        "avg_exposure": 0.9329
+      },
+      "样本内_2019-2023": {
+        "total_return": -0.6272,
+        "annual_return": -0.1853,
+        "max_drawdown": -0.7077,
+        "volatility": 0.2555,
+        "sharpe": -0.752,
+        "calmar": -0.262,
+        "win_rate": 0.3649,
+        "profit_loss_ratio": 1.266,
+        "round_trips": 422,
+        "total_orders": 845,
+        "final_equity": 37280.49,
+        "avg_exposure": 0.921
+      },
+      "样本外_2024-2026": {
+        "total_return": -0.6116,
+        "annual_return": -0.2821,
+        "max_drawdown": -0.6714,
+        "volatility": 0.2991,
+        "sharpe": -1.025,
+        "calmar": -0.42,
+        "win_rate": 0.3881,
+        "profit_loss_ratio": 1.851,
+        "round_trips": 286,
+        "total_orders": 572,
+        "final_equity": 38836.95,
+        "avg_exposure": 0.3482
+      },
+      "最近一年_2025-12至2026-12": {
+        "total_return": -0.4035,
+        "annual_return": -0.4161,
+        "max_drawdown": -0.4857,
+        "volatility": 0.3323,
+        "sharpe": -1.51,
+        "calmar": -0.857,
+        "win_rate": 0.3298,
+        "profit_loss_ratio": 3.169,
+        "round_trips": 94,
+        "total_orders": 188,
+        "final_equity": 59645.46,
+        "avg_exposure": 0.2235
+      }
+    }
+  },
+  "ETF短期反转Top3_20日月频": {
+    "periods": {
+      "全区间_2019-2026": {
+        "total_return": 0.36,
+        "annual_return": 0.0409,
+        "max_drawdown": -0.3648,
+        "volatility": 0.211,
+        "sharpe": 0.2,
+        "calmar": 0.112,
+        "win_rate": 0.5217,
+        "profit_loss_ratio": 1.115,
+        "round_trips": 184,
+        "total_orders": 432,
+        "final_equity": 136001.46,
+        "avg_exposure": 0.9641
+      },
+      "样本内_2019-2023": {
+        "total_return": 0.0952,
+        "annual_return": 0.0191,
+        "max_drawdown": -0.3472,
+        "volatility": 0.2009,
+        "sharpe": 0.095,
+        "calmar": 0.055,
+        "win_rate": 0.5364,
+        "profit_loss_ratio": 1.055,
+        "round_trips": 110,
+        "total_orders": 256,
+        "final_equity": 109519.91,
+        "avg_exposure": 0.9589
+      },
+      "样本外_2024-2026": {
+        "total_return": 0.2625,
+        "annual_return": 0.0851,
+        "max_drawdown": -0.2222,
+        "volatility": 0.2272,
+        "sharpe": 0.384,
+        "calmar": 0.383,
+        "win_rate": 0.5405,
+        "profit_loss_ratio": 2.787,
+        "round_trips": 74,
+        "total_orders": 176,
+        "final_equity": 126252.06,
+        "avg_exposure": 1.0482
+      },
+      "最近一年_2025-12至2026-12": {
+        "total_return": -0.0445,
+        "annual_return": -0.0463,
+        "max_drawdown": -0.2222,
+        "volatility": 0.2387,
+        "sharpe": -0.164,
+        "calmar": -0.208,
+        "win_rate": 0.5556,
+        "profit_loss_ratio": 4.484,
+        "round_trips": 27,
+        "total_orders": 63,
+        "final_equity": 95552.43,
+        "avg_exposure": 1.4049
+      }
+    }
+  },
+  "meta": {
+    "schema_version": "1.0",
+    "script": "strategy_metrics",
+    "generated_at": "2026-12-24 21:41:49",
+    "capital": 100000.0,
+    "warmup_start": "2020-01-01",
+    "eval_start": "2021-01-04",
+    "end": "2026-12-24",
+    "cost_model": {
+      "commission_rate": 0.00025,
+      "min_commission": 5.0,
+      "slippage_rate_per_side": 0.0005,
+      "stamp_duty_sell_stock": 0.001,
+      "stamp_duty_etf": 0.0
+    },
+    "lot": 100,
+    "rebalance_threshold": 0.03,
+    "execution": "T日收盘信号 / T+1开盘成交 / 无未来函数 / 仅ffill不bfill",
+    "clean_rules": {
+      "adj": "qfq_only",
+      "history_basis": "full_history_before_slice",
+      "etf_max_jump": 0.3,
+      "etf_max_cum": 10.0,
+      "etf_min_first_px": 0.1,
+      "etf_min_days": 250,
+      "stock_max_jump": 0.3,
+      "stock_max_cum": 20.0,
+      "stock_min_first_px": 1.0,
+      "stock_min_days": 800,
+      "volume_unit": "shares_or_units_not_lots",
+      "volume_lot_batch_cutoff": "2019-12-31",
+      "forward_fill_only": true
+    },
+    "random_seed": 42,
+    "numpy_seed": 20261224,
+    "data_fingerprint": "f5f3f10f6d03c156"
+  }
+}
