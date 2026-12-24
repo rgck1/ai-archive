@@ -791,42 +791,42 @@
       }
     },
     "BENCH|B1_沪深300ETF持有": {
-      "total_return": 0.0,
-      "annual_return": 0.0,
-      "max_drawdown": 0.0,
-      "volatility": 0.0,
-      "sharpe": 0.0,
-      "calmar": null,
+      "total_return": -0.1651,
+      "annual_return": -0.031,
+      "max_drawdown": -0.4458,
+      "volatility": 0.192,
+      "sharpe": -0.172,
+      "calmar": -0.069,
       "win_rate": null,
       "profit_loss_ratio": null,
       "round_trips": 0,
-      "total_orders": 0,
-      "final_equity": 100000.0,
-      "avg_exposure": 0.0,
+      "total_orders": 1,
+      "final_equity": 83486.58,
+      "avg_exposure": 0.9941,
       "yearly": {
-        "2021": 0.0,
-        "2022": 0.0,
-        "2023": 0.0,
-        "2024": 0.0,
-        "2025": 0.0,
-        "2026": 0.0
+        "2021": -0.0504,
+        "2022": -0.2128,
+        "2023": -0.1065,
+        "2024": 0.1998,
+        "2025": 0.2506,
+        "2026": -0.1453
       },
       "rolling_1y": {
         "windows": 1195,
         "pct_ge_100": 0.0,
-        "pct_ge_50": 0.0,
+        "pct_ge_50": 0.0025,
         "pct_le_minus_30": 0.0,
-        "best_1y": 0.0,
-        "median_1y": 0.0,
-        "worst_1y": 0.0
+        "best_1y": 0.5331,
+        "median_1y": -0.0533,
+        "worst_1y": -0.288
       },
       "tail": {
-        "daily_var95": 0.0,
-        "daily_cvar95": 0.0,
-        "daily_var99": 0.0,
-        "daily_cvar99": 0.0,
-        "skew": NaN,
-        "kurtosis": NaN
+        "daily_var95": -0.0179,
+        "daily_cvar95": -0.027,
+        "daily_var99": -0.0303,
+        "daily_cvar99": -0.0435,
+        "skew": 0.177,
+        "kurtosis": 7.913
       }
     },
     "STK|S1_刚性|R20_T1": {
