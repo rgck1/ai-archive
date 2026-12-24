@@ -1,0 +1,65 @@
+{
+  "html_reports": {
+    "小资金散户策略方案与回测报告.html": {
+      "placeholders_replaced": 0,
+      "secondary_corrected": 0,
+      "changed": true
+    },
+    "A股个股激进策略回测与稳健性报告.html": {
+      "placeholders_replaced": 0,
+      "secondary_corrected": 0,
+      "changed": true
+    },
+    "先筛选后回测_个股与ETF筛选方法实证报告.html": {
+      "placeholders_replaced": 0,
+      "secondary_corrected": 0,
+      "changed": true
+    }
+  },
+  "docs": {
+    "回测信息完整性审查与待确认项汇总.md": {
+      "placeholders_replaced": 0
+    },
+    "剩余材料补充项与回测改进评估.md": {
+      "placeholders_replaced": 0
+    }
+  },
+  "cleanup": {},
+  "meta": {
+    "schema_version": "1.0",
+    "script": "finalization_report",
+    "generated_at": "2026-12-24 21:49:38",
+    "capital": 100000.0,
+    "warmup_start": "2020-01-01",
+    "eval_start": "2021-01-04",
+    "end": "2026-12-24",
+    "cost_model": {
+      "commission_rate": 0.00025,
+      "min_commission": 5.0,
+      "slippage_rate_per_side": 0.0005,
+      "stamp_duty_sell_stock": 0.001,
+      "stamp_duty_etf": 0.0
+    },
+    "lot": 100,
+    "rebalance_threshold": 0.03,
+    "execution": "T日收盘信号 / T+1开盘成交 / 无未来函数 / 仅ffill不bfill",
+    "clean_rules": {
+      "adj": "qfq_only",
+      "history_basis": "full_history_before_slice",
+      "etf_max_jump": 0.3,
+      "etf_max_cum": 10.0,
+      "etf_min_first_px": 0.1,
+      "etf_min_days": 250,
+      "stock_max_jump": 0.3,
+      "stock_max_cum": 20.0,
+      "stock_min_first_px": 1.0,
+      "stock_min_days": 800,
+      "volume_unit": "shares_or_units_not_lots",
+      "volume_lot_batch_cutoff": "2019-12-31",
+      "forward_fill_only": true
+    },
+    "random_seed": 42,
+    "numpy_seed": 20261224,
+    "data_fingerprint": "f5f3f10f6d03c156"
+  }
+}
