@@ -1,0 +1,226 @@
+{
+  "参数邻域": {
+    "dev0.20_ret0.40": {
+      "W20_T3": {
+        "total_return": -0.3158,
+        "max_drawdown": -0.4873,
+        "annual_return": -0.064
+      },
+      "W25_T1": {
+        "total_return": -0.0133,
+        "max_drawdown": -0.5739,
+        "annual_return": -0.0023
+      },
+      "W25_T3": {
+        "total_return": 0.2926,
+        "max_drawdown": -0.3597,
+        "annual_return": 0.0457
+      },
+      "W25_T5": {
+        "total_return": 0.2269,
+        "max_drawdown": -0.3433,
+        "annual_return": 0.0363
+      },
+      "W30_T3": {
+        "total_return": 0.6543,
+        "max_drawdown": -0.3376,
+        "annual_return": 0.0917
+      }
+    },
+    "dev0.25_ret0.45": {
+      "W20_T3": {
+        "total_return": 0.1512,
+        "max_drawdown": -0.4603,
+        "annual_return": 0.0248
+      },
+      "W25_T1": {
+        "total_return": -0.0906,
+        "max_drawdown": -0.5786,
+        "annual_return": -0.0164
+      },
+      "W25_T3": {
+        "total_return": 1.274,
+        "max_drawdown": -0.3596,
+        "annual_return": 0.1539
+      },
+      "W25_T5": {
+        "total_return": 0.6099,
+        "max_drawdown": -0.3432,
+        "annual_return": 0.0865
+      },
+      "W30_T3": {
+        "total_return": 1.677,
+        "max_drawdown": -0.338,
+        "annual_return": 0.1872
+      }
+    },
+    "dev0.30_ret0.50": {
+      "W20_T3": {
+        "total_return": -0.1177,
+        "max_drawdown": -0.509,
+        "annual_return": -0.0216
+      },
+      "W25_T1": {
+        "total_return": -0.0274,
+        "max_drawdown": -0.5691,
+        "annual_return": -0.0048
+      },
+      "W25_T3": {
+        "total_return": 1.2127,
+        "max_drawdown": -0.4185,
+        "annual_return": 0.1484
+      },
+      "W25_T5": {
+        "total_return": 0.5079,
+        "max_drawdown": -0.3713,
+        "annual_return": 0.0742
+      },
+      "W30_T3": {
+        "total_return": 1.1443,
+        "max_drawdown": -0.3926,
+        "annual_return": 0.1422
+      }
+    },
+    "dev0.40_ret0.60": {
+      "W20_T3": {
+        "total_return": -0.0559,
+        "max_drawdown": -0.5092,
+        "annual_return": -0.01
+      },
+      "W25_T1": {
+        "total_return": -0.2637,
+        "max_drawdown": -0.6574,
+        "annual_return": -0.052
+      },
+      "W25_T3": {
+        "total_return": 0.8909,
+        "max_drawdown": -0.4183,
+        "annual_return": 0.1174
+      },
+      "W25_T5": {
+        "total_return": 0.7188,
+        "max_drawdown": -0.3713,
+        "annual_return": 0.099
+      },
+      "W30_T3": {
+        "total_return": 1.1663,
+        "max_drawdown": -0.392,
+        "annual_return": 0.1442
+      }
+    },
+    "dev9.00_ret9.00": {
+      "W20_T3": {
+        "total_return": -0.2508,
+        "max_drawdown": -0.5425,
+        "annual_return": -0.0491
+      },
+      "W25_T1": {
+        "total_return": -0.3507,
+        "max_drawdown": -0.7475,
+        "annual_return": -0.0725
+      },
+      "W25_T3": {
+        "total_return": 0.4904,
+        "max_drawdown": -0.4751,
+        "annual_return": 0.072
+      },
+      "W25_T5": {
+        "total_return": 0.3149,
+        "max_drawdown": -0.4263,
+        "annual_return": 0.0489
+      },
+      "W30_T3": {
+        "total_return": 0.6575,
+        "max_drawdown": -0.4472,
+        "annual_return": 0.0921
+      }
+    }
+  },
+  "样本内2021-2023": {
+    "total_return": 0.0044,
+    "annual_return": 0.0015,
+    "max_drawdown": -0.4185,
+    "sharpe": 0.067,
+    "win_rate": 0.48,
+    "round_trips": 100
+  },
+  "样本外2024-2026": {
+    "total_return": 1.2037,
+    "annual_return": 0.3191,
+    "max_drawdown": -0.3034,
+    "sharpe": 1.021,
+    "win_rate": 0.5208,
+    "round_trips": 96
+  },
+  "年度收益": {
+    "2021": 0.1238,
+    "2022": -0.2675,
+    "2023": 0.2013,
+    "2024": 0.3528,
+    "2025": 0.354,
+    "2026": 0.2239
+  },
+  "剔除最佳年": {
+    "剔除2025年": 0.6911,
+    "剔除2024年": 0.6362
+  },
+  "成本敏感性": {
+    "单边滑点0.05%": {
+      "total_return": 1.2127,
+      "max_drawdown": -0.4185,
+      "round_trips": 196
+    },
+    "单边滑点0.10%": {
+      "total_return": 1.0893,
+      "max_drawdown": -0.4219,
+      "round_trips": 196
+    },
+    "单边滑点0.20%": {
+      "total_return": 0.8673,
+      "max_drawdown": -0.4285,
+      "round_trips": 196
+    },
+    "单边滑点0.30%": {
+      "total_return": 0.6641,
+      "max_drawdown": -0.4356,
+      "round_trips": 196
+    }
+  },
+  "meta": {
+    "schema_version": "1.0",
+    "script": "screened_etf_robustness_report",
+    "generated_at": "2026-12-24 21:41:46",
+    "capital": 100000.0,
+    "warmup_start": "2020-01-01",
+    "eval_start": "2021-01-04",
+    "end": "2026-12-24",
+    "cost_model": {
+      "commission_rate": 0.00025,
+      "min_commission": 5.0,
+      "slippage_rate_per_side": 0.0005,
+      "stamp_duty_sell_stock": 0.001,
+      "stamp_duty_etf": 0.0
+    },
+    "lot": 100,
+    "rebalance_threshold": 0.03,
+    "execution": "T日收盘信号 / T+1开盘成交 / 无未来函数 / 仅ffill不bfill",
+    "clean_rules": {
+      "adj": "qfq_only",
+      "history_basis": "full_history_before_slice",
+      "etf_max_jump": 0.3,
+      "etf_max_cum": 10.0,
+      "etf_min_first_px": 0.1,
+      "etf_min_days": 250,
+      "stock_max_jump": 0.3,
+      "stock_max_cum": 20.0,
+      "stock_min_first_px": 1.0,
+      "stock_min_days": 800,
+      "volume_unit": "shares_or_units_not_lots",
+      "volume_lot_batch_cutoff": "2019-12-31",
+      "forward_fill_only": true
+    },
+    "random_seed": 42,
+    "numpy_seed": 20261224,
+    "data_fingerprint": "f5f3f10f6d03c156"
+  }
+}
