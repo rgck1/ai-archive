@@ -53,6 +53,7 @@ class DataAssetInventory:
                 'full_path': str(file_path),
                 'size_bytes': file_size,
                 'size_mb': round(file_size / (1024 * 1024), 2),
+                'size_bytes': file_size,
                 'size_gb': round(file_size / (1024 * 1024 * 1024), 2),
                 'created_time': datetime.fromtimestamp(stat.st_ctime).isoformat(),
                 'modified_time': datetime.fromtimestamp(stat.st_mtime).isoformat(),
@@ -186,7 +187,7 @@ class DataAssetInventory:
                     'path': str(dir_path),
                     'file_count': len(file_infos),
                     'total_size_mb': sum(f['size_mb'] for f in file_infos),
-                    'total_size_gb': sum(f['size_gb'] for f in file_infos),
+                    'total_size_gb': round(sum(f['size_bytes'] for f in file_infos) / (1024 ** 3), 2),
                     'files': file_infos
                 }
         
@@ -239,7 +240,7 @@ class DataAssetInventory:
         inventory_data['summary'] = {
             'total_files': len(all_files),
             'total_size_mb': sum(f['size_mb'] for f in all_files),
-            'total_size_gb': sum(f['size_gb'] for f in all_files),
+            'total_size_gb': round(sum(f['size_bytes'] for f in all_files) / (1024 ** 3), 2),
             'directory_count': len(inventory_data['data_directories']),
             'file_types_count': len(inventory_data['files_by_type']),
             'duplicate_files_count': len(inventory_data['duplicate_files']),
