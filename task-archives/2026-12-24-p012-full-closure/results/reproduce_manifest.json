@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": "1.0",
     "script": "reproduce_all.py",
-    "generated_at": "2026-12-25 08:55:26",
+    "generated_at": "2026-12-25 11:59:03",
     "capital": 100000.0,
     "warmup_start": "2020-01-01",
     "eval_start": "2021-01-04",
@@ -37,59 +37,87 @@
     "data_fingerprint": "f5f3f10f6d03c156",
     "full": false
   },
-  "started_at": "2026-12-25 08:55:27",
+  "started_at": "2026-12-25 11:59:04",
   "runs": [
     {
       "script": "test_p0_fixes.py",
       "exit_code": 0,
-      "seconds": 1.87,
+      "seconds": 1.77,
       "stdout_tail": "st=False list_days=None -> 0.3 (期望 0.3)\n[P0-2a] 600000 etf=False st=True list_days=3 -> None (期望 None)\n[P0-2a] 600000 etf=False st=False list_days=5 -> None (期望 None)\n[P0-2a] 600000 etf=False st=False list_days=6 -> 0.1 (期望 0.1)\n[P0-2b] ST主板 open=10.45 BUY -> 允许=True (期望 True)\n[P0-2b] ST主板 open=10.52 BUY -> 允许=False (期望 False)\n[P0-2b] ST主板 open=9.55 SELL -> 允许=True (期望 True)\n[P0-2b] ST主板 open=9.48 SELL -> 允许=False (期望 False)\n[P0-2c] 新股第3日 open=10.90 BUY -> 允许=True (期望 True)\n\nP0_FIX_TEST: ALL_OK\n",
       "stderr_tail": ""
     },
     {
       "script": "unified_benchmark.py",
       "exit_code": 0,
-      "seconds": 3.9,
+      "seconds": 4.0,
       "stdout_tail": "[数据清洗] 剔除异常标的: {'513100': 'qfq失真(最大日跳80.5%)', '513500': 'qfq失真(最大日跳49.2%)', '512660': 'qfq失真(最大日跳44.6%)', '516160': 'qfq失真(最大日跳221.3%)'}\nB0_ETF动量25日月频Top1: 收益=262.52% 年化=25.12% 回撤=-40.92% 胜率=0.58 回合=50\nB1_沪深300ETF持有: 收益=-17.05% 年化=-3.20% 回撤=-44.58% 回合=0\n",
       "stderr_tail": ""
     },
     {
       "script": "unified_11_strategies.py",
       "exit_code": 0,
-      "seconds": 22.29,
+      "seconds": 23.26,
       "stdout_tail": "      收益=   20.84% 年化=   3.35% 回撤= -11.95% 回合=  18\nETF动量Top1_25日月频                      收益=  262.52% 年化=  25.12% 回撤= -40.92% 回合=  50\nETF动量Top1_25日周频                      收益=   25.94% 年化=   4.10% 回撤= -37.53% 回合= 132\nETF加权动量Top1_25日周频                    收益=  -36.44% 年化=  -7.58% 回撤= -48.06% 回合= 219\nETF双动量Top1_25日止损8%                   收益=  -78.63% 年化= -23.55% 回撤= -79.79% 回合= 565\nETF短期反转Top3_20日月频                    收益=   14.83% 年化=   2.44% 回撤= -33.61% 回合= 151\n已写入 results/unified_11_strategies.json\n",
       "stderr_tail": ""
     },
     {
       "script": "risk_and_target_analysis.py",
       "exit_code": 0,
-      "seconds": 22.76,
+      "seconds": 23.3,
       "stdout_tail": "撤=-0.1905 风险事件=0\nB0_ETF动量25日月频Top1          base             收益= 262.52% 回撤= -40.92% 翻倍前回撤=-0.2602 风险事件=0\nB0_ETF动量25日月频Top1          strict           收益= 261.35% 回撤= -27.52% 翻倍前回撤=-0.264 风险事件=0\nB0_ETF动量25日月频Top1          strict_guard     收益= 261.35% 回撤= -27.52% 翻倍前回撤=-0.264 风险事件=0\nB0_ETF动量25日月频Top1          strict_slip010   收益= 244.74% 回撤= -27.74% 翻倍前回撤=-0.2677 风险事件=0\nB0_ETF动量25日月频Top1          strict_slip020   收益= 214.02% 回撤= -28.19% 翻倍前回撤=-0.2752 风险事件=0\n已写入 results/risk_and_target_report.json\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "walk_forward_bootstrap.py",
+      "exit_code": 0,
+      "seconds": 58.93,
+      "stdout_tail": "': 'qfq失真(最大日跳80.5%)', '513500': 'qfq失真(最大日跳49.2%)', '512660': 'qfq失真(最大日跳44.6%)', '516160': 'qfq失真(最大日跳221.3%)'}\n候选策略 12 套，评估区间 2021-01-04 ~ 2026-12-24 (1449 交易日)\nWF[sharpe] 覆盖 ['2023-01-03', '2026-12-24'] 收益=110.78% 回撤=-40.91% 回合=65\nWF[calmar] 覆盖 ['2023-01-03', '2026-12-24'] 收益=110.78% 回撤=-40.91% 回合=65\nBootstrap C_推荐组合_strict: block20 1y P50=1.114 P95=1.469 p_double=0.0010\nBootstrap B0_动量Top1_strict: block20 1y P50=1.246 P95=1.926 p_double=0.0330\n已写入 results/walk_forward_bootstrap_report.json\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "vol_target.py",
+      "exit_code": 0,
+      "seconds": 33.38,
+      "stdout_tail": "  收益=  99.88% 回撤= -16.59% Calmar= 0.77 仓位=0.777 回合=589\nB0_动量Top1    base             收益= 261.35% 回撤= -27.52% Calmar= 0.91 仓位=0.884 回合=47\nB0_动量Top1    vol20            收益= 241.37% 回撤= -29.62% Calmar= 0.80 仓位=0.790 回合=46\nB0_动量Top1    vol15            收益= 157.21% 回撤= -26.09% Calmar= 0.69 仓位=0.653 回合=47\nB0_动量Top1    vol20_ddbudget   收益= 215.48% 回撤= -24.85% Calmar= 0.89 仓位=0.710 回合=46\nB0_动量Top1    vol15_ddbudget   收益= 144.84% 回撤= -22.39% Calmar= 0.75 仓位=0.587 回合=47\n已写入 results/vol_target_report.json\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "portfolio_weighting.py",
+      "exit_code": 0,
+      "seconds": 39.61,
+      "stdout_tail": "%\n子策略 唐奇安20日突破                 收益=  -3.59% 回撤= -18.91%\n子策略 ETF短期反转Top3_20日月频        收益=  12.36% 回撤= -28.16%\n子策略 沪深300静态网格5%              收益=  20.84% 回撤= -11.95%\n组合 fixed_5050       收益=  82.64% 回撤= -26.86% Calmar= 0.41 仓位=0.944 回合=649\n组合 equal            收益=   9.61% 回撤= -17.65% Calmar= 0.09 仓位=0.697 回合=1409\n组合 risk_parity      收益=   0.28% 回撤= -21.74% Calmar= 0.00 仓位=0.616 回合=1121\n组合 cscv_stability   收益=  21.80% 回撤= -21.51% Calmar= 0.16 仓位=0.655 回合=1244\n已写入 results/portfolio_weighting_report.json\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "execution_sensitivity.py",
+      "exit_code": 0,
+      "seconds": 34.57,
+      "stdout_tail": "合=  42\nB0_动量Top1  liq_0p1pct       收益= 304.45% 回撤= -21.59% 回合=  37\nB0_动量Top1  signal_lag1d     收益= 168.65% 回撤= -40.97% 回合=  49\nB0_动量Top1  exec_ohlc4       收益= 236.60% 回撤= -28.81% 回合=  47\nB0_动量Top1  stress_liq_slip  收益= 226.08% 回撤= -28.19% 回合=  42\n已写入 results/execution_sensitivity_report.json 与 results/target_ladder.json\n  L0 合规底线         -> 达标\n  L1 生存线          -> C严格未达标；叠加波动率目标+回撤预算后达标\n  L2 收益稳健线        -> 达标\n  L3 超额线          -> 达标\n  L4 执行线          -> 待实盘验证\n  L5 翻倍目标（原目标）    -> 未达标，不建议作为计划目标\n",
       "stderr_tail": ""
     },
     {
       "script": "bias_analysis.py",
       "exit_code": 0,
-      "seconds": 54.37,
+      "seconds": 54.44,
       "stdout_tail": "[screened] 策略=46 月份=71 PBO(top1)=0.3636 样本内外排名相关=0.1929\n[stock_aggressive] 策略=18 月份=71 PBO(top1)=0.0249 样本内外排名相关=0.5294\n[aggressive] 策略=9 月份=95 PBO(top1)=0.0519 样本内外排名相关=0.9167\n已写入 results/bias_analysis_report.json\n",
       "stderr_tail": ""
     },
     {
       "script": "survivorship_stress.py",
       "exit_code": 0,
-      "seconds": 44.96,
+      "seconds": 46.39,
       "stdout_tail": "stress p=2%: 中位收益=1100.04% P5=638.60% 中位回撤=-53.66% 亏损概率=0.0%\nstress p=5%: 中位收益=870.81% P5=76.97% 中位回撤=-86.44% 亏损概率=5.0%\nstress p=10%: 中位收益=488.79% P5=-50.76% 中位回撤=-100.00% 亏损概率=10.0%\n已写入 results/survivorship_stress_report.json\n",
       "stderr_tail": ""
     },
     {
       "script": "metadata_and_reproduce.py",
       "exit_code": 0,
-      "seconds": 10.56,
-      "stdout_tail": "元数据审计完成: 16 个文件, 补齐 0 个\n",
+      "seconds": 14.32,
+      "stdout_tail": "元数据审计完成: 21 个文件, 补齐 1 个\n",
       "stderr_tail": ""
     }
   ],
-  "finished_at": "2026-12-25 08:58:07",
+  "finished_at": "2026-12-25 12:04:38",
   "all_ok": true,
   "data_fingerprint_end": "f5f3f10f6d03c156"
 }
