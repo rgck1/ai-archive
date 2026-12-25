@@ -17,25 +17,8 @@
       "had_meta": true
     },
     "finalization_report.json": {
-      "status": "patched",
-      "had_meta": false,
-      "added": [
-        "capital",
-        "clean_rules",
-        "cost_model",
-        "data_fingerprint",
-        "end",
-        "eval_start",
-        "execution",
-        "generated_at",
-        "lot",
-        "numpy_seed",
-        "random_seed",
-        "rebalance_threshold",
-        "schema_version",
-        "script",
-        "warmup_start"
-      ]
+      "status": "already_complete",
+      "had_meta": true
     },
     "risk_and_target_report.json": {
       "status": "already_complete",
