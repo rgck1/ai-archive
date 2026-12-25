@@ -317,5 +317,28 @@ echarts.init(document.getElementById('chart_yearly')).setOption(optY);
 
 
 
+
+<section id="p1p2-extension" style="margin:28px 0;padding:18px 22px;border:1px solid #d0d7de;border-radius:8px;background:#fafbfc;color:#24292f">
+<h2>附：新 P1/P2 改进与 PIT 评估（2026-12-25）</h2>
+<p>本附录为 P0 四项修订之后的新增评估，全部沿用 <code>retail_bt/config.py</code> 统一口径与严格撮合（零前视）。</p>
+
+<h3>1. Walk-forward 滚动前进验证 + 区块自助法</h3>
+<p>2 年训练 / 1 年测试，从 12 套候选中每年初仅用历史已实现夏普或 Calmar 选策略，覆盖 2023-01-03 ~ 2026-12-24。两准则选择结果一致，样本外 <b>110.78% / 回撤 -40.91%</b>；同期固定 B0 动量 <b>145.17% / -40.91%</b>、固定 C 组合 68.73% / -26.66%、等权集成 4.77%。结论：滚动选策略未跑赢后期最强单一策略，仅避免了等权集成式稀释，不能当作收益增强器。</p>
+<p>区块自助法（block=20 交易日、2000 次重采样）回答「10 万元 1 年后的财富分布」：C 组合 P5/P50/P95 = 0.867/1.114/1.469（约 86650 / 111420 / 146900 元），1 年翻倍概率 <b>0.10%</b>；B0 动量 P5/P50/P95 = 0.865/1.246/1.926，1 年翻倍概率 <b>3.30%</b>。</p>
+
+<h3>2. 波动率目标 / 动态仓位（不加杠杆）</h3>
+<p>用 T 日及前 59 日已实现波动率将仓位缩放到年化 15%/20% 目标，并叠加「回撤≤-15% 减半、≤-25% 清仓」预算：C 组合 base 82.64% / -26.86% → <b>vol15+回撤预算 99.88% / -16.59%</b>（Calmar 0.77，平均仓位 0.777）；B0 base 261.35% / -27.52% → <b>vol20+回撤预算 215.48% / -24.85%</b>。主要作用是压回撤，而非提高收益上限。</p>
+
+<h3>3. 组合层稳健加权（6 套子策略，季度调仓）</h3>
+<p>固定 50/50 <b>82.64% / -26.86%</b>；等权 9.61% / -17.65%；风险平价 0.28% / -21.74%；CSCV 稳定性加权 21.80% / -21.51%。候选池中有 4 套子策略本身亏损或微利，动态加权把资金分给弱策略，反而稀释 alpha。</p>
+
+<h3>4. 执行细则敏感性与目标阶梯化</h3>
+<p>参与率上限 1% → 0.3% → 0.1%：C 组合 82.64% → 80.26% → 79.84%；信号滞后 1 日 C 降至 72.36%、B0 由 261.35% 降至 168.65%，执行时效比参与率更敏感。OHLC4 均价成交仅作乐观上界，非可执行口径。</p>
+<table style="border-collapse:collapse;width:100%;font-size:13px"><thead><tr><th style="border:1px solid #d0d7de;padding:6px">级别</th><th style="border:1px solid #d0d7de;padding:6px">门槛</th><th style="border:1px solid #d0d7de;padding:6px">可检验标准</th><th style="border:1px solid #d0d7de;padding:6px">当前判定</th></tr></thead><tbody><tr><td>L0</td><td>合规底线</td><td>无未来函数、无杠杆、成本/整手/涨跌停/停牌约束齐备</td><td>达标</td></tr><tr><td>L1</td><td>生存线</td><td>最大回撤 ≤ 20%</td><td>C严格未达标；叠加波动率目标+回撤预算后达标</td></tr><tr><td>L2</td><td>收益稳健线</td><td>滚动1年收益 P5 ≥ -10%、P50 ≥ 8%、P95 ≥ 30%</td><td>达标</td></tr><tr><td>L3</td><td>超额线</td><td>12个月滚动超额(相对沪深300) P50 ≥ 8%</td><td>达标</td></tr><tr><td>L4</td><td>执行线</td><td>真实成交滑点/执行偏差 < 0.3%</td><td>待实盘验证</td></tr><tr><td>L5</td><td>翻倍目标（原目标）</td><td>12个月翻倍概率 ≥ 20%</td><td>未达标，不建议作为计划目标</td></tr></tbody></table>
+
+<h3>5. PIT 历史股票池单独评估（未接入）</h3>
+<p>Baostock 本地实测可拿到沪深逐日 <code>isST</code>、<code>tradestatus</code>、<code>ipoDate</code>、<code>outDate</code> 与退市股历史日线；2021 年以来退市 217 只（其中主板 177 只）与本地 3193 只主板股池重叠 <b>0 只</b>，证实个股池存在完整幸存者偏差。零预算路线可行但需独立工程（回拉退市股历史 qfq + 逐日状态面板 + 固定 ST 实施日/摘牌日口径），本轮未接入；ETF 策略不受影响。详见 <code>PIT历史股票池可行性评估.md</code>。</p>
+</section>
+
 </body>
 </html>
