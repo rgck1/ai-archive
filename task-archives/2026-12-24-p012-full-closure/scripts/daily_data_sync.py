@@ -21,6 +21,8 @@ from dataclasses import dataclass
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import re
 import argparse
+import sys
+import subprocess
 
 SINA_HEADERS = {
     'Referer': 'https://finance.sina.com.cn',
@@ -756,10 +758,53 @@ class DailyDataSync:
             self.logger.error(f"获取同步状态失败: {e}")
             return {'error': str(e)}
     
-    def run_sync_job(self, force: bool = False):
-        """运行同步任务"""
+    def _run_incremental_merge(self, lookback_days: int = 5) -> Dict:
+        """P0-3：同步成功后自动串联 qfq 增量合并到回测历史库。
+
+        异常或异常计数不阻断主同步，但写入 scheduled_task_alerts.log 便于监控。
+        """
+        merger = Path(self.project_root) / 'daily_incremental_merger.py'
+        if not merger.exists():
+            msg = '增量合并器缺失，跳过回测库合并'
+            self.logger.error(msg)
+            return {'ok': False, 'error': msg}
+        today = datetime.now().date()
+        beg = (today - timedelta(days=lookback_days)).strftime('%Y-%m-%d')
+        end = today.strftime('%Y-%m-%d')
+        cmd = [sys.executable, str(merger), '--beg', beg, '--end', end,
+               '--workers', '8', '--only-stale']
         try:
-            self.logger.info(f"开始执行每日同步任务(force={force})")
+            p = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8',
+                               errors='replace', timeout=1800)
+            report_path = Path(self.project_root) / 'logs' / 'data' / 'incremental_merge_report.json'
+            rep = json.loads(report_path.read_text(encoding='utf-8')) if report_path.exists() else {}
+            counts = rep.get('counts', {})
+            alerts = []
+            if p.returncode != 0:
+                alerts.append(f'merger_exit={p.returncode}')
+            for key in ('price_jump_rejected', 'overlap_mismatch_rejected',
+                        'full_refresh', 'exception', 'read_error'):
+                if counts.get(key, 0) > 0:
+                    alerts.append(f'{key}={counts[key]}')
+            if alerts:
+                self.logger.warning('回测库增量合并告警: ' + ', '.join(alerts))
+                alert_path = Path(self.project_root) / 'logs' / 'data' / 'scheduled_task_alerts.log'
+                alert_path.parent.mkdir(parents=True, exist_ok=True)
+                with alert_path.open('a', encoding='utf-8') as f:
+                    f.write(f"{datetime.now():%Y-%m-%d %H:%M:%S} - {', '.join(alerts)}\n")
+            else:
+                self.logger.info(f'回测库增量合并完成: {counts}')
+            return {'ok': p.returncode == 0 and not alerts, 'beg': beg, 'end': end,
+                    'counts': counts, 'alerts': alerts, 'returncode': p.returncode}
+        except Exception as e:
+            msg = f'回测库增量合并执行异常: {type(e).__name__}: {e}'
+            self.logger.error(msg)
+            return {'ok': False, 'error': msg}
+
+    def run_sync_job(self, force: bool = False, do_merge: bool = True):
+        """运行同步任务（P0-3：成功后自动串联 qfq 增量合并）"""
+        try:
+            self.logger.info(f"开始执行每日同步任务(force={force}, merge={do_merge})")
 
             # 同步所有数据源
             sync_report = self.sync_all_sources(force=force)
@@ -770,10 +815,13 @@ class DailyDataSync:
 
             if failed_sources:
                 self.logger.warning(f"发现 {len(failed_sources)} 个数据源同步失败")
-            
+
+            if do_merge:
+                sync_report['incremental_merge'] = self._run_incremental_merge()
+
             self.logger.info("每日同步任务完成")
             return sync_report
-            
+
         except Exception as e:
             self.logger.error(f"同步任务执行失败: {e}")
             return {'error': str(e)}
@@ -815,6 +863,7 @@ def main():
     ap.add_argument('--force', action='store_true', help='忽略当日去重标记，强制重新同步')
     ap.add_argument('--status', action='store_true', help='仅打印同步状态')
     ap.add_argument('--schedule', action='store_true', help='常驻调度模式(需schedule包)')
+    ap.add_argument('--no-merge', action='store_true', help='跳过同步后的回测历史库增量合并(P0-3)')
     args = ap.parse_args()
 
     project_root = "D:/新建文件夹/2026-12-18-21-58-36"
@@ -827,12 +876,16 @@ def main():
             sync_manager.run_scheduler()
         else:
             print("开始执行数据同步...")
-            result = sync_manager.run_sync_job(force=args.force)
+            result = sync_manager.run_sync_job(force=args.force, do_merge=not args.no_merge)
             print(f"同步完成: {result['successful_count']}成功 / "
                   f"{result['failed_count']}失败 / {result['skipped_count']}跳过")
             for r in result['results']:
                 print(f"  - {r.get('source_name', r.get('error'))}: "
                       f"{r.get('record_count', r.get('error', ''))}")
+            if 'incremental_merge' in result:
+                im = result['incremental_merge']
+                print(f"  - 回测库增量合并: ok={im.get('ok')}, counts={im.get('counts')}, "
+                      f"alerts={im.get('alerts')}")
     except KeyboardInterrupt:
         print("用户中断同步任务")
     except Exception as e:
