@@ -75,7 +75,8 @@ class Backtester:
                  suspension_reject_days: int = 5, risk_guard: Optional[RiskGuard] = None,
                  current_st_codes: Optional[set] = None,
                  listing_dates: Optional[Dict[str, str]] = None,
-                 new_stock_no_limit_days: int = 5):
+                 new_stock_no_limit_days: int = 5,
+                 exec_price_mode: str = "open"):
         self.panel = panel  # {code: DataFrame(index=date, columns=open/high/low/close/volume)}
         self.capital = float(capital)
         self.cost = cost or CostModel()
@@ -89,6 +90,8 @@ class Backtester:
         self.current_st_codes = set(current_st_codes or ())
         self.listing_dates = dict(listing_dates or {})
         self.new_stock_no_limit_days = new_stock_no_limit_days
+        # 成交价模式：open=可执行口径；ohlc4=日内均价近似，仅作敏感性上界参考
+        self.exec_price_mode = exec_price_mode
         all_dates = sorted(set().union(*[set(df.index.strftime("%Y-%m-%d")) for df in panel.values()]))
         self.calendar = [str(d) for d in (calendar or all_dates)]
         self._cal_pos = {d: i for i, d in enumerate(self.calendar)}
@@ -112,6 +115,15 @@ class Backtester:
                 daily_amt = pd.to_numeric(vol_col, errors="coerce") * pd.to_numeric(tmp["close"], errors="coerce")
             self._avg_amount[code] = daily_amt.rolling(20, min_periods=5).mean()
             self.prices[code] = tmp.ffill()
+
+    def _exec_px(self, code: str, date: str) -> float:
+        df = self.prices[code]
+        if date not in df.index:
+            return np.nan
+        if self.exec_price_mode == "ohlc4":
+            cols = [c for c in ("open", "high", "low", "close") if c in df.columns]
+            return float(df.loc[date, cols].mean())
+        return float(df.loc[date, "open"])
 
     def _list_days(self, code: str, t: str) -> Optional[int]:
         """估计截至 t 日的已上市交易日数（P0-2，仅用 T 日可见信息）。"""
@@ -261,7 +273,10 @@ class Backtester:
                     prev_c = self.prices[code].loc[t, "close"] if t in self.prices[code].index else np.nan
                     if np.isfinite(prev_c) and op >= prev_c * 1.095:
                         continue
-                shares = int(order_amt / (op * self.lot)) * self.lot
+                px = self._exec_px(code, nxt)
+                if not np.isfinite(px) or px <= 0:
+                    continue
+                shares = int(order_amt / (px * self.lot)) * self.lot
                 if shares > 0:
                     desired[code] = shares
 
@@ -273,8 +288,11 @@ class Backtester:
                     op = self.prices[code].loc[nxt, "open"] if nxt in self.prices[code].index else np.nan
                     if not np.isfinite(op):
                         continue
+                    px = self._exec_px(code, nxt)
+                    if not np.isfinite(px) or px <= 0:
+                        continue
                     sell_sh = sh_old - sh_new
-                    amount = sell_sh * op
+                    amount = sell_sh * px
                     if not self._can_trade(code, t, nxt, "SELL", amount):
                         continue
                     if not self.strict_matching and not self.is_etf and t in self.prices[code].index:
@@ -289,20 +307,22 @@ class Backtester:
                         del pos[code]
                     # 平均成本用简化方式：记录该笔卖出实现的近似盈亏（按持仓加权成本）
                     trades.append({"date": nxt, "code": code, "side": "SELL", "shares": sell_sh,
-                                   "price": op, "amount": amount, "fee": fee})
+                                   "price": px, "amount": amount, "fee": fee})
 
             # 再买入加仓/新开仓，等权按可用现金分配
             buy_list = [(c, s - pos.get(c, 0)) for c, s in desired.items() if s > pos.get(c, 0)]
             if buy_list:
                 # 按目标金额比例分配现金，避免超支
-                need = sum(sh * self.prices[c].loc[nxt, "open"] for c, sh in buy_list)
+                need = sum(sh * self._exec_px(c, nxt) for c, sh in buy_list)
                 scale = min(1.0, cash * 0.995 / need) if need > 0 else 0
                 for code, sh in buy_list:
-                    op = self.prices[code].loc[nxt, "open"]
+                    px = self._exec_px(code, nxt)
+                    if not np.isfinite(px) or px <= 0:
+                        continue
                     sh = int(sh * scale / self.lot) * self.lot
                     if sh <= 0:
                         continue
-                    amount = sh * op
+                    amount = sh * px
                     if not self._can_trade(code, t, nxt, "BUY", amount):
                         continue
                     fee = self.cost.buy_cost(amount, is_etf=self.is_etf)
@@ -311,7 +331,7 @@ class Backtester:
                     cash -= amount + fee
                     pos[code] = pos.get(code, 0) + sh
                     trades.append({"date": nxt, "code": code, "side": "BUY", "shares": sh,
-                                   "price": op, "amount": amount, "fee": fee})
+                                   "price": px, "amount": amount, "fee": fee})
 
         # 最后一天收盘权益
         last = cal[-1]
