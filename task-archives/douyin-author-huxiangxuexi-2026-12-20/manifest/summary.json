@@ -1,0 +1,1201 @@
+{
+  "generated_at": "2026-12-20 00:33:25",
+  "outdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi",
+  "python": "D:\\Software\\venvs\\video-parser\\Scripts\\python.exe",
+  "manifest_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\manifest.json",
+  "items": [
+    {
+      "index": 1,
+      "input": "https://www.douyin.com/note/7714548674667842675",
+      "final_url": "https://www.douyin.com/note/7714548674667842675",
+      "type": "note",
+      "id": "7714548674667842675",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\01_7714548674667842675",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\01_7714548674667842675\\batch_fetch.log",
+      "ok": true,
+      "runner": "note_ocr.py",
+      "summary": {
+        "ok": true,
+        "note_id": "7714548674667842675",
+        "title": "布鲁斯的阿姆仕参数等计算方法。布鲁斯自己都说公开视频没有把所有技术都展示，只能当参考。#复盘#大盘趋势 #交易员 #大盘分析",
+        "author": "互相学习岂不快哉",
+        "images_found": 2,
+        "images_saved": 2,
+        "ocr_text_md": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\01_7714548674667842675\\ocr_text.md",
+        "text_chars": 1787
+      },
+      "error": null,
+      "manifest_key": "7714548674667842675",
+      "skipped": false
+    },
+    {
+      "index": 2,
+      "input": "https://www.douyin.com/video/7718662271497116506",
+      "final_url": "https://www.douyin.com/video/7718662271497116506",
+      "type": "video",
+      "id": "7718662271497116506",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\02_7718662271497116506",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\02_7718662271497116506\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7718662271497116506",
+        "title": "20261213周报 #纳斯达克指数 #每日资讯简报 #纳斯达克指数 #每日股市数据 #投资收益日历",
+        "author": "互相学习岂不快哉",
+        "publish_time": "2026-12-13 13:51:45",
+        "duration_sec": 45,
+        "tags": [
+          "纳斯达克指数",
+          "每日资讯简报",
+          "纳斯达克指数",
+          "投资收益日历",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 15,
+          "comment_count": 0,
+          "share_count": 1,
+          "collect_count": 3,
+          "like_count_text": "15"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\02_7718662271497116506\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\02_7718662271497116506\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\02_7718662271497116506\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\02_7718662271497116506\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\02_7718662271497116506\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\02_7718662271497116506\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7718662271497116506",
+      "skipped": false
+    },
+    {
+      "index": 3,
+      "input": "https://www.douyin.com/video/7718258071173060582",
+      "final_url": "https://www.douyin.com/video/7718258071173060582",
+      "type": "video",
+      "id": "7718258071173060582",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\03_7718258071173060582",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\03_7718258071173060582\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7718258071173060582",
+        "title": "20261212周度复盘ETF #股票走势分析图📈 #股票复盘日记 #股市走势分析 #场内etf #正确的看待市场波动",
+        "author": "互相学习岂不快哉",
+        "publish_time": "2026-12-12 11:43:15",
+        "duration_sec": 21,
+        "tags": [
+          "股票走势分析图📈",
+          "股票复盘日记",
+          "场内etf",
+          "正确的看待市场波动",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 21,
+          "comment_count": 0,
+          "share_count": 4,
+          "collect_count": 3,
+          "like_count_text": "21"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\03_7718258071173060582\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\03_7718258071173060582\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\03_7718258071173060582\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\03_7718258071173060582\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\03_7718258071173060582\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\03_7718258071173060582\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7718258071173060582",
+      "skipped": false
+    },
+    {
+      "index": 4,
+      "input": "https://www.douyin.com/note/7717987435364374771",
+      "final_url": "https://www.douyin.com/note/7717987435364374771",
+      "type": "note",
+      "id": "7717987435364374771",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\04_7717987435364374771",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\04_7717987435364374771\\batch_fetch.log",
+      "ok": true,
+      "runner": "note_ocr.py",
+      "summary": {
+        "ok": true,
+        "note_id": "7717987435364374771",
+        "title": "今日阿姆仕宽广度。#股民日常记录 #每日市场分析 #正确的看待市场波动 #交易认知破局 #美股科技大涨",
+        "author": "互相学习岂不快哉",
+        "images_found": 1,
+        "images_saved": 1,
+        "ocr_text_md": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\04_7717987435364374771\\ocr_text.md",
+        "text_chars": 893
+      },
+      "error": null,
+      "manifest_key": "7717987435364374771",
+      "skipped": false
+    },
+    {
+      "index": 5,
+      "input": "https://www.douyin.com/video/7717982721994351770",
+      "final_url": "https://www.douyin.com/video/7717982721994351770",
+      "type": "video",
+      "id": "7717982721994351770",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\05_7717982721994351770",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\05_7717982721994351770\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7717982721994351770",
+        "title": "20261211盘后复盘 #股市复盘 #股市走势分析 #每日股市数据 #股票复盘日记 #今日股市复盘",
+        "author": "互相学习岂不快哉",
+        "publish_time": "2026-12-11 17:54:45",
+        "duration_sec": 24,
+        "tags": [
+          "股票复盘日记",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 15,
+          "comment_count": 0,
+          "share_count": 3,
+          "collect_count": 1,
+          "like_count_text": "15"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\05_7717982721994351770\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\05_7717982721994351770\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\05_7717982721994351770\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\05_7717982721994351770\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\05_7717982721994351770\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\05_7717982721994351770\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7717982721994351770",
+      "skipped": false
+    },
+    {
+      "index": 6,
+      "input": "https://www.douyin.com/video/7717830329956612314",
+      "final_url": "https://www.douyin.com/video/7717830329956612314",
+      "type": "video",
+      "id": "7717830329956612314",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\06_7717830329956612314",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\06_7717830329956612314\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7717830329956612314",
+        "title": "20261211早盘速览 #股民日常分享 #财经热点追踪 #每日股市数据 #股市复盘 #股市热点追踪",
+        "author": "互相学习岂不快哉",
+        "publish_time": "2026-12-11 08:03:23",
+        "duration_sec": 30,
+        "tags": [
+          "股民日常分享",
+          "财经热点追踪",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 10,
+          "comment_count": 0,
+          "share_count": 2,
+          "collect_count": 3,
+          "like_count_text": "10"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\06_7717830329956612314\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\06_7717830329956612314\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\06_7717830329956612314\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\06_7717830329956612314\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\06_7717830329956612314\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\06_7717830329956612314\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7717830329956612314",
+      "skipped": false
+    },
+    {
+      "index": 7,
+      "input": "https://www.douyin.com/note/7717678962676557747",
+      "final_url": "https://www.douyin.com/note/7717678962676557747",
+      "type": "note",
+      "id": "7717678962676557747",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\07_7717678962676557747",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\07_7717678962676557747\\batch_fetch.log",
+      "ok": true,
+      "runner": "note_ocr.py",
+      "summary": {
+        "ok": true,
+        "note_id": "7717678962676557747",
+        "title": "全能的野人今天的野哥。#个人炒股日记 #股民日常分享 #持仓盈亏复盘 #股票持仓记录 #交易认知破局",
+        "author": "互相学习岂不快哉",
+        "images_found": 1,
+        "images_saved": 1,
+        "ocr_text_md": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\07_7717678962676557747\\ocr_text.md",
+        "text_chars": 1428
+      },
+      "error": null,
+      "manifest_key": "7717678962676557747",
+      "skipped": false
+    },
+    {
+      "index": 8,
+      "input": "https://www.douyin.com/note/7717616624647342234",
+      "final_url": "https://www.douyin.com/note/7717616624647342234",
+      "type": "note",
+      "id": "7717616624647342234",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\08_7717616624647342234",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\08_7717616624647342234\\batch_fetch.log",
+      "ok": true,
+      "runner": "note_ocr.py",
+      "summary": {
+        "ok": true,
+        "note_id": "7717616624647342234",
+        "title": "今日布鲁斯的阿姆仕。#每日市场分析 #股民日常记录 #每日行情解读 #正确的看待市场波动 #股票行情分析",
+        "author": "互相学习岂不快哉",
+        "images_found": 1,
+        "images_saved": 1,
+        "ocr_text_md": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\08_7717616624647342234\\ocr_text.md",
+        "text_chars": 894
+      },
+      "error": null,
+      "manifest_key": "7717616624647342234",
+      "skipped": false
+    },
+    {
+      "index": 9,
+      "input": "https://www.douyin.com/video/7717610718521995878",
+      "final_url": "https://www.douyin.com/video/7717610718521995878",
+      "type": "video",
+      "id": "7717610718521995878",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\09_7717610718521995878",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\09_7717610718521995878\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7717610718521995878",
+        "title": "20261210盘后复盘 #财经热点速览 #股票复盘日记 #股市复盘 #股市走势分析 #财经热点速览",
+        "author": "互相学习岂不快哉",
+        "publish_time": "2026-12-10 17:51:11",
+        "duration_sec": 24,
+        "tags": [
+          "财经热点速览",
+          "股票复盘日记",
+          "财经热点速览",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 20,
+          "comment_count": 0,
+          "share_count": 2,
+          "collect_count": 5,
+          "like_count_text": "20"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\09_7717610718521995878\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\09_7717610718521995878\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\09_7717610718521995878\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\09_7717610718521995878\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\09_7717610718521995878\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\09_7717610718521995878\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7717610718521995878",
+      "skipped": false
+    },
+    {
+      "index": 10,
+      "input": "https://www.douyin.com/video/7717463624391282267",
+      "final_url": "https://www.douyin.com/video/7717463624391282267",
+      "type": "video",
+      "id": "7717463624391282267",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\10_7717463624391282267",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\10_7717463624391282267\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7717463624391282267",
+        "title": "20261210早盘速览 #炒股日常记录 #股市走势分析 #学习股票知识 #股市复盘 #股市行情复盘",
+        "author": "互相学习岂不快哉",
+        "publish_time": "2026-12-10 08:20:23",
+        "duration_sec": 27,
+        "tags": [
+          "学习股票知识",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 14,
+          "comment_count": 0,
+          "share_count": 3,
+          "collect_count": 1,
+          "like_count_text": "14"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\10_7717463624391282267\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\10_7717463624391282267\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\10_7717463624391282267\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\10_7717463624391282267\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\10_7717463624391282267\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\10_7717463624391282267\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7717463624391282267",
+      "skipped": false
+    },
+    {
+      "index": 11,
+      "input": "https://www.douyin.com/note/7717306399559159795",
+      "final_url": "https://www.douyin.com/note/7717306399559159795",
+      "type": "note",
+      "id": "7717306399559159795",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\11_7717306399559159795",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\11_7717306399559159795\\batch_fetch.log",
+      "ok": false,
+      "runner": "note_ocr.py",
+      "summary": null,
+      "error": "rc=1",
+      "manifest_key": "7717306399559159795",
+      "skipped": false
+    },
+    {
+      "index": 12,
+      "input": "https://www.douyin.com/note/7717278177203175411",
+      "final_url": "https://www.douyin.com/note/7717278177203175411",
+      "type": "note",
+      "id": "7717278177203175411",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\12_7717278177203175411",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\12_7717278177203175411\\batch_fetch.log",
+      "ok": false,
+      "runner": "note_ocr.py",
+      "summary": null,
+      "error": "rc=1",
+      "manifest_key": "7717278177203175411",
+      "skipped": false
+    },
+    {
+      "index": 13,
+      "input": "https://www.douyin.com/video/7717241844539133427",
+      "final_url": "https://www.douyin.com/video/7717241844539133427",
+      "type": "video",
+      "id": "7717241844539133427",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\13_7717241844539133427",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\13_7717241844539133427\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7717241844539133427",
+        "title": "20261209盘后复盘 #炒股日常分享 #股市复盘 #股票复盘日记 #半导体板块 #股市走势分析",
+        "author": "互相学习岂不快哉",
+        "publish_time": "2026-12-09 17:59:46",
+        "duration_sec": 24,
+        "tags": [
+          "股票复盘日记",
+          "半导体板块",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 18,
+          "comment_count": 1,
+          "share_count": 4,
+          "collect_count": 1,
+          "like_count_text": "18"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\13_7717241844539133427\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\13_7717241844539133427\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\13_7717241844539133427\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\13_7717241844539133427\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\13_7717241844539133427\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\13_7717241844539133427\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7717241844539133427",
+      "skipped": false
+    },
+    {
+      "index": 14,
+      "input": "https://www.douyin.com/video/7717091107415295475",
+      "final_url": "https://www.douyin.com/video/7717091107415295475",
+      "type": "video",
+      "id": "7717091107415295475",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\14_7717091107415295475",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\14_7717091107415295475\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7717091107415295475",
+        "title": "20261209早盘速览 #股民日常记录 #股市复盘 #每日股市数据 #股市行情复盘 #股市走势分析",
+        "author": "互相学习岂不快哉",
+        "publish_time": "2026-12-09 08:14:50",
+        "duration_sec": 24,
+        "tags": [
+          "股民日常记录",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 21,
+          "comment_count": 1,
+          "share_count": 3,
+          "collect_count": 2,
+          "like_count_text": "21"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\14_7717091107415295475\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\14_7717091107415295475\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\14_7717091107415295475\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\14_7717091107415295475\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\14_7717091107415295475\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\14_7717091107415295475\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7717091107415295475",
+      "skipped": false
+    },
+    {
+      "index": 15,
+      "input": "https://www.douyin.com/note/7716937993554259698",
+      "final_url": "https://www.douyin.com/note/7716937993554259698",
+      "type": "note",
+      "id": "7716937993554259698",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\15_7716937993554259698",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\15_7716937993554259698\\batch_fetch.log",
+      "ok": false,
+      "runner": "note_ocr.py",
+      "summary": null,
+      "error": "rc=1",
+      "manifest_key": "7716937993554259698",
+      "skipped": false
+    },
+    {
+      "index": 16,
+      "input": "https://www.douyin.com/note/7716873656949882826",
+      "final_url": "https://www.douyin.com/note/7716873656949882826",
+      "type": "note",
+      "id": "7716873656949882826",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\16_7716873656949882826",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\16_7716873656949882826\\batch_fetch.log",
+      "ok": false,
+      "runner": "note_ocr.py",
+      "summary": null,
+      "error": "rc=1",
+      "manifest_key": "7716873656949882826",
+      "skipped": false
+    },
+    {
+      "index": 17,
+      "input": "https://www.douyin.com/video/7716870037441296009",
+      "final_url": "https://www.douyin.com/video/7716870037441296009",
+      "type": "video",
+      "id": "7716870037441296009",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\17_7716870037441296009",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\17_7716870037441296009\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7716870037441296009",
+        "title": "20261208盘后复盘 #股民日常分享 #股票复盘日记 #股民日常分享 #股市行情复盘 #今日股市复盘",
+        "author": "互相学习岂不快哉",
+        "publish_time": "2026-12-08 17:56:58",
+        "duration_sec": 24,
+        "tags": [
+          "股民日常分享",
+          "股票复盘日记",
+          "股民日常分享",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 14,
+          "comment_count": 2,
+          "share_count": 4,
+          "collect_count": 3,
+          "like_count_text": "14"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\17_7716870037441296009\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\17_7716870037441296009\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\17_7716870037441296009\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\17_7716870037441296009\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\17_7716870037441296009\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\17_7716870037441296009\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7716870037441296009",
+      "skipped": false
+    },
+    {
+      "index": 18,
+      "input": "https://www.douyin.com/video/7716716898528268682",
+      "final_url": "https://www.douyin.com/video/7716716898528268682",
+      "type": "video",
+      "id": "7716716898528268682",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\18_7716716898528268682",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\18_7716716898528268682\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7716716898528268682",
+        "title": "20261208早盘速览 #股民日常分享 #每日股市数据 #半导体板块 #有色金属板块 #今日股市复盘",
+        "author": "互相学习岂不快哉",
+        "publish_time": "2026-12-08 08:02:42",
+        "duration_sec": 24,
+        "tags": [
+          "股民日常分享",
+          "半导体板块",
+          "有色金属板块",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 7,
+          "comment_count": 1,
+          "share_count": 3,
+          "collect_count": 0,
+          "like_count_text": "7"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\18_7716716898528268682\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\18_7716716898528268682\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\18_7716716898528268682\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\18_7716716898528268682\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\18_7716716898528268682\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\18_7716716898528268682\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7716716898528268682",
+      "skipped": false
+    },
+    {
+      "index": 19,
+      "input": "https://www.douyin.com/note/7716563664484586121",
+      "final_url": "https://www.douyin.com/note/7716563664484586121",
+      "type": "note",
+      "id": "7716563664484586121",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\19_7716563664484586121",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\19_7716563664484586121\\batch_fetch.log",
+      "ok": false,
+      "runner": "note_ocr.py",
+      "summary": null,
+      "error": "rc=1",
+      "manifest_key": "7716563664484586121",
+      "skipped": false
+    },
+    {
+      "index": 20,
+      "input": "https://www.douyin.com/note/7721020649779417545",
+      "final_url": "https://www.douyin.com/note/7721020649779417545",
+      "type": "note",
+      "id": "7721020649779417545",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\20_7721020649779417545",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\20_7721020649779417545\\batch_fetch.log",
+      "ok": false,
+      "runner": "note_ocr.py",
+      "summary": null,
+      "error": "rc=1",
+      "manifest_key": "7721020649779417545",
+      "skipped": false
+    },
+    {
+      "index": 21,
+      "input": "https://www.douyin.com/video/7654915510203081189",
+      "final_url": "https://www.douyin.com/video/7654915510203081189",
+      "type": "video",
+      "id": "7654915510203081189",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\21_7654915510203081189",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\21_7654915510203081189\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7654915510203081189",
+        "title": "#期末考试前的大学生们 #期末考试 #期末精神状态belike 万念俱灰",
+        "author": "知芸",
+        "publish_time": "2026-06-24 19:01:45",
+        "duration_sec": 8,
+        "tags": [
+          "期末考试前的大学生们",
+          "期末考试",
+          "期末精神状态belike",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 34903,
+          "comment_count": 4956,
+          "share_count": 8150,
+          "collect_count": 827,
+          "like_count_text": "3.5万"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\21_7654915510203081189\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\21_7654915510203081189\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\21_7654915510203081189\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\21_7654915510203081189\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\21_7654915510203081189\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\21_7654915510203081189\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7654915510203081189",
+      "skipped": false
+    },
+    {
+      "index": 22,
+      "input": "https://www.douyin.com/video/7200393602906721596",
+      "final_url": "https://www.douyin.com/video/7200393602906721596",
+      "type": "video",
+      "id": "7200393602906721596",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\22_7200393602906721596",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\22_7200393602906721596\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7200393602906721596",
+        "title": "他们是如何用坚果、树叶和根制成天然染料？ #植物染 #染料 #涨知识 #传统工艺 #记录真实生活,植物染料天然染料",
+        "author": "墨 汐",
+        "publish_time": "2023-02-15 22:45:06",
+        "duration_sec": 371,
+        "tags": [
+          "植物染",
+          "染料",
+          "涨知识",
+          "传统工艺",
+          "记录真实生活",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 166,
+          "comment_count": 14,
+          "share_count": 23,
+          "collect_count": 46,
+          "like_count_text": "166"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\22_7200393602906721596\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\22_7200393602906721596\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\22_7200393602906721596\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\22_7200393602906721596\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\22_7200393602906721596\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\22_7200393602906721596\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7200393602906721596",
+      "skipped": false
+    },
+    {
+      "index": 23,
+      "input": "https://www.douyin.com/video/7169763212668177677",
+      "final_url": "https://www.douyin.com/video/7169763212668177677",
+      "type": "video",
+      "id": "7169763212668177677",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\23_7169763212668177677",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\23_7169763212668177677\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7169763212668177677",
+        "title": "牛顿成为皇家铸币局总监 #历史故事 #人物故事 #历史 #读书,牛顿铸币局",
+        "author": "民间故事神话传说",
+        "publish_time": "2022-11-25 09:43:23",
+        "duration_sec": 218,
+        "tags": [
+          "历史故事",
+          "人物故事",
+          "历史",
+          "读书",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 8,
+          "comment_count": 0,
+          "share_count": 1,
+          "collect_count": 1,
+          "like_count_text": "8"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\23_7169763212668177677\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\23_7169763212668177677\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\23_7169763212668177677\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\23_7169763212668177677\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\23_7169763212668177677\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\23_7169763212668177677\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7169763212668177677",
+      "skipped": false
+    },
+    {
+      "index": 24,
+      "input": "https://www.douyin.com/video/7590930495040551665",
+      "final_url": "https://www.douyin.com/video/7590930495040551665",
+      "type": "video",
+      "id": "7590930495040551665",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\24_7590930495040551665",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\24_7590930495040551665\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7590930495040551665",
+        "title": "啄木鸟医生来咯#睡前故事 #绘本推荐 #儿童睡前故事 #幼儿早教启蒙 #宝宝故事动画",
+        "author": "儿歌满满",
+        "publish_time": "2026-01-03 08:47:15",
+        "duration_sec": 356,
+        "tags": [
+          "睡前故事",
+          "绘本推荐",
+          "儿童睡前故事",
+          "幼儿早教启蒙",
+          "宝宝故事动画",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 91,
+          "comment_count": 2,
+          "share_count": 17,
+          "collect_count": 29,
+          "like_count_text": "91"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\24_7590930495040551665\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\24_7590930495040551665\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\24_7590930495040551665\\audio.m4a",
+            "strategy": "playwright-cli"
+          }
+        },
+        "mux": null,
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7590930495040551665",
+      "skipped": false
+    },
+    {
+      "index": 25,
+      "input": "https://www.douyin.com/video/7310922466711407881",
+      "final_url": "https://www.douyin.com/video/7310922466711407881",
+      "type": "video",
+      "id": "7310922466711407881",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\25_7310922466711407881",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\25_7310922466711407881\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7310922466711407881",
+        "title": "Girls💕完整版💕振付【miume】#宅舞 #翻跳 #镜面舞蹈,girls镜面完整版",
+        "author": "小石小石",
+        "publish_time": "2023-12-10 19:13:12",
+        "duration_sec": 231,
+        "tags": [
+          "宅舞",
+          "翻跳",
+          "镜面舞蹈",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 7470,
+          "comment_count": 140,
+          "share_count": 2410,
+          "collect_count": 5211,
+          "like_count_text": "7470"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\25_7310922466711407881\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\25_7310922466711407881\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\25_7310922466711407881\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\25_7310922466711407881\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\25_7310922466711407881\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\25_7310922466711407881\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7310922466711407881",
+      "skipped": false
+    },
+    {
+      "index": 26,
+      "input": "https://www.douyin.com/video/7439273018192399651",
+      "final_url": "https://www.douyin.com/video/7439273018192399651",
+      "type": "video",
+      "id": "7439273018192399651",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\26_7439273018192399651",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\26_7439273018192399651\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7439273018192399651",
+        "title": "祝贺郭敬原创歌曲《雪》荣获世界华语原创音乐金曲榜“最佳作品金奖”#郭敬音乐#原创音乐#励志歌曲#明星 #郭敬 《雪》MV在亚洲卫视向全球播出！",
+        "author": "郭敬音乐",
+        "publish_time": "2024-11-20 16:19:14",
+        "duration_sec": 242,
+        "tags": [
+          "郭敬音乐",
+          "原创音乐",
+          "励志歌曲",
+          "明星",
+          "郭敬",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 28,
+          "comment_count": 4,
+          "share_count": 10,
+          "collect_count": 17,
+          "like_count_text": "28"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\26_7439273018192399651\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\26_7439273018192399651\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\26_7439273018192399651\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\26_7439273018192399651\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\26_7439273018192399651\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\26_7439273018192399651\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7439273018192399651",
+      "skipped": false
+    },
+    {
+      "index": 27,
+      "input": "https://www.douyin.com/video/7451667823874690338",
+      "final_url": "https://www.douyin.com/video/7451667823874690338",
+      "type": "video",
+      "id": "7451667823874690338",
+      "workdir": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\27_7451667823874690338",
+      "log": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\27_7451667823874690338\\batch_fetch.log",
+      "ok": true,
+      "runner": "douyin_fetch.py",
+      "summary": {
+        "ok": true,
+        "video_id": "7451667823874690338",
+        "title": "28岁不结婚不恋爱不生子，大龄剩女裸辞环球旅行被骗 第一站：新加坡 \n落地新加坡发现购买的2NE1演唱会被骗，希望大家扩散，永远不要被骗！买票和任何交易一定要谨慎！\n近期演唱会太多了，这周又是JJ林俊杰新加坡演唱会，一定不要给定金和直接转账！\n#2ne1#骗局揭秘 #我要上热门 #热门#扩散",
+        "author": "小主配齐",
+        "publish_time": "2024-12-24 02:01:13",
+        "duration_sec": 196,
+        "tags": [
+          "2ne1",
+          "骗局揭秘",
+          "我要上热门",
+          "热门",
+          "扩散",
+          "抖音短视频",
+          "抖音官网"
+        ],
+        "stats": {
+          "digg_count": 116,
+          "comment_count": 33,
+          "share_count": 8,
+          "collect_count": 12,
+          "like_count_text": "116"
+        },
+        "meta_json_path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\27_7451667823874690338\\meta.json",
+        "downloads": {
+          "video": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\27_7451667823874690338\\video.mp4",
+            "strategy": "playwright-cli"
+          },
+          "audio": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\27_7451667823874690338\\audio.m4a",
+            "strategy": "playwright-cli",
+            "extracted_from": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\27_7451667823874690338\\video.mp4"
+          },
+          "merged": {
+            "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\27_7451667823874690338\\output.mp4",
+            "info": "complete stream, no mux needed"
+          }
+        },
+        "mux": {
+          "ok": true,
+          "skipped": "complete stream (avc1+mp4a dual track)",
+          "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output\\subscribe\\huxiangxuexi\\27_7451667823874690338\\output.mp4"
+        },
+        "download_strategy": "playwright-cli",
+        "strategies_tried": []
+      },
+      "error": null,
+      "manifest_key": "7451667823874690338",
+      "skipped": false
+    }
+  ],
+  "stats": {
+    "total": 27,
+    "video": 17,
+    "note": 10,
+    "ok": 21,
+    "processed": 27,
+    "skipped": 0,
+    "failed": 6,
+    "reprocessed": 0
+  }
+}

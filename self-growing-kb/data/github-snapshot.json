@@ -1,0 +1,18 @@
+{
+  "captured_at": "2026-12-07T23:19:30+08:00",
+  "source": "mcp__github__get_file_contents + local os.walk",
+  "owner": "rgck1",
+  "repo": "ai-archive",
+  "branch": "main",
+  "visibility": "public",
+  "remote_top_level_items": 20,
+  "local_file_count": 103,
+  "local_dirs": [
+    {"name": "automations", "files": 1},
+    {"name": "handoff", "files": 15},
+    {"name": "invest-workbench", "files": 54},
+    {"name": "task-archives", "files": 0},
+    {"name": "workflows", "files": 2},
+    {"name": "self-growing-kb", "files": 12}
+  ]
+}

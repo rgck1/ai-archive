@@ -1,0 +1,433 @@
+{
+  "A0_动量25日月频Top1_基准": {
+    "total_return": 3.0506,
+    "annual_return": 0.2001,
+    "max_drawdown": -0.3694,
+    "volatility": 0.2843,
+    "sharpe": 0.714,
+    "calmar": 0.542,
+    "win_rate": 0.6197,
+    "profit_loss_ratio": 1.509,
+    "round_trips": 71,
+    "total_orders": 143,
+    "final_equity": 405058.02,
+    "avg_exposure": 0.9469,
+    "yearly": {
+      "2019": -0.0431,
+      "2020": 0.3042,
+      "2021": 0.4883,
+      "2022": 0.0591,
+      "2023": -0.0817,
+      "2024": 0.2749,
+      "2025": 0.6995,
+      "2026": 0.0347
+    },
+    "rolling_1y": {
+      "windows": 1682,
+      "pct_ge_100": 0.0161,
+      "pct_ge_50": 0.2319,
+      "pct_le_minus_30": 0.0012,
+      "best_1y": 1.2893,
+      "median_1y": 0.2658,
+      "worst_1y": -0.3022
+    },
+    "tail": {
+      "daily_var95": -0.0259,
+      "daily_cvar95": -0.0416,
+      "daily_var99": -0.0563,
+      "daily_cvar99": -0.0692,
+      "skew": -0.012,
+      "kurtosis": 4.813
+    }
+  },
+  "G1_全池动量15日周频Top1": {
+    "total_return": 0.847,
+    "annual_return": 0.0833,
+    "max_drawdown": -0.3712,
+    "volatility": 0.2869,
+    "sharpe": 0.352,
+    "calmar": 0.224,
+    "win_rate": 0.4346,
+    "profit_loss_ratio": 1.539,
+    "round_trips": 214,
+    "total_orders": 429,
+    "final_equity": 184698.13,
+    "avg_exposure": 0.9704,
+    "yearly": {
+      "2019": 0.1514,
+      "2020": 0.2026,
+      "2021": -0.0394,
+      "2022": -0.0763,
+      "2023": -0.1849,
+      "2024": 0.1923,
+      "2025": 0.3601,
+      "2026": 0.1048
+    },
+    "rolling_1y": {
+      "windows": 1682,
+      "pct_ge_100": 0.0,
+      "pct_ge_50": 0.06,
+      "pct_le_minus_30": 0.0,
+      "best_1y": 0.8571,
+      "median_1y": 0.1096,
+      "worst_1y": -0.277
+    },
+    "tail": {
+      "daily_var95": -0.028,
+      "daily_cvar95": -0.0395,
+      "daily_var99": -0.044,
+      "daily_cvar99": -0.0607,
+      "skew": 0.274,
+      "kurtosis": 3.732
+    }
+  },
+  "G2_全池动量10日周频Top1": {
+    "total_return": -0.4142,
+    "annual_return": -0.0673,
+    "max_drawdown": -0.5915,
+    "volatility": 0.2831,
+    "sharpe": -0.175,
+    "calmar": -0.114,
+    "win_rate": 0.4292,
+    "profit_loss_ratio": 1.183,
+    "round_trips": 240,
+    "total_orders": 481,
+    "final_equity": 58580.93,
+    "avg_exposure": 0.9616,
+    "yearly": {
+      "2019": 0.0818,
+      "2020": -0.0568,
+      "2021": -0.0018,
+      "2022": -0.1424,
+      "2023": -0.2738,
+      "2024": -0.1016,
+      "2025": 0.1382,
+      "2026": -0.1272
+    },
+    "rolling_1y": {
+      "windows": 1682,
+      "pct_ge_100": 0.0,
+      "pct_ge_50": 0.0,
+      "pct_le_minus_30": 0.022,
+      "best_1y": 0.3941,
+      "median_1y": -0.0533,
+      "worst_1y": -0.4205
+    },
+    "tail": {
+      "daily_var95": -0.0286,
+      "daily_cvar95": -0.0401,
+      "daily_var99": -0.0433,
+      "daily_cvar99": -0.0621,
+      "skew": 0.001,
+      "kurtosis": 2.666
+    }
+  },
+  "G3_高弹性池动量15日周频Top1": {
+    "total_return": 1.0193,
+    "annual_return": 0.0959,
+    "max_drawdown": -0.4067,
+    "volatility": 0.2835,
+    "sharpe": 0.394,
+    "calmar": 0.236,
+    "win_rate": 0.4737,
+    "profit_loss_ratio": 1.345,
+    "round_trips": 190,
+    "total_orders": 381,
+    "final_equity": 201929.73,
+    "avg_exposure": 0.8964,
+    "yearly": {
+      "2019": 0.2253,
+      "2020": 0.0526,
+      "2021": -0.0077,
+      "2022": 0.0851,
+      "2023": -0.1893,
+      "2024": 0.2646,
+      "2025": 0.4571,
+      "2026": -0.0484
+    },
+    "rolling_1y": {
+      "windows": 1682,
+      "pct_ge_100": 0.0155,
+      "pct_ge_50": 0.1308,
+      "pct_le_minus_30": 0.0071,
+      "best_1y": 1.2143,
+      "median_1y": 0.0992,
+      "worst_1y": -0.3378
+    },
+    "tail": {
+      "daily_var95": -0.027,
+      "daily_cvar95": -0.0391,
+      "daily_var99": -0.044,
+      "daily_cvar99": -0.0609,
+      "skew": 0.346,
+      "kurtosis": 4.304
+    }
+  },
+  "G4_高弹性池动量25日月频Top1": {
+    "total_return": 1.8768,
+    "annual_return": 0.1477,
+    "max_drawdown": -0.4128,
+    "volatility": 0.2827,
+    "sharpe": 0.558,
+    "calmar": 0.358,
+    "win_rate": 0.597,
+    "profit_loss_ratio": 1.536,
+    "round_trips": 67,
+    "total_orders": 135,
+    "final_equity": 287677.41,
+    "avg_exposure": 0.8774,
+    "yearly": {
+      "2019": -0.118,
+      "2020": 0.0513,
+      "2021": 0.5462,
+      "2022": 0.0572,
+      "2023": -0.0652,
+      "2024": 0.3067,
+      "2025": 0.7265,
+      "2026": -0.1123
+    },
+    "rolling_1y": {
+      "windows": 1682,
+      "pct_ge_100": 0.0202,
+      "pct_ge_50": 0.2093,
+      "pct_le_minus_30": 0.0178,
+      "best_1y": 1.2893,
+      "median_1y": 0.2544,
+      "worst_1y": -0.3652
+    },
+    "tail": {
+      "daily_var95": -0.0264,
+      "daily_cvar95": -0.0412,
+      "daily_var99": -0.0528,
+      "daily_cvar99": -0.0678,
+      "skew": 0.041,
+      "kurtosis": 4.752
+    }
+  },
+  "G5_短反转5日周频Top1": {
+    "total_return": -0.2436,
+    "annual_return": -0.0357,
+    "max_drawdown": -0.5601,
+    "volatility": 0.2718,
+    "sharpe": -0.072,
+    "calmar": -0.064,
+    "win_rate": 0.5185,
+    "profit_loss_ratio": 0.886,
+    "round_trips": 351,
+    "total_orders": 703,
+    "final_equity": 75641.09,
+    "avg_exposure": 0.9897,
+    "yearly": {
+      "2019": 0.3046,
+      "2020": 0.0407,
+      "2021": 0.092,
+      "2022": -0.3407,
+      "2023": -0.0763,
+      "2024": 0.061,
+      "2025": 0.0947,
+      "2026": -0.302
+    },
+    "rolling_1y": {
+      "windows": 1682,
+      "pct_ge_100": 0.0,
+      "pct_ge_50": 0.0,
+      "pct_le_minus_30": 0.0214,
+      "best_1y": 0.3911,
+      "median_1y": -0.004,
+      "worst_1y": -0.3958
+    },
+    "tail": {
+      "daily_var95": -0.0258,
+      "daily_cvar95": -0.0384,
+      "daily_var99": -0.0465,
+      "daily_cvar99": -0.0651,
+      "skew": 0.142,
+      "kurtosis": 6.17
+    }
+  },
+  "G6_短反转10日周频Top1": {
+    "total_return": -0.2426,
+    "annual_return": -0.0356,
+    "max_drawdown": -0.4808,
+    "volatility": 0.2744,
+    "sharpe": -0.068,
+    "calmar": -0.074,
+    "win_rate": 0.5284,
+    "profit_loss_ratio": 0.848,
+    "round_trips": 299,
+    "total_orders": 599,
+    "final_equity": 75737.33,
+    "avg_exposure": 0.987,
+    "yearly": {
+      "2019": 0.1014,
+      "2020": 0.0635,
+      "2021": -0.0605,
+      "2022": -0.1991,
+      "2023": 0.1116,
+      "2024": 0.1972,
+      "2025": 0.0439,
+      "2026": -0.3562
+    },
+    "rolling_1y": {
+      "windows": 1682,
+      "pct_ge_100": 0.0,
+      "pct_ge_50": 0.0,
+      "pct_le_minus_30": 0.0297,
+      "best_1y": 0.4846,
+      "median_1y": 0.0373,
+      "worst_1y": -0.3846
+    },
+    "tail": {
+      "daily_var95": -0.0264,
+      "daily_cvar95": -0.0392,
+      "daily_var99": -0.0445,
+      "daily_cvar99": -0.0658,
+      "skew": 0.117,
+      "kurtosis": 6.845
+    }
+  },
+  "G7_双动量日频止损8%": {
+    "total_return": -0.8581,
+    "annual_return": -0.2248,
+    "max_drawdown": -0.8778,
+    "volatility": 0.2725,
+    "sharpe": -0.871,
+    "calmar": -0.256,
+    "win_rate": 0.3743,
+    "profit_loss_ratio": 1.226,
+    "round_trips": 708,
+    "total_orders": 1417,
+    "final_equity": 14187.1,
+    "avg_exposure": 0.9329,
+    "yearly": {
+      "2019": -0.2411,
+      "2020": -0.1806,
+      "2021": -0.1705,
+      "2022": -0.0066,
+      "2023": -0.2434,
+      "2024": -0.1925,
+      "2025": -0.1723,
+      "2026": -0.4343
+    },
+    "rolling_1y": {
+      "windows": 1682,
+      "pct_ge_100": 0.0,
+      "pct_ge_50": 0.0,
+      "pct_le_minus_30": 0.126,
+      "best_1y": 0.167,
+      "median_1y": -0.1947,
+      "worst_1y": -0.4341
+    },
+    "tail": {
+      "daily_var95": -0.0273,
+      "daily_cvar95": -0.0406,
+      "daily_var99": -0.0486,
+      "daily_cvar99": -0.0672,
+      "skew": -0.003,
+      "kurtosis": 4.67
+    }
+  },
+  "G8_双动量日频止损15%": {
+    "total_return": -0.8472,
+    "annual_return": -0.2172,
+    "max_drawdown": -0.8684,
+    "volatility": 0.2736,
+    "sharpe": -0.831,
+    "calmar": -0.25,
+    "win_rate": 0.3759,
+    "profit_loss_ratio": 1.255,
+    "round_trips": 713,
+    "total_orders": 1427,
+    "final_equity": 15280.42,
+    "avg_exposure": 0.9369,
+    "yearly": {
+      "2019": -0.2056,
+      "2020": -0.1446,
+      "2021": -0.1707,
+      "2022": -0.0068,
+      "2023": -0.2435,
+      "2024": -0.212,
+      "2025": -0.1729,
+      "2026": -0.4279
+    },
+    "rolling_1y": {
+      "windows": 1682,
+      "pct_ge_100": 0.0,
+      "pct_ge_50": 0.0,
+      "pct_le_minus_30": 0.1136,
+      "best_1y": 0.1673,
+      "median_1y": -0.1907,
+      "worst_1y": -0.4351
+    },
+    "tail": {
+      "daily_var95": -0.0273,
+      "daily_cvar95": -0.0406,
+      "daily_var99": -0.0486,
+      "daily_cvar99": -0.067,
+      "skew": 0.021,
+      "kurtosis": 4.567
+    }
+  },
+  "THEORY_1.5x杠杆_不可合规实施": {
+    "total_return": 3.572,
+    "annual_return": 0.2191,
+    "max_drawdown": -0.5158,
+    "volatility": 0.4264,
+    "sharpe": 0.631,
+    "calmar": 0.425,
+    "win_rate": null,
+    "profit_loss_ratio": null,
+    "round_trips": 0,
+    "total_orders": 0,
+    "final_equity": 457199.44,
+    "avg_exposure": 1.5,
+    "rolling_1y": {
+      "windows": 1682,
+      "pct_ge_100": 0.1373,
+      "pct_ge_50": 0.3549,
+      "pct_le_minus_30": 0.0416,
+      "best_1y": 2.1642,
+      "median_1y": 0.3237,
+      "worst_1y": -0.4612
+    },
+    "tail": {
+      "daily_var95": -0.039,
+      "daily_cvar95": -0.0625,
+      "daily_var99": -0.0846,
+      "daily_cvar99": -0.1039,
+      "skew": -0.012,
+      "kurtosis": 4.813
+    }
+  },
+  "THEORY_2.0x杠杆_不可合规实施": {
+    "total_return": 2.5041,
+    "annual_return": 0.1776,
+    "max_drawdown": -0.6373,
+    "volatility": 0.5685,
+    "sharpe": 0.538,
+    "calmar": 0.279,
+    "win_rate": null,
+    "profit_loss_ratio": null,
+    "round_trips": 0,
+    "total_orders": 0,
+    "final_equity": 350408.2,
+    "avg_exposure": 2.0,
+    "rolling_1y": {
+      "windows": 1682,
+      "pct_ge_100": 0.1932,
+      "pct_ge_50": 0.387,
+      "pct_le_minus_30": 0.1225,
+      "best_1y": 3.1179,
+      "median_1y": 0.3225,
+      "worst_1y": -0.6058
+    },
+    "tail": {
+      "daily_var95": -0.0523,
+      "daily_cvar95": -0.0836,
+      "daily_var99": -0.113,
+      "daily_cvar99": -0.1388,
+      "skew": -0.012,
+      "kurtosis": 4.813
+    }
+  }
+}

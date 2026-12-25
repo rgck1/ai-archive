@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-19T17:37:40.322053",
+  "risk_summary": {
+    "consecutive_losses": 0,
+    "is_trading_paused": false,
+    "pause_until_date": null,
+    "total_risk_events": 0,
+    "last_risk_event": null
+  },
+  "risk_events": []
+}

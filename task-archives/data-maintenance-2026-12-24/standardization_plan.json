@@ -1,0 +1,282 @@
+{
+  "plan_generated_time": "2026-12-24T00:07:14.234184",
+  "source_to_target_mapping": {
+    "output/": "data/processed/",
+    "multi_source_backup/": "data/backup/",
+    "douyin_new/": "data/raw/douyin/"
+  },
+  "file_classification": {
+    "output/": {
+      ".csv": {
+        "count": 5302,
+        "total_size_mb": 487.46539211273193,
+        "sample_files": [
+          "demo_510050_qfq.csv",
+          "basis_series.csv",
+          "dividend_lowvol.csv"
+        ]
+      },
+      ".py": {
+        "count": 45,
+        "total_size_mb": 0.2979907989501953,
+        "sample_files": [
+          "demo_backtest.py",
+          "batch_transcribe.py",
+          "gen_report.py"
+        ]
+      },
+      ".json": {
+        "count": 199,
+        "total_size_mb": 11.407539367675781,
+        "sample_files": [
+          "demo_backtest_result.json",
+          "push_result.json",
+          "remote_tree.json"
+        ]
+      },
+      ".html": {
+        "count": 20,
+        "total_size_mb": 0.2745943069458008,
+        "sample_files": [
+          "两个抖音视频解析与工作台价值评估.html",
+          "互相学习岂不快哉-全量作品下载清单.html",
+          "五维择时接入评估.html"
+        ]
+      },
+      ".md": {
+        "count": 55,
+        "total_size_mb": 1.732344627380371,
+        "sample_files": [
+          "免费模型不可用排查说明.md",
+          "东财历史数据抓取状态.md",
+          "东财限流情况下严格持续性分析完成报告.md"
+        ]
+      },
+      "": {
+        "count": 12,
+        "total_size_mb": 0.0006046295166015625,
+        "sample_files": [
+          ".playwright-write-test-04c3148284b95bcb95e7413a32926dfc",
+          ".playwright-write-test-1fbebaf8dfffb70d4b5212aba4b06642",
+          ".playwright-write-test-9a071cba5e46b8a79bd7ce3053fe15a7"
+        ]
+      },
+      ".txt": {
+        "count": 45,
+        "total_size_mb": 2.2450428009033203,
+        "sample_files": [
+          "links.txt",
+          "download_log.txt",
+          "download_log.txt"
+        ]
+      },
+      ".log": {
+        "count": 64,
+        "total_size_mb": 0.32770633697509766,
+        "sample_files": [
+          "fetch_futures_hold.log",
+          "fetch_iv_skew.log",
+          "console-2026-12-19T16-35-50-150Z.log"
+        ]
+      },
+      ".bat": {
+        "count": 1,
+        "total_size_mb": 0.0004119873046875,
+        "sample_files": [
+          "start_monitoring.bat"
+        ]
+      },
+      ".ps1": {
+        "count": 1,
+        "total_size_mb": 0.0006999969482421875,
+        "sample_files": [
+          "start_monitoring.ps1"
+        ]
+      },
+      ".xlsx": {
+        "count": 21,
+        "total_size_mb": 358.6412572860718,
+        "sample_files": [
+          "A股全市场数据总览.xlsx",
+          "示例_自选3只.xlsx",
+          "逐只股票已下载资料清单.xlsx"
+        ]
+      },
+      ".pyc": {
+        "count": 3,
+        "total_size_mb": 0.03690147399902344,
+        "sample_files": [
+          "continuity_analysis.cpython-313.pyc",
+          "fetch_sector_fund_history.cpython-313.pyc",
+          "sector_dip_accum.cpython-313.pyc"
+        ]
+      },
+      ".yml": {
+        "count": 16,
+        "total_size_mb": 0.13808536529541016,
+        "sample_files": [
+          "page-2026-12-19T16-35-57-632Z.yml",
+          "page-2026-12-18T14-00-22-779Z.yml",
+          "page-2026-12-18T14-00-59-403Z.yml"
+        ]
+      },
+      ".m4a": {
+        "count": 32,
+        "total_size_mb": 38.273728370666504,
+        "sample_files": [
+          "audio.m4a",
+          "audio.m4a",
+          "audio.m4a"
+        ]
+      },
+      ".mp4": {
+        "count": 55,
+        "total_size_mb": 877.3670749664307,
+        "sample_files": [
+          "output.mp4",
+          "video.mp4",
+          "output.mp4"
+        ]
+      },
+      ".unavailable": {
+        "count": 2,
+        "total_size_mb": 0.06649303436279297,
+        "sample_files": [
+          "aweme_detail.json.unavailable",
+          "ocr_text.md.unavailable"
+        ]
+      },
+      ".jpg": {
+        "count": 135,
+        "total_size_mb": 17.29879665374756,
+        "sample_files": [
+          "f_001.jpg",
+          "f_002.jpg",
+          "f_003.jpg"
+        ]
+      },
+      ".wav": {
+        "count": 10,
+        "total_size_mb": 36.45477104187012,
+        "sample_files": [
+          "audio16k.wav",
+          "audio16k.wav",
+          "audio16k.wav"
+        ]
+      }
+    },
+    "multi_source_backup/": {
+      ".csv": {
+        "count": 3,
+        "total_size_mb": 0.1007528305053711,
+        "sample_files": [
+          "000001_baostock_backup.csv",
+          "000002_baostock_backup.csv",
+          "600000_baostock_backup.csv"
+        ]
+      },
+      ".json": {
+        "count": 3,
+        "total_size_mb": 0.0022563934326171875,
+        "sample_files": [
+          "backup_report.json",
+          "health_report.json",
+          "source_status.json"
+        ]
+      }
+    },
+    "douyin_new/": {
+      ".json": {
+        "count": 7,
+        "total_size_mb": 0.11670207977294922,
+        "sample_files": [
+          "meta.json",
+          "aweme_detail.json",
+          "meta.json"
+        ]
+      },
+      ".m4a": {
+        "count": 2,
+        "total_size_mb": 0.7904138565063477,
+        "sample_files": [
+          "audio.m4a",
+          "audio.m4a"
+        ]
+      },
+      ".wav": {
+        "count": 2,
+        "total_size_mb": 1.5569801330566406,
+        "sample_files": [
+          "audio_16k.wav",
+          "audio_16k.wav"
+        ]
+      },
+      ".mp4": {
+        "count": 4,
+        "total_size_mb": 4.409517288208008,
+        "sample_files": [
+          "output.mp4",
+          "video.mp4",
+          "output.mp4"
+        ]
+      },
+      ".txt": {
+        "count": 2,
+        "total_size_mb": 0.14072227478027344,
+        "sample_files": [
+          "requests.txt",
+          "requests.txt"
+        ]
+      },
+      ".jpg": {
+        "count": 17,
+        "total_size_mb": 1.9796714782714844,
+        "sample_files": [
+          "f_01.jpg",
+          "f_02.jpg",
+          "f_03.jpg"
+        ]
+      }
+    }
+  },
+  "estimated_workload": {
+    "output/": {
+      "file_count": 6018,
+      "size_mb": 1832.03,
+      "estimated_time_minutes": 60
+    },
+    "multi_source_backup/": {
+      "file_count": 6,
+      "size_mb": 0.1,
+      "estimated_time_minutes": 10
+    },
+    "douyin_new/": {
+      "file_count": 34,
+      "size_mb": 8.99,
+      "estimated_time_minutes": 10
+    }
+  },
+  "risk_assessment": {
+    "output/": [
+      {
+        "type": "large_files",
+        "severity": "medium",
+        "description": "发现 2 个大文件（>100MB）",
+        "affected_files": [
+          "output.mp4",
+          "video.mp4"
+        ]
+      },
+      {
+        "type": "naming_issues",
+        "severity": "medium",
+        "description": "发现 1 个文件名包含特殊字符",
+        "affected_files": [
+          "{})"
+        ]
+      }
+    ],
+    "multi_source_backup/": [],
+    "douyin_new/": []
+  }
+}

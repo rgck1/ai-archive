@@ -1,0 +1,36 @@
+{
+  "schema": "workbuddy-task-archive/1",
+  "task_id": "20261217-workbench-skill-rollout",
+  "title": "投资工作台Skill落地与交接演练",
+  "created_at": "2026-12-18T00:57:37+08:00",
+  "updated_at": "2026-12-18T01:06:21+08:00",
+  "source_workspace": "D:/新建文件夹/2026-12-02-21-55-42",
+  "github_repo": "rgck1/ai-archive",
+  "github_branch": "main",
+  "bundle_path": "task-archives/20261217-workbench-skill-rollout",
+  "raw_base": "https://raw.githubusercontent.com/rgck1/ai-archive/main/task-archives/20261217-workbench-skill-rollout",
+  "file_count": 4,
+  "total_bytes": 6643,
+  "files": [
+    {
+      "path": "CONTEXT.md",
+      "sha256": "0884604d2a51469e749cb311f06b1f7244843373a3eff5e8695dd7234c609993",
+      "bytes": 1344
+    },
+    {
+      "path": "RECOVER.md",
+      "sha256": "a1576e73bd88590a9f1cd8120a22a3fdfacc527495699a53d475ba4a4e5ac3df",
+      "bytes": 1924
+    },
+    {
+      "path": "STATUS.md",
+      "sha256": "a9259197a6ccbc23bf745e2c48f1398f42de9e48b3754a82f7fea07242f69d51",
+      "bytes": 2463
+    },
+    {
+      "path": "TASKS.md",
+      "sha256": "fa3686903883ea50f362a547b93568022dc6cee277d0c0e3d5b44122caac9423",
+      "bytes": 912
+    }
+  ]
+}

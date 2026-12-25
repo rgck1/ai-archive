@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新 Skill 提升投资工作台效率方案</title>
+<style>
+  body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;line-height:1.7;color:#1a1a1a;margin:0;background:#f5f6f8}
+  .wrap{max-width:1120px;margin:0 auto;padding:28px 34px 60px;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+  h1{font-size:26px;border-bottom:3px solid #2b6cb0;padding-bottom:12px;margin-top:0}
+  h2{font-size:20px;margin-top:34px;border-left:4px solid #2b6cb0;padding-left:10px}
+  h3{font-size:16px;margin-top:22px;color:#2b6cb0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:13.5px}
+  th,td{border:1px solid #d0d7de;padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#eef3f8}
+  code{background:#f0f3f6;padding:1px 5px;border-radius:4px;font-family:Consolas,monospace;font-size:12.5px;word-break:break-all}
+  pre{background:#1e2430;color:#d8e2ee;padding:13px 16px;border-radius:8px;overflow-x:auto;font-size:12.5px;line-height:1.5}
+  .ok{color:#1a7f37;font-weight:bold}.warn{color:#b7791f;font-weight:bold}.fail{color:#c0392b;font-weight:bold}
+  .tag{display:inline-block;padding:2px 9px;border-radius:12px;font-size:12px;margin-right:6px;color:#fff}
+  .t-p0{background:#c0392b}.t-p1{background:#2b6cb0}.t-p2{background:#718096}.t-done{background:#1a7f37}
+  .note{background:#fffbea;border-left:4px solid #d69e2e;padding:10px 14px;margin:14px 0}
+  .crit{background:#fff5f5;border-left:4px solid #c0392b;padding:10px 14px;margin:14px 0}
+  .small{font-size:12px;color:#666}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>新 Skill 落地与投资工作台效率提升方案</h1>
+<p class="small">生成时间：2026-12-17 ｜ 基于 GitHub <code>rgck1/ai-archive</code> 能力盘点，已封装 5 个新 Skill 并完成回归验证 ｜ 不含任何投资建议</p>
+
+<h2>一、本轮已落地的 5 个 Skill</h2>
+<table>
+  <tr><th style="width:11%">优先级</th><th style="width:20%">Skill</th><th style="width:24%">增强模块</th><th>落地形式与验证</th></tr>
+  <tr><td><span class="tag t-p0">P0</span></td><td><code>task-archive</code></td><td>跨会话/跨机器任务续接（打包侧）</td><td>迁移原 Skill 全文 + 4 模板 + pack_task.py。实测：打包生成 MANIFEST、逐文件 sha256、<code>ALL_MATCH_READY=True</code>。</td></tr>
+  <tr><td><span class="tag t-p0">P0</span></td><td><code>task-resume</code></td><td>跨会话/跨机器任务续接（恢复侧）</td><td>fetch_task.py（raw 失败自动回退 Contents API）。实测：参数不足报用法、校验逻辑 ALL_MATCH/MISMATCH。</td></tr>
+  <tr><td><span class="tag t-p0">P0</span></td><td><code>self-growing-kb</code></td><td>规则自生长与审计</td><td>kb.py 全 11 命令迁移（纯标准库）。实测：read 显示 9 条规则、event 记录 E0001、status 更新；AI 不自行批准候选。</td></tr>
+  <tr><td><span class="tag t-p1">P1</span></td><td><code>ima-research</code></td><td>投研情报检索</td><td>固化 9 库清单、13 板块 folder_id、当日判断规则、query 模板。知识型 Skill，直接引用已验证工作流。</td></tr>
+  <tr><td><span class="tag t-p1">P1</span></td><td><code>factor-validation</code></td><td>策略有效性/防过拟合</td><td>12 门槛 + 5 检验脚本 + 零依赖 <code>gate_check.py</code>。实测：全过→通过、安慰剂 0.85→否决、缺字段→需拍板。</td></tr>
+  <tr><td><span class="tag t-p1">P1</span></td><td><code>wecom-push</code></td><td>自动化通知闭环</td><td>push_state.py + wb_notify_client.py + 消息分级。实测：首推放行、同 SHA 跳过、状态变化放行、失败进重试队列。</td></tr>
+</table>
+<p>全部安装在用户级 <code>~/.workbuddy/skills/</code>，同步工作区 <code>skill-package/</code>，两处 6/N 文件 MD5 一致、无令牌泄漏。<b>新装 Skill 需刷新会话后触发。</b></p>
+
+<h2>二、P2 三项的处理决定</h2>
+<table>
+  <tr><th style="width:22%">能力</th><th style="width:16%">活跃度核实</th><th>决定与理由</th></tr>
+  <tr><td>博主战法回测</td><td>最后更新 2026-11-16，有清单/回测结果，但无定时任务</td><td><span class="tag t-p2">暂不封装为独立 Skill</span> 作为研究资料保留（清单与定义已放入 <code>factor-validation/references/</code>）。原因：一次性研究产物、口径依赖旧平摊风险、与 factor-validation 门槛方法论重叠；如需复用按该 Skill 先过门槛。</td></tr>
+  <tr><td>净值批量探测</td><td><span class="ok">活跃</span>：8 个定时任务（10–17 点每小时）</td><td><span class="tag t-p2">并入现有体系</span> 推送侧由 <code>wecom-push</code> 统一；探测脚本依赖雪球 Cookie + tat.py 服务器通道 + 硬编码 <code>/tmp</code> 路径，环境耦合重，不适合做成通用 Skill，保留在工作台脚本层。</td></tr>
+  <tr><td>信息雷达</td><td>有推送说明文档，脚本侧依赖本地 wecom 模块与服务器状态</td><td><span class="tag t-p2">能力已覆盖</span> 其“消息分级/防重复/截断”已由 <code>wecom-push</code> 承接；雷达采集本身依赖部署环境，暂不封装。</td></tr>
+</table>
+
+<h2>三、如何提升投资工作台效率（核心）</h2>
+<div class="crit"><b>关键瓶颈未变</b>：27 个定时任务的 <code>skills_json</code> 全部为空，靠 prompt 硬编码命令驱动。新 Skill 若不挂载到自动化，仍只停留在对话里。<b>提效的前提是把下面的映射落到任务配置。</b></div>
+
+<h3>3.1 任务 → Skill 挂载映射（按现有 27 项任务归类）</h3>
+<table>
+  <tr><th style="width:26%">任务类型</th><th style="width:24%">应挂载 Skill</th><th>提效点</th></tr>
+  <tr><td>A股库每日要点·生成并推送企微（20:30）</td><td><code>ima-research</code> + <code>wecom-push</code></td><td>用固化的 3 板块 folder_id 与 time_wording 当日判断，省去每次试错；推送按 SHA 去重，重复运行不刷屏。</td></tr>
+  <tr><td>每日研报检索 / 观察池个股观点</td><td><code>ima-research</code></td><td>直接按 13 板块 folder_id 检索，避开 search_knowledge_base 搜不到正文的坑。</td></tr>
+  <tr><td>净值探测每小时（8 项）</td><td><code>wecom-push</code>（通知侧）</td><td>Cookie 失效告警统一走 cookie_alert（服务器 6h 冷却）；探测脚本仍在工作台层。</td></tr>
+  <tr><td>因子/策略周度复盘、上线前审查</td><td><code>factor-validation</code></td><td>先 gate_check 判口径与 12 门槛，硬门槛不过直接否决，杜绝“平摊口径夏普虚高”旧错误。</td></tr>
+  <tr><td>跨机器 A/B 协作、每日交接</td><td><code>task-archive</code> + <code>task-resume</code></td><td>把“重读全部会话”变成读四件套 + ALL_MATCH 校验，交接时间从小时级降到分钟级。</td></tr>
+  <tr><td>规则沉淀 / 下次工作前对齐</td><td><code>self-growing-kb</code></td><td>工作前 read 规则、工作后 reflect 回流；规则变更需人工批准，可审计不漂移。</td></tr>
+  <tr><td>GitHub 同步 / 归档包上传</td><td><code>github-token-push</code></td><td>自动探测 GITHUB_TOKEN/App/PAT，幂等上传，403/401 有明确指引。</td></tr>
+</table>
+
+<h3>3.2 推荐的新工作流（把 Skill 串成闭环）</h3>
+<pre>① 每日 20:30  ima-research 生成要点 → wecom-push 去重推送
+② 策略周复盘  a-share-backtest-engine 跑净值 → factor-validation 过 12 门槛
+              → 通过才进候选；否决则留档，不给上线
+③ 每日开工    self-growing-kb read 规则 → task-resume 恢复昨日交接
+④ 每日收工    task-archive 打包四件套 → github-token-push 上传归档
+⑤ 规则变更    self-growing-kb candidate → 用户批准 → apply → reflect 回流</pre>
+
+<h3>3.3 量化预期价值</h3>
+<table>
+  <tr><th style="width:30%">环节</th><th>改造前</th><th>改造后</th></tr>
+  <tr><td>跨会话续接</td><td>重读全部历史会话，分钟~小时级</td><td>读四件套 + SHA 校验，分钟级</td></tr>
+  <tr><td>研报检索试错</td><td>每次试库 ID/folder_id、踩 search_knowledge_base 的坑</td><td>配置固化，一次命中；当日判断按 time_wording 规则</td></tr>
+  <tr><td>推送可靠性</td><td>重复推送刷屏、失败无留痕</td><td>SHA/状态双去重、失败进重试队列、超长自动截断</td></tr>
+  <tr><td>策略可信度</td><td>漂亮回测直接采信（旧平摊口径夏普虚高 √20）</td><td>12 门槛 + 安慰剂 + FDR，硬门槛不过直接否决</td></tr>
+  <tr><td>规则一致性</td><td>偏好散落对话，下次不记得</td><td>事件流只追加、候选人工批准、全程可审计</td></tr>
+</table>
+
+<div class="note"><b>落地顺序建议</b>：① 刷新会话让 6 个新 Skill 生效；② 挑 1 个任务（如每日要点）把 <code>skills_json</code> 从空数组改为实际挂载，跑通一次；③ 再批量挂到其余任务；④ 线上工作台保持冻结，任何上线需另行批准。</div>
+
+<h2>四、限制与注意</h2>
+<ul>
+  <li><b>触发验证边界</b>：本轮为脚本/结构/代理测试，非真实 LLM 触发；新 Skill 需刷新会话后在真实对话验证。</li>
+  <li><b>重检验脚本环境</b>：factor-validation 的 mtm/f2/dsr_pbo/walk_forward 需 numpy/pandas 且原路径硬编码，使用前需改路径与依赖；本地 venv 未装这些库，故只保证 <code>gate_check.py</code>（零依赖）可跑。</li>
+  <li><b>种子规则来源</b>：self-growing-kb 的 9 条种子规则来自历史库（含力量训练约定等），并非都适用于当前用户，首次使用需核对删改。</li>
+  <li><b>信息敏感</b>：归档包、规则库、推送配置都可能含敏感信息，推送到公开仓库前须脱敏；webhook 不进任何交付物。</li>
+  <li><b>P0 方案的 GitHub workflow</b>：文件本体仍需网页创建或补 Workflows 权限（GitHub 对 <code>.github/workflows/</code> 的保护）。</li>
+</ul>
+
+<h2>五、产物与链接</h2>
+<ul>
+  <li>6 个新 Skill 本地：<code>~/.workbuddy/skills/</code> 下 <code>task-archive</code>、<code>task-resume</code>、<code>self-growing-kb</code>、<code>ima-research</code>、<code>factor-validation</code>、<code>wecom-push</code>（加上之前的 <code>github-token-push</code> 共 7 个）</li>
+  <li>GitHub：<a href="https://github.com/rgck1/ai-archive/tree/main/handoff/skill-kit-v1.1/skill-package">skill-package 目录</a>（本轮新 Skill 将随仓库同步）</li>
+  <li>本方案：<code>新Skill提升投资工作台效率方案.html</code></li>
+</ul>
+<p class="small">边界：仅评估工具与流程效率，含任何标的、买卖建议或目标价的内容均不在本方案范围。</p>
+</div>
+</body>
+</html>

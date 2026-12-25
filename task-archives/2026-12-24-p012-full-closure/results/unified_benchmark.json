@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "script": "unified_benchmark.py",
+    "generated_at": "2026-12-25 11:59:09",
+    "capital": 100000.0,
+    "warmup_start": "2020-01-01",
+    "eval_start": "2021-01-04",
+    "end": "2026-12-24",
+    "cost_model": {
+      "commission_rate": 0.00025,
+      "min_commission": 5.0,
+      "slippage_rate_per_side": 0.0005,
+      "stamp_duty_sell_stock": 0.001,
+      "stamp_duty_etf": 0.0
+    },
+    "lot": 100,
+    "rebalance_threshold": 0.03,
+    "execution": "T日收盘信号 / T+1开盘成交 / 无未来函数 / 仅ffill不bfill",
+    "clean_rules": {
+      "adj": "qfq_only",
+      "history_basis": "full_history_before_slice",
+      "etf_max_jump": 0.3,
+      "etf_max_cum": 10.0,
+      "etf_min_first_px": 0.1,
+      "etf_min_days": 250,
+      "stock_max_jump": 0.3,
+      "stock_max_cum": 20.0,
+      "stock_min_first_px": 1.0,
+      "stock_min_days": 800,
+      "volume_unit": "shares_or_units_not_lots",
+      "volume_lot_batch_cutoff": "2019-12-31",
+      "forward_fill_only": true
+    },
+    "random_seed": 42,
+    "numpy_seed": 20261224,
+    "data_fingerprint": "f5f3f10f6d03c156",
+    "pool_size": 23,
+    "pool_codes": [
+      "159611",
+      "159902",
+      "159903",
+      "159905",
+      "159920",
+      "159922",
+      "159928",
+      "159934",
+      "159937",
+      "159938",
+      "159939",
+      "159941",
+      "510180",
+      "510300",
+      "510310",
+      "510330",
+      "510900",
+      "511010",
+      "511220",
+      "511880",
+      "512000",
+      "515790",
+      "518880"
+    ],
+    "rejected": {
+      "513100": "qfq失真(最大日跳80.5%)",
+      "513500": "qfq失真(最大日跳49.2%)",
+      "512660": "qfq失真(最大日跳44.6%)",
+      "516160": "qfq失真(最大日跳221.3%)"
+    },
+    "first_rebal_date": "2021-01-04",
+    "replaces": {
+      "old_B0_screened": "+224.24%",
+      "old_B0_stock_report": "+197.32%"
+    }
+  },
+  "benchmarks": {
+    "B0_ETF动量25日月频Top1": {
+      "total_return": 2.6252,
+      "annual_return": 0.2512,
+      "max_drawdown": -0.4092,
+      "volatility": 0.2831,
+      "sharpe": 0.862,
+      "calmar": 0.614,
+      "win_rate": 0.58,
+      "profit_loss_ratio": 1.716,
+      "round_trips": 50,
+      "total_orders": 101,
+      "final_equity": 362515.02,
+      "avg_exposure": 0.9571
+    },
+    "B1_沪深300ETF持有": {
+      "total_return": -0.1705,
+      "annual_return": -0.032,
+      "max_drawdown": -0.4458,
+      "volatility": 0.1919,
+      "sharpe": -0.178,
+      "calmar": -0.072,
+      "win_rate": null,
+      "profit_loss_ratio": null,
+      "round_trips": 0,
+      "total_orders": 1,
+      "final_equity": 82950.98,
+      "avg_exposure": 0.9941
+    }
+  }
+}

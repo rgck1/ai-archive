@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情绪状态机阈值补齐说明</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#fff; --ink:#1a1d21; --sub:#6b7280; --line:#e8eaed;
+    --red:#c62828; --green:#2e7d32; --amber:#e65100; --blue:#1565c0; --purple:#6a1b9a;
+  }
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+       background:var(--bg);color:var(--ink);margin:0;padding:32px 20px;line-height:1.65}
+  .wrap{max-width:1080px;margin:0 auto}
+  h1{font-size:27px;margin:0 0 6px}
+  h2{font-size:19px;margin:34px 0 14px;border-left:4px solid var(--red);padding-left:11px}
+  h3{font-size:15px;margin:20px 0 8px;color:var(--sub)}
+  .lead{color:var(--sub);font-size:14px;margin-bottom:22px}
+  .card{background:var(--card);border-radius:12px;padding:20px 22px;
+        box-shadow:0 1px 5px rgba(0,0,0,.07);margin-bottom:18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:16px 0}
+  .stat{background:var(--card);border-radius:10px;padding:15px 18px;box-shadow:0 1px 5px rgba(0,0,0,.07)}
+  .stat b{font-size:24px;display:block;color:var(--red)}
+  .stat span{font-size:12.5px;color:var(--sub)}
+  table{border-collapse:collapse;width:100%;font-size:13px;background:var(--card);
+        border-radius:10px;overflow:hidden;box-shadow:0 1px 5px rgba(0,0,0,.07)}
+  th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#fafafa;font-weight:600;color:#333;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:12px;color:#b71c1c}
+  .tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:10px;font-weight:600;white-space:nowrap}
+  .t-src{background:#e8f5e9;color:#2e7d32}       /* 博主明确 */
+  .t-fill{background:#fff3e0;color:#e65100}      /* 补齐待审计 */
+  .st{display:inline-block;font-size:12px;padding:2px 9px;border-radius:10px;font-weight:600}
+  .s-ice{background:#e3f2fd;color:#1565c0}
+  .s-ebb{background:#e8f5e9;color:#2e7d32}
+  .s-div{background:#fff8e1;color:#e65100}
+  .s-rep{background:#ffebee;color:#c62828}
+  .s-hot{background:#f3e5f5;color:#6a1b9a}
+  .note{background:#fff8e1;border-left:4px solid #ffb300;padding:13px 16px;
+        border-radius:6px;font-size:13px;margin:16px 0;line-height:1.75}
+  .warn{background:#ffebee;border-left:4px solid var(--red);padding:13px 16px;
+        border-radius:6px;font-size:13px;margin:16px 0;line-height:1.75}
+  .ok{background:#e8f5e9;border-left:4px solid var(--green);padding:13px 16px;
+      border-radius:6px;font-size:13px;margin:16px 0;line-height:1.75}
+  .path{font-family:Consolas,Monaco,monospace;font-size:12px;color:#37474f;background:#eceff1;padding:2px 6px;border-radius:4px}
+  ul{margin:6px 0;padding-left:20px}li{margin:4px 0}
+  .foot{color:#999;font-size:12px;margin-top:30px;text-align:center}
+  .legend{font-size:12px;color:var(--sub);margin:8px 0 14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>情绪状态机 · 缺失阈值补齐说明</h1>
+  <div class="lead">针对「博主全量作品方法论解析」中标注为 P1、因「口径未公开」而无法完整复现的情绪状态机，本次按 A 股情绪周期常见做法补齐 4 类缺失阈值，落成可运行模块并接入工作台风控。<br>
+  生成时间：2026-12-20 · 模块：<code>output/wudim_data/emotion_state_machine.py</code></div>
+
+  <div class="grid">
+    <div class="stat"><b>4 类</b><span>补齐的缺失定义</span></div>
+    <div class="stat"><b>5 态</b><span>冰点/退潮/分歧/修复/过热</span></div>
+    <div class="stat"><b>6 个</b><span>博主真实案例自测</span></div>
+    <div class="stat"><b>P1→可试跑</b><span>仍待 CSCV/PBO 审计</span></div>
+  </div>
+
+  <div class="warn">
+    <b>⚠️ 定位说明：</b>本次补齐的是<b>「可用默认值」而非「已验证最优」</b>。带 <span class="tag t-fill">补齐待审计</span> 标记的阈值是行业常见做法的推断，博主原文未给出。它们可直接用于风险侧门控与观察，但<b>在通过工作台 CSCV/PBO + 样本外审计前，不得作为实盘交易信号</b>。
+  </div>
+
+  <h2>一、补齐了哪几条阈值</h2>
+  <div class="card">
+    <div class="legend">来源标注：<span class="tag t-src">博主明确口径</span> 从图中直接读出 &nbsp;·&nbsp; <span class="tag t-fill">补齐待审计</span> 原文未给、按常见做法补的默认值</div>
+    <table>
+      <tr><th>#</th><th>缺失定义</th><th>原文状态</th><th>补齐方案（默认值）</th><th>来源</th></tr>
+      <tr><td>1</td><td><b>五态确认线</b><br>命中几条算成立</td><td>只给了每态的命中结果（如修复 3/4），未给「几条算确认」</td>
+          <td>冰点≥2/4、退潮≥2/5、分歧≥2/4、<b>修复≥3/4</b>、过热≥2/4；多态并列按风控优先序 冰点&gt;退潮&gt;过热&gt;分歧&gt;修复 裁决</td>
+          <td><span class="tag t-src">修复3/4</span> <span class="tag t-fill">其余</span></td></tr>
+      <tr><td>2</td><td><b>「同向≥2日切换」</b><br>连续/切换的量化定义</td><td>反复出现「切换需≥2日」「连升3日」，但未定义「连续」如何计数</td>
+          <td>新状态需连续 <code>min_consecutive_days=2</code> 日确认才切换；首个命中日仅记「候选」，次日仍命中才切换；<b>风控态（冰点/退潮）1 日立即降级</b>；无态持续 3 日转防守</td>
+          <td><span class="tag t-src">≥2日</span> <span class="tag t-fill">计数/风控例外</span></td></tr>
+      <tr><td>3</td><td><b>恐慌日 / 放量确认日</b></td><td>每日标注「恐慌日已现√、放量确认日未现」，从不给判据</td>
+          <td>恐慌日 = 跌停≥20 <b>或</b> 上涨占比&lt;15% <b>或</b> 沪深跌幅≤−3%；<br>放量确认日 = 额比 Vr&gt;1.2 <b>且</b> 成交额&gt;20日均额</td>
+          <td><span class="tag t-fill">补齐待审计</span></td></tr>
+      <tr><td>4</td><td><b>缺数锁判定</b></td><td>「maxboard/炸板率缺数，锁死3条连板判定」——锁几条、缺几个才锁未明</td>
+          <td>6 个关键字段（涨停/跌停/上涨占比/Vr/沪深MA20位置）缺失≥2 个即锁判定，该日不输出确定状态</td>
+          <td><span class="tag t-fill">补齐待审计</span></td></tr>
+    </table>
+  </div>
+
+  <h2>二、各态条件阈值明细</h2>
+  <div class="card">
+    <h3><span class="st s-ice">冰点</span> 确认线 ≥2/4 · 仓位上限 30%</h3>
+    <table>
+      <tr><th>条件</th><th>阈值</th><th>来源</th></tr>
+      <tr><td>跌停家数</td><td>≥ 20</td><td><span class="tag t-src">博主明确</span></td></tr>
+      <tr><td>上涨占比</td><td>&lt; 15%</td><td><span class="tag t-src">博主明确</span></td></tr>
+      <tr><td>上证跌幅</td><td>≤ −3%</td><td><span class="tag t-src">博主明确</span></td></tr>
+      <tr><td>创业板跌幅</td><td>≤ −3%</td><td><span class="tag t-src">博主明确</span></td></tr>
+    </table>
+    <h3><span class="st s-ebb">退潮</span> 确认线 ≥2/5 · 仓位上限 40%</h3>
+    <table>
+      <tr><th>条件</th><th>阈值</th><th>来源</th></tr>
+      <tr><td>额比 Vr</td><td>&lt; 0.85</td><td><span class="tag t-src">博主明确</span></td></tr>
+      <tr><td>上证 / 创业板在 MA20 下方</td><td>True</td><td><span class="tag t-src">博主明确</span></td></tr>
+      <tr><td>上涨占比</td><td>&lt; 30%</td><td><span class="tag t-fill">补齐待审计</span></td></tr>
+      <tr><td>炸板率</td><td>&gt; 30%</td><td><span class="tag t-fill">补齐待审计</span></td></tr>
+    </table>
+    <h3><span class="st s-div">分歧</span> 确认线 ≥2/4 · 仓位上限 70%</h3>
+    <table>
+      <tr><th>条件</th><th>阈值</th><th>来源</th></tr>
+      <tr><td>涨停家数区间</td><td>40 ~ 80</td><td><span class="tag t-src">博主明确</span></td></tr>
+      <tr><td>上涨占比 / 炸板率 / 1进2晋级率区间</td><td>40~60% / 20~35% / 15~25%</td><td><span class="tag t-fill">补齐待审计</span></td></tr>
+    </table>
+    <h3><span class="st s-rep">修复</span> 确认线 ≥3/4 · 仓位上限 100%（未放量降至 70%）</h3>
+    <table>
+      <tr><th>条件</th><th>阈值</th><th>来源</th></tr>
+      <tr><td>涨停家数</td><td>≥ 80</td><td><span class="tag t-src">博主明确</span></td></tr>
+      <tr><td>跌停家数</td><td>≤ 10</td><td><span class="tag t-src">博主明确</span></td></tr>
+      <tr><td>上证收复 MA20</td><td>True</td><td><span class="tag t-src">博主明确</span></td></tr>
+      <tr><td>放量 额比 Vr</td><td>&gt; 1.0</td><td><span class="tag t-src">博主明确</span></td></tr>
+    </table>
+    <h3><span class="st s-hot">过热</span> 确认线 ≥2/4 · 仓位上限 60%（锁定利润）</h3>
+    <table>
+      <tr><th>条件</th><th>阈值</th><th>来源</th></tr>
+      <tr><td>上涨占比</td><td>&gt; 80%</td><td><span class="tag t-src">博主明确</span></td></tr>
+      <tr><td>涨停家数 / 额比 / 炸板率</td><td>≥100 / &gt;1.3 / &gt;30%</td><td><span class="tag t-fill">补齐待审计</span></td></tr>
+    </table>
+  </div>
+
+  <h2>三、自测验证（博主 4 个真实案例 + 切换逻辑）</h2>
+  <div class="card">
+    <table>
+      <tr><th>日期</th><th>博主标注</th><th>模块打分</th><th>辅助判定</th></tr>
+      <tr><td>12-08</td><td>修复 3/4（唯一可持有态）</td><td>修复 <b>3/4</b> ✓ · 过热 2/4 · 退潮 1/5</td><td>恐慌× 放量×（缩量反弹不加仓 → 仓位压至 70%）</td></tr>
+      <tr><td>12-09</td><td>冰点 1/4 / 退潮 0/5（无明确态）</td><td>分歧 2/4 · 退潮 2/5 · 修复 1/4 · 冰点 0/4</td><td>恐慌× 放量×</td></tr>
+      <tr><td>12-10</td><td>修复 2/4（最高但未确认）</td><td>修复 <b>3/4</b> · 分歧 3/4（本口径下达到确认线）</td><td>恐慌× 放量×（额比1.021未达放量1.2）</td></tr>
+      <tr><td>12-07</td><td>冰点 1/4 / 退潮 1/5（无明确态）</td><td>冰点 <b>1/4</b> ✓ · 退潮 3/5</td><td><b>恐慌✓</b>（跌停49≥20）→ 仓位压至 30%</td></tr>
+    </table>
+    <div class="note">
+      <b>切换逻辑验证（时间正序）：</b><br>
+      ① 12-07 退潮态 → 风控态 1 日<b>立即降级</b>（仓位 0.3）<br>
+      ② 12-11 强修复首日 → 仅记「候选 1/2 日」，<b>维持退潮、不切换</b><br>
+      ③ 12-12 强修复次日 → 连续 2 日确认，<b>切换至修复态</b>（仓位 1.0）
+    </div>
+    <div class="ok">
+      <b>差异说明：</b>12-10、12-09 的打分与博主略有出入，源于本次补齐了博主未给的辅助条件（分歧的上涨占比/炸板率区间、退潮的上涨占比阈值）。这类差异正是<b>必须用样本外数据审计校准</b>的对象，已在代码中全部标记为「待审计」。
+    </div>
+  </div>
+
+  <h2>四、如何接入工作台</h2>
+  <div class="card">
+    <ul>
+      <li>模块路径：<span class="path">output/wudim_data/emotion_state_machine.py</span>，阈值配置同步导出到 <span class="path">emotion_state_config.json</span>。</li>
+      <li><b>作为第六维 / 风险侧门控：</b>每日跑 <code>sm.update(snapshot)</code>，取返回的 <code>position_cap</code> 作为 <code>risk_management.RiskManager</code> 的仓位上限乘子（修复未放量×0.7、冰点×0.3、过热×0.6）。接口：<code>sm.get_position_gate()</code>。</li>
+      <li><b>与五维共振确认：</b>冰点/退潮态与 PCR、基差的反向信号同向时，才允许降仓；背离时降级为观察，避免单 sources 误触发。</li>
+      <li><b>数据接入：</b>涨停/跌停/上涨占比/额比/炸板率可由 AkShare（<code>stock_zt_pool_em</code> / <code>stock_xt_pool_em</code> / 行情）取数；MA20 位置复用现有 small_cap/dividend_lowvol 序列。</li>
+      <li><b>审计前置：</b>新信号进入实盘前必须走工作台既有 CSCV/PBO + 阈值敏感性 + 样本外检验；未通过则停留在观察层。</li>
+    </ul>
+  </div>
+
+  <div class="warn">
+    <b>合规提示：</b>本文为个人量化研究的方法论复现记录，阈值来自公开视频内容与通用技术做法的推断，不构成任何投资建议。市场有风险，决策需自担。
+  </div>
+
+  <div class="foot">情绪状态机阈值补齐 · WorkBuddy 工作台 · 2026-12-20</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "report_type": "weekly_parameter_monitor",
+  "generated_at": "2026-12-19 21:13:25",
+  "week": "2026-W50",
+  "summary": {
+    "overall_status": "needs_attention",
+    "key_findings": [
+      "样本内外表现一致，策略稳定",
+      "PBO风险中等，建议密切监控",
+      "参数配置可接受，建议微调"
+    ],
+    "action_items": [
+      "立即检查策略运行状态，考虑参数优化",
+      "胜率良好，信号逻辑有效"
+    ]
+  },
+  "detailed_analysis": {
+    "performance_metrics": {
+      "sharpe_ratio": 0,
+      "annual_return": 0.0854,
+      "max_drawdown": -0.2073,
+      "win_rate": 0.5328,
+      "trades": 16
+    },
+    "trend_analysis": {
+      "sample_vs_oos": {
+        "in_sample_sharpe": 0,
+        "oos_sharpe": 0,
+        "gap": 0
+      },
+      "pbo_risk": {
+        "pbo_strict": 0.25,
+        "pbo_rank": 0.375,
+        "risk_level": "medium"
+      }
+    },
+    "parameter_status": {
+      "window": 20,
+      "k": 2.0,
+      "optimization_status": "acceptable",
+      "stability_score": 0.375
+    }
+  },
+  "next_week_plan": {
+    "monitoring_focus": [
+      "夏普比率监控"
+    ],
+    "parameter_actions": [
+      "提高参数稳定性"
+    ],
+    "risk_management": []
+  }
+}

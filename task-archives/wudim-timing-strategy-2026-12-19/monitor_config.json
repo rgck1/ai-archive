@@ -1,0 +1,44 @@
+{
+  "performance_targets": {
+    "sharpe_ratio": {
+      "target": 0.7,
+      "warning": 0.5,
+      "critical": 0.3
+    },
+    "annual_return": {
+      "target": 0.1,
+      "warning": 0.05,
+      "critical": 0.0
+    },
+    "max_drawdown": {
+      "target": -0.2,
+      "warning": -0.25,
+      "critical": -0.3
+    },
+    "win_rate": {
+      "target": 0.5,
+      "warning": 0.45,
+      "critical": 0.4
+    },
+    "trades_per_year": {
+      "target": 20,
+      "warning": 10,
+      "critical": 5
+    }
+  },
+  "market_indicators": {
+    "volatility_threshold": 0.2,
+    "style_change_threshold": 0.15,
+    "fund_flow_threshold": 0.3
+  },
+  "monitoring_schedule": {
+    "daily_check": true,
+    "weekly_review": true,
+    "monthly_deep_dive": true,
+    "trigger_events": [
+      "continuous_losses",
+      "performance_drop",
+      "market_change"
+    ]
+  }
+}

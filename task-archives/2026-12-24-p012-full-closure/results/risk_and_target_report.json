@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "script": "risk_and_target_analysis.py",
+    "generated_at": "2026-12-25 11:59:56",
+    "capital": 100000.0,
+    "warmup_start": "2020-01-01",
+    "eval_start": "2021-01-04",
+    "end": "2026-12-24",
+    "cost_model": {
+      "commission_rate": 0.00025,
+      "min_commission": 5.0,
+      "slippage_rate_per_side": 0.0005,
+      "stamp_duty_sell_stock": 0.001,
+      "stamp_duty_etf": 0.0
+    },
+    "lot": 100,
+    "rebalance_threshold": 0.03,
+    "execution": "T日收盘信号 / T+1开盘成交 / 无未来函数 / 仅ffill不bfill",
+    "clean_rules": {
+      "adj": "qfq_only",
+      "history_basis": "full_history_before_slice",
+      "etf_max_jump": 0.3,
+      "etf_max_cum": 10.0,
+      "etf_min_first_px": 0.1,
+      "etf_min_days": 250,
+      "stock_max_jump": 0.3,
+      "stock_max_cum": 20.0,
+      "stock_min_first_px": 1.0,
+      "stock_min_days": 800,
+      "volume_unit": "shares_or_units_not_lots",
+      "volume_lot_batch_cutoff": "2019-12-31",
+      "forward_fill_only": true
+    },
+    "random_seed": 42,
+    "numpy_seed": 20261224,
+    "data_fingerprint": "f5f3f10f6d03c156",
+    "pool_size": 23,
+    "variants": [
+      "base",
+      "strict",
+      "strict_guard",
+      "strict_slip010",
+      "strict_slip020"
+    ],
+    "risk_guard": {
+      "warn_dd": -0.3,
+      "stop_dd": -0.4,
+      "cooldown_days": 60
+    },
+    "min_amount_ratio": 100.0,
+    "suspension_reject_days": 5,
+    "p0_engine_fixes": {
+      "participation_basis": "T日及前19日滚动均额（不再引用T+1全天成交额/成交量）",
+      "limit_rules": "主板10%/创业板科创板20%/北交所30%/ST主板5%/上市前5日无涨跌幅/ETF统一10%",
+      "st_basis": "当前名称ST清单保守近似，本地无历史ST/上市日期PIT面板",
+      "current_st_count_in_universe": 140
+    }
+  },
+  "strategies": {
+    "C_推荐组合_50股债50动量": {
+      "base": {
+        "total_return": 0.8569,
+        "annual_return": 0.1137,
+        "max_drawdown": -0.2679,
+        "volatility": 0.1741,
+        "sharpe": 0.591,
+        "calmar": 0.425,
+        "win_rate": 0.496,
+        "profit_loss_ratio": 2.014,
+        "round_trips": 752,
+        "total_orders": 1522,
+        "final_equity": 185693.22,
+        "avg_exposure": 0.953,
+        "double_path": {
+          "total_return": 0.8569,
+          "max_drawdown": -0.2679,
+          "first_year_double": false,
+          "any_3y_double": false,
+          "ever_double": true,
+          "first_double_date": "2026-01-09",
+          "days_to_double": 1216,
+          "pre_double_max_dd": -0.1856,
+          "pre_double_dd_median_to_hit": 0.0,
+          "rolling_1y_pct_ge_100": 0.0,
+          "rolling_1y_quantiles": {
+            "P5": -0.0784,
+            "P25": 0.044,
+            "P50": 0.1208,
+            "P75": 0.2369,
+            "P95": 0.4704
+          },
+          "rolling_1y_amount_10w": {
+            "P5": 92160.0,
+            "P25": 104400.0,
+            "P50": 112080.0,
+            "P75": 123690.0,
+            "P95": 147040.0
+          },
+          "max_consecutive_loss_months": 4,
+          "worst_rolling_1y": -0.1245,
+          "best_rolling_1y": 0.6663
+        },
+        "risk_events": []
+      },
+      "strict": {
+        "total_return": 0.8264,
+        "annual_return": 0.1105,
+        "max_drawdown": -0.2686,
+        "volatility": 0.1733,
+        "sharpe": 0.576,
+        "calmar": 0.411,
+        "win_rate": 0.5223,
+        "profit_loss_ratio": 1.78,
+        "round_trips": 649,
+        "total_orders": 1318,
+        "final_equity": 182639.91,
+        "avg_exposure": 0.9442,
+        "double_path": {
+          "total_return": 0.8264,
+          "max_drawdown": -0.2686,
+          "first_year_double": false,
+          "any_3y_double": false,
+          "ever_double": true,
+          "first_double_date": "2026-01-12",
+          "days_to_double": 1217,
+          "pre_double_max_dd": -0.1837,
+          "pre_double_dd_median_to_hit": 0.0,
+          "rolling_1y_pct_ge_100": 0.0,
+          "rolling_1y_quantiles": {
+            "P5": -0.0758,
+            "P25": 0.0485,
+            "P50": 0.1246,
+            "P75": 0.239,
+            "P95": 0.4707
+          },
+          "rolling_1y_amount_10w": {
+            "P5": 92420.0,
+            "P25": 104850.0,
+            "P50": 112460.0,
+            "P75": 123900.0,
+            "P95": 147070.0
+          },
+          "max_consecutive_loss_months": 4,
+          "worst_rolling_1y": -0.1223,
+          "best_rolling_1y": 0.6711
+        },
+        "risk_events": []
+      },
+      "strict_guard": {
+        "total_return": 0.8264,
+        "annual_return": 0.1105,
+        "max_drawdown": -0.2686,
+        "volatility": 0.1733,
+        "sharpe": 0.576,
+        "calmar": 0.411,
+        "win_rate": 0.5223,
+        "profit_loss_ratio": 1.78,
+        "round_trips": 649,
+        "total_orders": 1318,
+        "final_equity": 182639.91,
+        "avg_exposure": 0.9442,
+        "double_path": {
+          "total_return": 0.8264,
+          "max_drawdown": -0.2686,
+          "first_year_double": false,
+          "any_3y_double": false,
+          "ever_double": true,
+          "first_double_date": "2026-01-12",
+          "days_to_double": 1217,
+          "pre_double_max_dd": -0.1837,
+          "pre_double_dd_median_to_hit": 0.0,
+          "rolling_1y_pct_ge_100": 0.0,
+          "rolling_1y_quantiles": {
+            "P5": -0.0758,
+            "P25": 0.0485,
+            "P50": 0.1246,
+            "P75": 0.239,
+            "P95": 0.4707
+          },
+          "rolling_1y_amount_10w": {
+            "P5": 92420.0,
+            "P25": 104850.0,
+            "P50": 112460.0,
+            "P75": 123900.0,
+            "P95": 147070.0
+          },
+          "max_consecutive_loss_months": 4,
+          "worst_rolling_1y": -0.1223,
+          "best_rolling_1y": 0.6711
+        },
+        "risk_events": []
+      },
+      "strict_slip010": {
+        "total_return": 0.7841,
+        "annual_return": 0.106,
+        "max_drawdown": -0.2695,
+        "volatility": 0.1733,
+        "sharpe": 0.553,
+        "calmar": 0.393,
+        "win_rate": 0.5247,
+        "profit_loss_ratio": 1.701,
+        "round_trips": 608,
+        "total_orders": 1222,
+        "final_equity": 178411.92,
+        "avg_exposure": 0.9469,
+        "double_path": {
+          "total_return": 0.7841,
+          "max_drawdown": -0.2695,
+          "first_year_double": false,
+          "any_3y_double": false,
+          "ever_double": true,
+          "first_double_date": "2026-02-04",
+          "days_to_double": 1234,
+          "pre_double_max_dd": -0.1858,
+          "pre_double_dd_median_to_hit": 0.0,
+          "rolling_1y_pct_ge_100": 0.0,
+          "rolling_1y_quantiles": {
+            "P5": -0.0798,
+            "P25": 0.0454,
+            "P50": 0.1199,
+            "P75": 0.2321,
+            "P95": 0.4621
+          },
+          "rolling_1y_amount_10w": {
+            "P5": 92020.0,
+            "P25": 104540.0,
+            "P50": 111990.0,
+            "P75": 123210.0,
+            "P95": 146210.0
+          },
+          "max_consecutive_loss_months": 4,
+          "worst_rolling_1y": -0.1259,
+          "best_rolling_1y": 0.6637
+        },
+        "risk_events": []
+      },
+      "strict_slip020": {
+        "total_return": 0.6969,
+        "annual_return": 0.0964,
+        "max_drawdown": -0.2702,
+        "volatility": 0.173,
+        "sharpe": 0.503,
+        "calmar": 0.357,
+        "win_rate": 0.5248,
+        "profit_loss_ratio": 1.604,
+        "round_trips": 545,
+        "total_orders": 1087,
+        "final_equity": 169687.17,
+        "avg_exposure": 0.9501,
+        "double_path": {
+          "total_return": 0.6969,
+          "max_drawdown": -0.2702,
+          "first_year_double": false,
+          "any_3y_double": false,
+          "ever_double": true,
+          "first_double_date": "2026-03-02",
+          "days_to_double": 1246,
+          "pre_double_max_dd": -0.1905,
+          "pre_double_dd_median_to_hit": 0.0,
+          "rolling_1y_pct_ge_100": 0.0,
+          "rolling_1y_quantiles": {
+            "P5": -0.0883,
+            "P25": 0.0372,
+            "P50": 0.1117,
+            "P75": 0.2225,
+            "P95": 0.4457
+          },
+          "rolling_1y_amount_10w": {
+            "P5": 91170.0,
+            "P25": 103720.0,
+            "P50": 111170.0,
+            "P75": 122250.0,
+            "P95": 144570.0
+          },
+          "max_consecutive_loss_months": 4,
+          "worst_rolling_1y": -0.1325,
+          "best_rolling_1y": 0.6477
+        },
+        "risk_events": []
+      }
+    },
+    "B0_ETF动量25日月频Top1": {
+      "base": {
+        "total_return": 2.6252,
+        "annual_return": 0.2512,
+        "max_drawdown": -0.4092,
+        "volatility": 0.2831,
+        "sharpe": 0.862,
+        "calmar": 0.614,
+        "win_rate": 0.58,
+        "profit_loss_ratio": 1.716,
+        "round_trips": 50,
+        "total_orders": 101,
+        "final_equity": 362515.02,
+        "avg_exposure": 0.9571,
+        "double_path": {
+          "total_return": 2.6252,
+          "max_drawdown": -0.4092,
+          "first_year_double": false,
+          "any_3y_double": false,
+          "ever_double": true,
+          "first_double_date": "2024-09-27",
+          "days_to_double": 906,
+          "pre_double_max_dd": -0.2602,
+          "pre_double_dd_median_to_hit": 0.0,
+          "rolling_1y_pct_ge_100": 0.0201,
+          "rolling_1y_quantiles": {
+            "P5": -0.0563,
+            "P25": 0.1387,
+            "P50": 0.2848,
+            "P75": 0.4361,
+            "P95": 0.9067
+          },
+          "rolling_1y_amount_10w": {
+            "P5": 94370.0,
+            "P25": 113870.0,
+            "P50": 128480.0,
+            "P75": 143610.0,
+            "P95": 190670.0
+          },
+          "max_consecutive_loss_months": 4,
+          "worst_rolling_1y": -0.1143,
+          "best_rolling_1y": 1.372
+        },
+        "risk_events": []
+      },
+      "strict": {
+        "total_return": 2.6135,
+        "annual_return": 0.2505,
+        "max_drawdown": -0.2752,
+        "volatility": 0.2524,
+        "sharpe": 0.933,
+        "calmar": 0.91,
+        "win_rate": 0.5745,
+        "profit_loss_ratio": 1.76,
+        "round_trips": 47,
+        "total_orders": 95,
+        "final_equity": 361350.09,
+        "avg_exposure": 0.8845,
+        "double_path": {
+          "total_return": 2.6135,
+          "max_drawdown": -0.2752,
+          "first_year_double": false,
+          "any_3y_double": false,
+          "ever_double": true,
+          "first_double_date": "2024-09-27",
+          "days_to_double": 906,
+          "pre_double_max_dd": -0.264,
+          "pre_double_dd_median_to_hit": 0.0,
+          "rolling_1y_pct_ge_100": 0.0017,
+          "rolling_1y_quantiles": {
+            "P5": -0.0604,
+            "P25": 0.1385,
+            "P50": 0.2843,
+            "P75": 0.4357,
+            "P95": 0.7744
+          },
+          "rolling_1y_amount_10w": {
+            "P5": 93960.0,
+            "P25": 113850.0,
+            "P50": 128430.0,
+            "P75": 143570.0,
+            "P95": 177440.0
+          },
+          "max_consecutive_loss_months": 4,
+          "worst_rolling_1y": -0.1189,
+          "best_rolling_1y": 1.0132
+        },
+        "risk_events": []
+      },
+      "strict_guard": {
+        "total_return": 2.6135,
+        "annual_return": 0.2505,
+        "max_drawdown": -0.2752,
+        "volatility": 0.2524,
+        "sharpe": 0.933,
+        "calmar": 0.91,
+        "win_rate": 0.5745,
+        "profit_loss_ratio": 1.76,
+        "round_trips": 47,
+        "total_orders": 95,
+        "final_equity": 361350.09,
+        "avg_exposure": 0.8845,
+        "double_path": {
+          "total_return": 2.6135,
+          "max_drawdown": -0.2752,
+          "first_year_double": false,
+          "any_3y_double": false,
+          "ever_double": true,
+          "first_double_date": "2024-09-27",
+          "days_to_double": 906,
+          "pre_double_max_dd": -0.264,
+          "pre_double_dd_median_to_hit": 0.0,
+          "rolling_1y_pct_ge_100": 0.0017,
+          "rolling_1y_quantiles": {
+            "P5": -0.0604,
+            "P25": 0.1385,
+            "P50": 0.2843,
+            "P75": 0.4357,
+            "P95": 0.7744
+          },
+          "rolling_1y_amount_10w": {
+            "P5": 93960.0,
+            "P25": 113850.0,
+            "P50": 128430.0,
+            "P75": 143570.0,
+            "P95": 177440.0
+          },
+          "max_consecutive_loss_months": 4,
+          "worst_rolling_1y": -0.1189,
+          "best_rolling_1y": 1.0132
+        },
+        "risk_events": []
+      },
+      "strict_slip010": {
+        "total_return": 2.4474,
+        "annual_return": 0.2403,
+        "max_drawdown": -0.2774,
+        "volatility": 0.2525,
+        "sharpe": 0.9,
+        "calmar": 0.866,
+        "win_rate": 0.5745,
+        "profit_loss_ratio": 1.699,
+        "round_trips": 47,
+        "total_orders": 95,
+        "final_equity": 344738.95,
+        "avg_exposure": 0.8831,
+        "double_path": {
+          "total_return": 2.4474,
+          "max_drawdown": -0.2774,
+          "first_year_double": false,
+          "any_3y_double": false,
+          "ever_double": true,
+          "first_double_date": "2024-09-30",
+          "days_to_double": 907,
+          "pre_double_max_dd": -0.2677,
+          "pre_double_dd_median_to_hit": 0.0,
+          "rolling_1y_pct_ge_100": 0.0,
+          "rolling_1y_quantiles": {
+            "P5": -0.0678,
+            "P25": 0.1283,
+            "P50": 0.2722,
+            "P75": 0.4246,
+            "P95": 0.7551
+          },
+          "rolling_1y_amount_10w": {
+            "P5": 93220.0,
+            "P25": 112830.0,
+            "P50": 127220.0,
+            "P75": 142460.0,
+            "P95": 175510.0
+          },
+          "max_consecutive_loss_months": 4,
+          "worst_rolling_1y": -0.1256,
+          "best_rolling_1y": 0.9918
+        },
+        "risk_events": []
+      },
+      "strict_slip020": {
+        "total_return": 2.1402,
+        "annual_return": 0.2204,
+        "max_drawdown": -0.2819,
+        "volatility": 0.2527,
+        "sharpe": 0.835,
+        "calmar": 0.782,
+        "win_rate": 0.5532,
+        "profit_loss_ratio": 1.726,
+        "round_trips": 47,
+        "total_orders": 95,
+        "final_equity": 314022.1,
+        "avg_exposure": 0.8841,
+        "double_path": {
+          "total_return": 2.1402,
+          "max_drawdown": -0.2819,
+          "first_year_double": false,
+          "any_3y_double": false,
+          "ever_double": true,
+          "first_double_date": "2024-10-08",
+          "days_to_double": 908,
+          "pre_double_max_dd": -0.2752,
+          "pre_double_dd_median_to_hit": 0.0,
+          "rolling_1y_pct_ge_100": 0.0,
+          "rolling_1y_quantiles": {
+            "P5": -0.0837,
+            "P25": 0.11,
+            "P50": 0.2518,
+            "P75": 0.4017,
+            "P95": 0.7172
+          },
+          "rolling_1y_amount_10w": {
+            "P5": 91630.0,
+            "P25": 111000.0,
+            "P50": 125180.0,
+            "P75": 140170.0,
+            "P95": 171720.0
+          },
+          "max_consecutive_loss_months": 4,
+          "worst_rolling_1y": -0.1387,
+          "best_rolling_1y": 0.9498
+        },
+        "risk_events": []
+      }
+    }
+  },
+  "comparison": {
+    "C_推荐组合_50股债50动量": {
+      "max_dd_improvement": 0.0,
+      "return_delta": 0.0,
+      "tail_worst_1y_delta": 0.0
+    },
+    "B0_ETF动量25日月频Top1": {
+      "max_dd_improvement": 0.0,
+      "return_delta": 0.0,
+      "tail_worst_1y_delta": 0.0
+    }
+  }
+}

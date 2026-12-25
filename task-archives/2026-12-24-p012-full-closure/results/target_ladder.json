@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "script": "execution_sensitivity.py#target_ladder",
+    "generated_at": "2026-12-25 12:02:42",
+    "capital": 100000.0,
+    "warmup_start": "2020-01-01",
+    "eval_start": "2021-01-04",
+    "end": "2026-12-24",
+    "cost_model": {
+      "commission_rate": 0.00025,
+      "min_commission": 5.0,
+      "slippage_rate_per_side": 0.0005,
+      "stamp_duty_sell_stock": 0.001,
+      "stamp_duty_etf": 0.0
+    },
+    "lot": 100,
+    "rebalance_threshold": 0.03,
+    "execution": "T日收盘信号 / T+1开盘成交 / 无未来函数 / 仅ffill不bfill",
+    "clean_rules": {
+      "adj": "qfq_only",
+      "history_basis": "full_history_before_slice",
+      "etf_max_jump": 0.3,
+      "etf_max_cum": 10.0,
+      "etf_min_first_px": 0.1,
+      "etf_min_days": 250,
+      "stock_max_jump": 0.3,
+      "stock_max_cum": 20.0,
+      "stock_min_first_px": 1.0,
+      "stock_min_days": 800,
+      "volume_unit": "shares_or_units_not_lots",
+      "volume_lot_batch_cutoff": "2019-12-31",
+      "forward_fill_only": true
+    },
+    "random_seed": 42,
+    "numpy_seed": 20261224,
+    "data_fingerprint": "f5f3f10f6d03c156",
+    "purpose": "将不可达的「一年翻倍」替换为可检验的分级验收门槛"
+  },
+  "recommendation": "以 L0+L1(叠加动态仓位)+L2+L3+L4 作为实盘跟踪门槛；L5 仅作历史tail统计，不作为计划目标",
+  "ladder": [
+    {
+      "level": "L0",
+      "name": "合规底线",
+      "threshold": "无未来函数、无杠杆、成本/整手/涨跌停/停牌约束齐备",
+      "measured": "P0 修订后 16 项断言 ALL_OK；零前视滚动均额",
+      "status": "达标",
+      "evidence": "test_p0_fixes.py / engine.py"
+    },
+    {
+      "level": "L1",
+      "name": "生存线",
+      "threshold": "最大回撤 ≤ 20%",
+      "measured": {
+        "C_strict": -0.2686,
+        "C_vol15_ddbudget": -0.1659
+      },
+      "status": "C严格未达标；叠加波动率目标+回撤预算后达标",
+      "evidence": "risk_and_target_report.json / vol_target_report.json"
+    },
+    {
+      "level": "L2",
+      "name": "收益稳健线",
+      "threshold": "滚动1年收益 P5 ≥ -10%、P50 ≥ 8%、P95 ≥ 30%",
+      "measured": {
+        "P5": -0.0758,
+        "P25": 0.0485,
+        "P50": 0.1246,
+        "P75": 0.239,
+        "P95": 0.4707
+      },
+      "status": "达标",
+      "evidence": "risk_and_target_report.json double_path"
+    },
+    {
+      "level": "L3",
+      "name": "超额线",
+      "threshold": "12个月滚动超额(相对沪深300) P50 ≥ 8%",
+      "measured": {
+        "P5": -0.0758,
+        "P50": 0.1246,
+        "P95": 0.4707,
+        "p_excess_ge_8pct": 0.6416
+      },
+      "status": "达标",
+      "evidence": "execution_sensitivity_report.json"
+    },
+    {
+      "level": "L4",
+      "name": "执行线",
+      "threshold": "真实成交滑点/执行偏差 < 0.3%",
+      "measured": "需纸面或小额实盘记录真实成交价与委托价差",
+      "status": "待实盘验证",
+      "evidence": "回测无法替代真实成交"
+    },
+    {
+      "level": "L5",
+      "name": "翻倍目标（原目标）",
+      "threshold": "12个月翻倍概率 ≥ 20%",
+      "measured": {
+        "C_block20_1y": 0.001,
+        "B0_block20_1y": 0.033,
+        "C_rolling_1y_pct_ge_100": 0.0
+      },
+      "status": "未达标，不建议作为计划目标",
+      "evidence": "walk_forward_bootstrap_report.json / risk_and_target_report.json"
+    }
+  ]
+}

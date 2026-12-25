@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>回流段资金持续性分析 · 历史补数脚本</title>
+<style>
+body{font-family:-apple-system,"Segoe UI",sans-serif;background:#f5f6f8;color:#1a1a1a;padding:32px;max-width:1080px;margin:auto;line-height:1.65}
+h1{font-size:25px;margin-bottom:6px}
+h2{font-size:18px;margin-top:34px;border-left:4px solid #d32f2f;padding-left:10px}
+h3{font-size:15px;margin-top:22px;color:#333}
+.sub{color:#666;font-size:13px;margin-bottom:20px}
+.stats{display:flex;gap:14px;margin:20px 0;flex-wrap:wrap}
+.card{background:#fff;border-radius:10px;padding:15px 20px;box-shadow:0 1px 4px rgba(0,0,0,.08);min-width:120px}
+.card b{font-size:22px;display:block;color:#d32f2f}
+.card.g b{color:#2e7d32}.card.o b{color:#e65100}.card.b b{color:#1565c0}
+.card span{font-size:12px;color:#666}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.08);margin:12px 0}
+th,td{padding:9px 11px;text-align:left;font-size:13px;border-bottom:1px solid #eee}
+th{background:#fafafa;font-weight:600}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:#d32f2f}.neg{color:#2e7d32}
+.note{background:#fff8e1;border-left:4px solid #ffb300;padding:12px 16px;font-size:13px;border-radius:6px;margin:16px 0}
+.ok{background:#e8f5e9;border-left:4px solid #2e7d32;padding:12px 16px;font-size:13px;border-radius:6px;margin:16px 0}
+.crit{background:#ffebee;border-left:4px solid #c62828;padding:12px 16px;font-size:13px;border-radius:6px;margin:16px 0}
+.info{background:#e3f2fd;border-left:4px solid #1565c0;padding:12px 16px;font-size:13px;border-radius:6px;margin:16px 0}
+code{background:#eef1f5;padding:2px 6px;border-radius:4px;font-size:12px}
+pre{background:#263238;color:#eceff1;padding:14px 18px;border-radius:8px;font-size:12px;overflow-x:auto;line-height:1.6}
+.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:16px 0}
+.step{background:#fff;border:1px solid #ddd;border-radius:8px;padding:10px 14px;font-size:13px;flex:1;min-width:140px}
+.step b{display:block;color:#d32f2f;margin-bottom:4px}
+.arrow{color:#999;font-size:18px}
+.foot{color:#888;font-size:12px;margin-top:28px;border-top:1px solid #ddd;padding-top:14px}
+.badge{display:inline-block;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:600}
+.b-ok{background:#e8f5e9;color:#2e7d32}.b-warn{background:#fff3e0;color:#e65100}.b-info{background:#e3f2fd;color:#1565c0}
+</style>
+</head>
+<body>
+
+<h1>回流段资金持续性分析 · 历史补数脚本</h1>
+<div class="sub">生成时间：2026-12-20 · 两项交付：① 10/20 日回流段持续性验证 ② 东财历史补数脚本（限流恢复即跑）</div>
+
+<h2>一、为什么要做这次差分分析</h2>
+<div class="note">
+上一版报告说银行/白酒/电力是"短线流出、中线承接、当日回流"——但这是<b>定性描述</b>，没有验证。
+本次用 3/5/10/20 日累计净额做<b>周期差分</b>，还原出各时间段的真实增量资金，
+回答一个关键问题：10/20 日的回流到底是<b>真·持续承接</b>，还是<b>单段脉冲</b>？
+</div>
+
+<h2>二、口径自检（先验证方法可靠）</h2>
+<p style="font-size:14px">差分成立的前提是"阶段净额为累计值"。我最初用净额绝对值比判断，得出"口径存疑"——
+但这是<b>错误判据</b>（净额有正负抵消，绝对值比会失真）。改用<b>阶段涨跌幅是否随周期单调放大</b>验证：</p>
+<div class="ok">
+<b>✓ 累计特征确认：</b>阶段涨跌幅绝对值中位数 3日 1.7% → 20日 2.6%（×1.5），随周期放大，符合累计口径。
+因此净额差分还原方法可用。
+</div>
+<p style="font-size:13px;color:#666">差分公式：<code>6-10日段 = P10 − P5</code>、<code>11-20日段 = P20 − P10</code>（P=阶段累计净额，亿元）</p>
+
+<h2>三、核心结果：只有银行是真·持续承接</h2>
+<div class="stats">
+  <div class="card"><b>银行</b><span>持续承接</span></div>
+  <div class="card o"><b>白酒</b><span>单点回流</span></div>
+  <div class="card o"><b>电力</b><span>单点回流</span></div>
+  <div class="card b"><b>6/90</b><span>持续承接板块</span></div>
+</div>
+
+<h3>时间段增量还原（单位：亿元）</h3>
+<table>
+<tr><th>板块</th><th class="num">当日</th><th class="num">近3日</th><th class="num">4-5日</th><th class="num">6-10日 ★</th><th class="num">11-20日 ★</th><th>持续性判定</th></tr>
+<tr>
+<td><b>银行</b></td>
+<td class="num pos">+17.87</td><td class="num neg">−14.25</td><td class="num pos">+2.36</td>
+<td class="num pos"><b>+28.42</b></td><td class="num pos"><b>+26.59</b></td>
+<td><span class="badge b-ok">持续承接</span> 双段正、集中度52%</td>
+</tr>
+<tr>
+<td><b>白酒</b></td>
+<td class="num pos">+5.54</td><td class="num neg">−5.56</td><td class="num neg">−0.90</td>
+<td class="num pos"><b>+27.96</b></td><td class="num neg"><b>−15.92</b></td>
+<td><span class="badge b-warn">单点回流</span> 仅6-10日正</td>
+</tr>
+<tr>
+<td><b>电力</b></td>
+<td class="num pos">+3.05</td><td class="num neg">−17.66</td><td class="num pos">+41.37</td>
+<td class="num neg"><b>−40.98</b></td><td class="num pos"><b>+24.17</b></td>
+<td><span class="badge b-warn">单点回流</span> 段间反复</td>
+</tr>
+</table>
+
+<div class="crit">
+<b>⚠️ 对上一版结论的修正：</b>上一版说"三板块 100% 价值防御 → 红利低波信号确认"。
+差分后需细化：<b>银行的承接是真持续的</b>（两个中线窗口都大幅流入、段间分散）；
+<b>白酒/电力只是单点回流</b>（一个窗口流入、另一个流出，段间反复）。
+所以<b>红利信号主要由银行支撑</b>，证据强度从"三板块共振"降为"银行主导 + 白酒/电力辅助"。
+</div>
+
+<h3>持续性分档规则</h3>
+<table>
+<tr><th>分档</th><th>判定条件</th><th>含义</th></tr>
+<tr><td><span class="badge b-ok">持续承接</span></td><td>6-10日段与11-20日段均&gt;0，且最大单段占比≤80%</td><td>两个中线窗口都在流入、不靠单段撑 → 真吸筹</td></tr>
+<tr><td><span class="badge b-warn">脉冲式回流</span></td><td>两段均&gt;0，但最大单段占比&gt;80%</td><td>靠一段撑起，持续性存疑</td></tr>
+<tr><td><span class="badge b-warn">单点回流</span></td><td>仅一段&gt;0</td><td>中期只有一个窗口流入</td></tr>
+<tr><td>中期无承接</td><td>两段均≤0</td><td>当日回流仅短线脉冲</td></tr>
+</table>
+<p style="font-size:13px;color:#666">全市场分布：单点回流 77 / 持续承接 6 / 脉冲式回流 3 / 中期无承接 4。
+持续承接仅 7% 板块，其中银行是唯一的价值/防御板块（其余为医疗服务/房地产/旅游及酒店/计算机设备/软件开发）——
+<b>进一步凸显银行作为退潮日核心承接资产的独特性</b>。</p>
+
+<h2>四、历史补数脚本（限流恢复即跑）</h2>
+<div class="info">
+<b>探测结果：</b>东财历史接口 <code>stock_fund_flow_sector_hist_em</code> 目前<b>仍限流</b>（probe 退出码 2）。
+脚本已写好待命，不反复空转。限流恢复后一条命令即可启动全量抓取。
+</div>
+
+<h3>脚本能力</h3>
+<table>
+<tr><th>能力</th><th>说明</th></tr>
+<tr><td><code>--probe</code></td><td>单次探测限流是否恢复（恢复返回 0 / 仍限流返回 2 / 其他错误 3）</td></tr>
+<tr><td>断点续抓</td><td>逐行业落盘 <code>sector_fund_history/&lt;行业&gt;.csv</code>，已抓够 60 行的自动跳过</td></tr>
+<tr><td>限速 + 退避</td><td>默认请求间隔 1.5s；遇限流退避 300/600/1200s，三次仍失败则保存进度退出</td></tr>
+<tr><td>panel 聚合</td><td>抓完合成 <code>sector_fund_history_panel.csv</code>（日期×行业的主力净额矩阵，亿元）</td></tr>
+<tr><td>字段完整</td><td>日级主力/超大单/大单/中单/小单净额（元→亿元），供 CSCV/PBO 审计</td></tr>
+</table>
+
+<h3>运行方式</h3>
+<pre># 1. 先探测限流是否恢复
+cd output/wudim_data
+D:/Software/venvs/asr/Scripts/python.exe fetch_sector_fund_history.py --probe
+
+# 2. 恢复后全量抓（断点续抓，90 行业）
+D:/Software/venvs/asr/Scripts/python.exe fetch_sector_fund_history.py
+
+# 3. 只想先抓重点行业
+D:/Software/venvs/asr/Scripts/python.exe fetch_sector_fund_history.py --sectors 银行,白酒,电力
+
+# 4. 抓完后重新做严格持续性分析（替代截面近似）
+D:/Software/venvs/asr/Scripts/python.exe continuity_analysis.py
+</pre>
+
+<div class="note">
+<b>为什么需要历史序列：</b>本次差分是<b>截面回看近似</b>（用累计净额差还原时间段），
+能判断"哪个窗口在流入"但无法验证"逐日是否平滑持续"。东财 hist 的日序列到位后，
+可计算连续流入天数、回流段的日度稳定性，做真正的持续性统计与 CSCV/PBO 审计。
+</div>
+
+<h2>五、改动与交付</h2>
+<table>
+<tr><th>文件</th><th>类型</th><th>说明</th></tr>
+<tr><td><code>fetch_sector_fund_history.py</code></td><td>新增</td><td>东财历史补数脚本，支持 probe/断点续抓/退避/panel 聚合</td></tr>
+<tr><td><code>continuity_analysis.py</code></td><td>新增</td><td>周期差分持续性分析，含口径自检与四档判定</td></tr>
+<tr><td><code>continuity_analysis_result.json</code></td><td>新增结果</td><td>重点板块差分明细 + 持续性分档 + 全市场分布</td></tr>
+<tr><td><code>sector_dip_accum.py</code></td><td>更新</td><td>caveat 补入"仅银行真持续"的修正说明</td></tr>
+</table>
+
+<div class="crit">
+<b>⚠️ 状态提醒：</b>
+1. 本次持续性结论基于<b>截面差分近似</b>，口径自检通过但仍是回看还原，非逐日真实序列；
+2. 板块维度仍停留<b>观察层</b>，未通过 CSCV/PBO（历史数据不足）；
+3. 持续承接阈值（单段占比 80%）为常见做法补齐，待审计；
+4. 历史补数脚本已就绪，限流恢复后运行即可解锁严格审计。
+</div>
+
+<div class="foot">
+数据来源：同花顺行业资金流阶段排行（累计净额，亿元）· 差分公式与口径自检见正文 · 方法论来源：博主「互相学习岂不快哉」。<br>
+本报告为量化研究复现，仅供个人学习，不构成投资建议。
+</div>
+
+</body>
+</html>

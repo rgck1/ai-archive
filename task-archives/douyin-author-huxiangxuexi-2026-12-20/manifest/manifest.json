@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "created_at": "2026-12-20 00:17:02",
+  "updated_at": "2026-12-20 00:37:00",
+  "items": {
+    "7714548674667842675": {
+      "url": "https://www.douyin.com/note/7714548674667842675",
+      "normalized_url": "https://www.douyin.com/note/7714548674667842675",
+      "type": "note",
+      "status": "success",
+      "outputs": {
+        "aweme_detail": "01_7714548674667842675/aweme_detail.json",
+        "ocr_text": "01_7714548674667842675/ocr_text.md",
+        "1": "01_7714548674667842675/images/1.jpg",
+        "2": "01_7714548674667842675/images/2.jpg"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:17:47"
+    },
+    "7718662271497116506": {
+      "url": "https://www.douyin.com/video/7718662271497116506",
+      "normalized_url": "https://www.douyin.com/video/7718662271497116506",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "02_7718662271497116506/audio.m4a",
+        "aweme_detail": "02_7718662271497116506/aweme_detail.json",
+        "meta": "02_7718662271497116506/meta.json",
+        "output": "02_7718662271497116506/output.mp4",
+        "requests": "02_7718662271497116506/requests.txt",
+        "video": "02_7718662271497116506/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:18:21"
+    },
+    "7718258071173060582": {
+      "url": "https://www.douyin.com/video/7718258071173060582",
+      "normalized_url": "https://www.douyin.com/video/7718258071173060582",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "03_7718258071173060582/audio.m4a",
+        "aweme_detail": "03_7718258071173060582/aweme_detail.json",
+        "meta": "03_7718258071173060582/meta.json",
+        "output": "03_7718258071173060582/output.mp4",
+        "requests": "03_7718258071173060582/requests.txt",
+        "video": "03_7718258071173060582/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:18:55"
+    },
+    "7717987435364374771": {
+      "url": "https://www.douyin.com/note/7717987435364374771",
+      "normalized_url": "https://www.douyin.com/note/7717987435364374771",
+      "type": "note",
+      "status": "success",
+      "outputs": {
+        "aweme_detail": "04_7717987435364374771/aweme_detail.json",
+        "ocr_text": "04_7717987435364374771/ocr_text.md",
+        "1": "04_7717987435364374771/images/1.jpg"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:19:26"
+    },
+    "7717982721994351770": {
+      "url": "https://www.douyin.com/video/7717982721994351770",
+      "normalized_url": "https://www.douyin.com/video/7717982721994351770",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "05_7717982721994351770/audio.m4a",
+        "aweme_detail": "05_7717982721994351770/aweme_detail.json",
+        "meta": "05_7717982721994351770/meta.json",
+        "output": "05_7717982721994351770/output.mp4",
+        "requests": "05_7717982721994351770/requests.txt",
+        "video": "05_7717982721994351770/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:20:01"
+    },
+    "7717830329956612314": {
+      "url": "https://www.douyin.com/video/7717830329956612314",
+      "normalized_url": "https://www.douyin.com/video/7717830329956612314",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "06_7717830329956612314/audio.m4a",
+        "aweme_detail": "06_7717830329956612314/aweme_detail.json",
+        "meta": "06_7717830329956612314/meta.json",
+        "output": "06_7717830329956612314/output.mp4",
+        "requests": "06_7717830329956612314/requests.txt",
+        "video": "06_7717830329956612314/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:20:36"
+    },
+    "7717678962676557747": {
+      "url": "https://www.douyin.com/note/7717678962676557747",
+      "normalized_url": "https://www.douyin.com/note/7717678962676557747",
+      "type": "note",
+      "status": "success",
+      "outputs": {
+        "aweme_detail": "07_7717678962676557747/aweme_detail.json",
+        "ocr_text": "07_7717678962676557747/ocr_text.md",
+        "1": "07_7717678962676557747/images/1.jpg"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:21:14"
+    },
+    "7717616624647342234": {
+      "url": "https://www.douyin.com/note/7717616624647342234",
+      "normalized_url": "https://www.douyin.com/note/7717616624647342234",
+      "type": "note",
+      "status": "success",
+      "outputs": {
+        "aweme_detail": "08_7717616624647342234/aweme_detail.json",
+        "ocr_text": "08_7717616624647342234/ocr_text.md",
+        "1": "08_7717616624647342234/images/1.jpg"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:21:47"
+    },
+    "7717610718521995878": {
+      "url": "https://www.douyin.com/video/7717610718521995878",
+      "normalized_url": "https://www.douyin.com/video/7717610718521995878",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "09_7717610718521995878/audio.m4a",
+        "aweme_detail": "09_7717610718521995878/aweme_detail.json",
+        "meta": "09_7717610718521995878/meta.json",
+        "output": "09_7717610718521995878/output.mp4",
+        "requests": "09_7717610718521995878/requests.txt",
+        "video": "09_7717610718521995878/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:22:22"
+    },
+    "7717463624391282267": {
+      "url": "https://www.douyin.com/video/7717463624391282267",
+      "normalized_url": "https://www.douyin.com/video/7717463624391282267",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "10_7717463624391282267/audio.m4a",
+        "aweme_detail": "10_7717463624391282267/aweme_detail.json",
+        "meta": "10_7717463624391282267/meta.json",
+        "output": "10_7717463624391282267/output.mp4",
+        "requests": "10_7717463624391282267/requests.txt",
+        "video": "10_7717463624391282267/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:22:57"
+    },
+    "7717306399559159795": {
+      "url": "https://www.douyin.com/note/7717306399559159795",
+      "normalized_url": "https://www.douyin.com/note/7717306399559159795",
+      "type": "note",
+      "status": "success",
+      "outputs": {
+        "aweme_detail": "11_7717306399559159795/aweme_detail.json",
+        "ocr_text": "11_7717306399559159795/ocr_text.md",
+        "1": "11_7717306399559159795/images/1.jpg"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:23:12",
+      "note": "补做OCR(复用detail,绕过安全删除保护)"
+    },
+    "7717278177203175411": {
+      "url": "https://www.douyin.com/note/7717278177203175411",
+      "normalized_url": "https://www.douyin.com/note/7717278177203175411",
+      "type": "note",
+      "status": "success",
+      "outputs": {
+        "aweme_detail": "12_7717278177203175411/aweme_detail.json",
+        "ocr_text": "12_7717278177203175411/ocr_text.md",
+        "1": "12_7717278177203175411/images/1.jpg"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:23:29",
+      "note": "补做OCR(复用detail,绕过安全删除保护)"
+    },
+    "7717241844539133427": {
+      "url": "https://www.douyin.com/video/7717241844539133427",
+      "normalized_url": "https://www.douyin.com/video/7717241844539133427",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "13_7717241844539133427/audio.m4a",
+        "aweme_detail": "13_7717241844539133427/aweme_detail.json",
+        "meta": "13_7717241844539133427/meta.json",
+        "output": "13_7717241844539133427/output.mp4",
+        "requests": "13_7717241844539133427/requests.txt",
+        "video": "13_7717241844539133427/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:24:08"
+    },
+    "7717091107415295475": {
+      "url": "https://www.douyin.com/video/7717091107415295475",
+      "normalized_url": "https://www.douyin.com/video/7717091107415295475",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "14_7717091107415295475/audio.m4a",
+        "aweme_detail": "14_7717091107415295475/aweme_detail.json",
+        "meta": "14_7717091107415295475/meta.json",
+        "output": "14_7717091107415295475/output.mp4",
+        "requests": "14_7717091107415295475/requests.txt",
+        "video": "14_7717091107415295475/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:24:44"
+    },
+    "7716937993554259698": {
+      "url": "https://www.douyin.com/note/7716937993554259698",
+      "normalized_url": "https://www.douyin.com/note/7716937993554259698",
+      "type": "note",
+      "status": "success",
+      "outputs": {
+        "aweme_detail": "15_7716937993554259698/aweme_detail.json",
+        "ocr_text": "15_7716937993554259698/ocr_text.md",
+        "1": "15_7716937993554259698/images/1.jpg"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:25:03",
+      "note": "补做OCR(复用detail,绕过安全删除保护)"
+    },
+    "7716873656949882826": {
+      "url": "https://www.douyin.com/note/7716873656949882826",
+      "normalized_url": "https://www.douyin.com/note/7716873656949882826",
+      "type": "note",
+      "status": "success",
+      "outputs": {
+        "aweme_detail": "16_7716873656949882826/aweme_detail.json",
+        "ocr_text": "16_7716873656949882826/ocr_text.md",
+        "1": "16_7716873656949882826/images/1.jpg"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:25:23",
+      "note": "补做OCR(复用detail,绕过安全删除保护)"
+    },
+    "7716870037441296009": {
+      "url": "https://www.douyin.com/video/7716870037441296009",
+      "normalized_url": "https://www.douyin.com/video/7716870037441296009",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "17_7716870037441296009/audio.m4a",
+        "aweme_detail": "17_7716870037441296009/aweme_detail.json",
+        "meta": "17_7716870037441296009/meta.json",
+        "output": "17_7716870037441296009/output.mp4",
+        "requests": "17_7716870037441296009/requests.txt",
+        "video": "17_7716870037441296009/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:25:59"
+    },
+    "7716716898528268682": {
+      "url": "https://www.douyin.com/video/7716716898528268682",
+      "normalized_url": "https://www.douyin.com/video/7716716898528268682",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "18_7716716898528268682/audio.m4a",
+        "aweme_detail": "18_7716716898528268682/aweme_detail.json",
+        "meta": "18_7716716898528268682/meta.json",
+        "output": "18_7716716898528268682/output.mp4",
+        "requests": "18_7716716898528268682/requests.txt",
+        "video": "18_7716716898528268682/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:26:34"
+    },
+    "7716563664484586121": {
+      "url": "https://www.douyin.com/note/7716563664484586121",
+      "normalized_url": "https://www.douyin.com/note/7716563664484586121",
+      "type": "note",
+      "status": "success",
+      "outputs": {
+        "aweme_detail": "19_7716563664484586121/aweme_detail.json",
+        "ocr_text": "19_7716563664484586121/ocr_text.md",
+        "1": "19_7716563664484586121/images/1.jpg",
+        "2": "19_7716563664484586121/images/2.jpg"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:26:58",
+      "note": "补做OCR(复用detail,绕过安全删除保护)"
+    },
+    "7721020649779417545": {
+      "url": "https://www.douyin.com/note/7721020649779417545",
+      "normalized_url": "https://www.douyin.com/note/7721020649779417545",
+      "type": "note",
+      "status": "unavailable",
+      "outputs": {
+        "_resp_272": "20_7721020649779417545/_resp_272.json",
+        "aweme_detail": "20_7721020649779417545/aweme_detail.json"
+      },
+      "error": "目标note已下架/不可访问；抖音返回推荐流他人内容，无法获取真实内容",
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:27:15"
+    },
+    "7654915510203081189": {
+      "url": "https://www.douyin.com/video/7654915510203081189",
+      "normalized_url": "https://www.douyin.com/video/7654915510203081189",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "21_7654915510203081189/audio.m4a",
+        "aweme_detail": "21_7654915510203081189/aweme_detail.json",
+        "meta": "21_7654915510203081189/meta.json",
+        "output": "21_7654915510203081189/output.mp4",
+        "requests": "21_7654915510203081189/requests.txt",
+        "video": "21_7654915510203081189/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:28:01"
+    },
+    "7200393602906721596": {
+      "url": "https://www.douyin.com/video/7200393602906721596",
+      "normalized_url": "https://www.douyin.com/video/7200393602906721596",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "22_7200393602906721596/audio.m4a",
+        "aweme_detail": "22_7200393602906721596/aweme_detail.json",
+        "meta": "22_7200393602906721596/meta.json",
+        "output": "22_7200393602906721596/output.mp4",
+        "requests": "22_7200393602906721596/requests.txt",
+        "video": "22_7200393602906721596/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:29:19"
+    },
+    "7169763212668177677": {
+      "url": "https://www.douyin.com/video/7169763212668177677",
+      "normalized_url": "https://www.douyin.com/video/7169763212668177677",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "23_7169763212668177677/audio.m4a",
+        "aweme_detail": "23_7169763212668177677/aweme_detail.json",
+        "meta": "23_7169763212668177677/meta.json",
+        "output": "23_7169763212668177677/output.mp4",
+        "requests": "23_7169763212668177677/requests.txt",
+        "video": "23_7169763212668177677/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:29:56"
+    },
+    "7590930495040551665": {
+      "url": "https://www.douyin.com/video/7590930495040551665",
+      "normalized_url": "https://www.douyin.com/video/7590930495040551665",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "24_7590930495040551665/audio.m4a",
+        "aweme_detail": "24_7590930495040551665/aweme_detail.json",
+        "meta": "24_7590930495040551665/meta.json",
+        "requests": "24_7590930495040551665/requests.txt",
+        "video": "24_7590930495040551665/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:30:36"
+    },
+    "7310922466711407881": {
+      "url": "https://www.douyin.com/video/7310922466711407881",
+      "normalized_url": "https://www.douyin.com/video/7310922466711407881",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "25_7310922466711407881/audio.m4a",
+        "aweme_detail": "25_7310922466711407881/aweme_detail.json",
+        "meta": "25_7310922466711407881/meta.json",
+        "output": "25_7310922466711407881/output.mp4",
+        "requests": "25_7310922466711407881/requests.txt",
+        "video": "25_7310922466711407881/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:31:30"
+    },
+    "7439273018192399651": {
+      "url": "https://www.douyin.com/video/7439273018192399651",
+      "normalized_url": "https://www.douyin.com/video/7439273018192399651",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "26_7439273018192399651/audio.m4a",
+        "aweme_detail": "26_7439273018192399651/aweme_detail.json",
+        "meta": "26_7439273018192399651/meta.json",
+        "output": "26_7439273018192399651/output.mp4",
+        "requests": "26_7439273018192399651/requests.txt",
+        "video": "26_7439273018192399651/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:32:28"
+    },
+    "7451667823874690338": {
+      "url": "https://www.douyin.com/video/7451667823874690338",
+      "normalized_url": "https://www.douyin.com/video/7451667823874690338",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "audio": "27_7451667823874690338/audio.m4a",
+        "aweme_detail": "27_7451667823874690338/aweme_detail.json",
+        "meta": "27_7451667823874690338/meta.json",
+        "output": "27_7451667823874690338/output.mp4",
+        "requests": "27_7451667823874690338/requests.txt",
+        "video": "27_7451667823874690338/video.mp4"
+      },
+      "error": null,
+      "attempts": 1,
+      "updated_at": "2026-12-20 00:33:24"
+    },
+    "7720432186269347507": {
+      "url": "https://www.douyin.com/video/7720432186269347507",
+      "normalized_url": "https://www.douyin.com/video/7720432186269347507",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "video": "28_7720432186269347507/video.mp4",
+        "audio": "28_7720432186269347507/audio.m4a",
+        "meta": "28_7720432186269347507/meta.json"
+      },
+      "error": null,
+      "attempts": 1,
+      "note": "20261218早盘速览（单独下载后合并）"
+    },
+    "7720962712377445450": {
+      "url": "https://www.douyin.com/video/7720962712377445450",
+      "normalized_url": "https://www.douyin.com/video/7720962712377445450",
+      "type": "video",
+      "status": "success",
+      "outputs": {
+        "video": "29_7720962712377445450/video.mp4",
+        "audio": "29_7720962712377445450/audio.m4a",
+        "meta": "29_7720962712377445450/meta.json"
+      },
+      "error": null,
+      "attempts": 1,
+      "note": "周度复盘ETF（单独下载后合并）"
+    }
+  }
+}

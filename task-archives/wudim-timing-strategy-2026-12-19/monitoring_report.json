@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-19 21:25:30",
+  "performance_alerts": [
+    {
+      "type": "critical",
+      "metric": "sharpe_ratio",
+      "value": 0,
+      "threshold": 0.3,
+      "message": "夏普比率严重低于警戒线！"
+    },
+    {
+      "type": "warning",
+      "metric": "annual_return",
+      "value": 0,
+      "threshold": 0.05,
+      "message": "年化收益低于警戒线！"
+    },
+    {
+      "type": "critical",
+      "metric": "win_rate",
+      "value": 0,
+      "threshold": 0.4,
+      "message": "胜率严重低于警戒线！"
+    }
+  ],
+  "parameter_sensitivity": {
+    "sensitivity_level": "low",
+    "avg_change": 0.0,
+    "message": "参数敏感性较低，参数稳定"
+  },
+  "sample_stability": {
+    "stability": "stable",
+    "volatility": 0.1,
+    "message": "参数稳定，表现良好"
+  },
+  "recommendations": [
+    "立即检查策略运行状态"
+  ]
+}

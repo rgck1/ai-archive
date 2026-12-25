@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>五维择时资料补充与相似实现检索</title>
+<style>
+:root{
+  --bg:#f7f8fa; --card:#ffffff; --ink:#1f2430; --sub:#5b6472; --line:#e3e7ed;
+  --accent:#2b5cad; --accent-soft:#eaf1fb; --green:#1f7a4d; --green-bg:#e8f5ee;
+  --amber:#9a6700; --amber-bg:#fff5dd; --red:#b3261e; --red-bg:#fdecea;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65;font-size:14px}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 22px 60px}
+h1{font-size:26px;margin:0 0 6px;letter-spacing:.3px}
+.meta{color:var(--sub);font-size:12.5px;margin-bottom:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:18px;box-shadow:0 1px 3px rgba(16,24,40,.04)}
+h2{font-size:18px;margin:0 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:15px;margin:18px 0 8px;color:var(--accent)}
+p{margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f0f3f8;font-weight:600;white-space:nowrap}
+tr:nth-child(even) td{background:#fbfcfe}
+a{color:var(--accent);text-decoration:none;word-break:break-all}
+a:hover{text-decoration:underline}
+.tag{display:inline-block;border-radius:4px;padding:1px 7px;font-size:11.5px;font-weight:600;white-space:nowrap}
+.t-hi{background:var(--green-bg);color:var(--green)}
+.t-md{background:var(--amber-bg);color:var(--amber)}
+.t-lo{background:#eef0f3;color:var(--sub)}
+.t-no{background:var(--red-bg);color:var(--red)}
+.note{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:6px;padding:10px 14px;margin:12px 0}
+.warn{background:var(--amber-bg);border-left:4px solid var(--amber);border-radius:6px;padding:10px 14px;margin:12px 0}
+.danger{background:var(--red-bg);border-left:4px solid var(--red);border-radius:6px;padding:10px 14px;margin:12px 0}
+.ok{background:var(--green-bg);border-left:4px solid var(--green);border-radius:6px;padding:10px 14px;margin:12px 0}
+ul,ol{margin:6px 0;padding-left:22px}
+li{margin:4px 0}
+code{background:#eef1f6;border-radius:4px;padding:1px 5px;font-family:Consolas,Monaco,monospace;font-size:12.5px}
+.foot{color:var(--sub);font-size:12px;text-align:center;margin-top:26px}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:6px 12px;font-size:13px}
+.kv b{color:var(--sub);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>五维择时：资料补充与相似实现检索</h1>
+<div class="meta">整理时间：2026-12-19 · 检索范围：公开券商金工研报、开源代码仓库、量化平台研报复现、本地语音转写方案 · 所有回测数字均为原报告口径，不构成投资建议</div>
+
+<div class="card">
+<h2>0. 需求界定与检索目的</h2>
+<p>本次检索围绕上一轮评估中暴露的两个实际问题：</p>
+<ol>
+<li><strong>策略侧</strong>：视频只有一句话文案、拿不到逐字稿，"五维择时"（期权 PCR + 隐波偏度 + 期货升贴水 + 持仓比 + 主力资金）的原规则无法还原。需要确认<strong>公开领域是否已有结构相近、可借鉴的成熟框架与实现</strong>，以及各维度的标准口径、信号构造和验证方法。</li>
+<li><strong>工程侧</strong>：平台语音转写服务连续超时，口播稿是当前最大阻塞。需要确认<strong>本地离线转写的可行路径与现成案例</strong>。</li>
+</ol>
+<div class="note"><strong>重要前提：</strong>下列任何材料都<strong>不是</strong>该视频原策略的还原。券商研报与开源项目的规则、参数、标的不同，只能作为"方法论参考"和"工程管线参考"，不能当作策略来源。</div>
+</div>
+
+<div class="card">
+<h2>1. 背景补充：五个维度各自的角色与口径陷阱</h2>
+<p>券商金工的主流做法是把择时信号按<strong>估值 / 情绪 / 资金 / 技术</strong>四维度分层合成，其中"左侧（估值+情绪）胜率高赔率低、右侧（资金+技术）胜率低赔率高"。你视频里的五维分属情绪、结构与资金三类，行业共识的职能分工是：</p>
+<table>
+<tr><th>维度</th><th>典型构造</th><th>角色</th><th>口径陷阱（必须确认）</th></tr>
+<tr><td>期权 PCR</td><td>成交量 / 成交额 / 持仓量 PCR；近月、平值单列；差分或滚动分位</td><td>成交 PCR 多为<strong>反向</strong>指标，持仓 PCR 多为<strong>顺向</strong>指标</td><td>11 年上交所数据：PCR 均值 0.8251、区间 0.515–1.242，<code>PCR&gt;1</code> 仅 4.45% 时间触发——<strong>不能用 1.0 当恐慌线</strong>；成交与持仓口径方向相反，不可混用</td></tr>
+<tr><td>隐波偏度 Skew</td><td>25Δ put IV − 25Δ call IV，或 90%/110% moneyness IV 差；滚动分位标准化</td><td>抄底 / 反转端（情绪极端时均值回复）</td><td>需剔除基差影响（中金"纯化 IVR"做法）；部分研报因子公式仅对白名单开放；隐波存在 0.01 占位坏值需清洗（上一轮实测已发现）</td></tr>
+<tr><td>期货升贴水（基差）</td><td>年化基差率 = 基差/现货 × 365/剩余天数；当月/当季分列</td><td>动量 / 拥挤过热端，也可作对冲成本</td><td>贴水收敛 ≠ 情绪转暖，可能只是对冲盘退潮；静态基差与展期成本要分清；雪球、指增超额会改变基差中枢</td></tr>
+<tr><td>持仓比</td><td>前 20 名会员多头/空头持仓比，或前 20 净持仓月环比</td><td>机构对冲需求 / 拥挤度</td><td><strong>术语歧义最大</strong>：华泰称"期货持仓比"（会员多空比），东吴用"前 20 净持仓月均值环比"，两者信号方向甚至相反</td></tr>
+<tr><td>主力资金</td><td>超大单+大单净流入 / 流通市值 / 成交额；异常流入 = 超 N 日均值 + Mσ</td><td>右侧动能，超短周期</td><td>当日有效、隔日减半、一周后失效；月频调仓多空收益为<strong>负</strong>（−1.5%）；各软件单笔金额阈值不同，需固定口径</td></tr>
+</table>
+<div class="warn"><strong>背景结论：</strong>这五维在专业体系里是"分散度较高、逻辑清晰"的候选指标，但<strong>单指标样本内外不稳定是普遍现象</strong>，主流做法是多维合成 + PBO/CSCV 过拟合检验，而不是找一组固定阈值长期使用。</div>
+</div>
+
+<div class="card">
+<h2>2. 相似实现与案例清单</h2>
+<p>匹配程度按"与当前需求（五维口径 + 工作台接入 + 风险检查）的贴合度"评定：<span class="tag t-hi">高</span> 可直接借鉴框架/管线；<span class="tag t-md">中</span> 借鉴局部方法；<span class="tag t-lo">低</span> 仅作视野参考。</p>
+
+<h3>2.1 多维合成框架（最值得参考）</h3>
+<table>
+<tr><th style="width:22%">来源与链接</th><th style="width:24%">主要特点</th><th style="width:30%">可借鉴之处</th><th style="width:14%">匹配度</th></tr>
+<tr>
+<td>华泰金工《再论A股择时：多维度融合》2025.05<br><a href="https://finance.sina.com.cn/stock/ggyj/2025-05-31/detail-ineymsee1844346.d.html">新浪财经转载</a> · <a href="https://www.sdyanbao.com/detail/892841">水滴研报</a></td>
+<td>估值/情绪/资金/技术四维分层；含期权沽购比、隐波、期货持仓比、融资买入额、ERP；2010–2025/4 对万得全A 年化约22%、夏普约1；用 CSCV 算 PBO</td>
+<td>① 分层合成架构（先维度、再左右侧）；② 明确"单指标样本内外不一致"的立场；③ <strong>PBO 过拟合检验方法</strong>可直接用于评估五维合成方案；④ 报告承认合成层次差异"未必具备样本外可持续性"，态度值得学</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+<tr>
+<td>华泰金工《再论A股择时：多维度融合（二）》2025.09<br><a href="https://www.sdyanbao.com/detail/920392">水滴研报</a></td>
+<td>在情绪维度<strong>新增期货基差、现货主力资金</strong>——与你的五维高度重合；年化26.69%、夏普1.24；样本外 2025/5–9 超额9.35%、最大回撤2.16%</td>
+<td>① 直接给出"基差+主力资金"并入情绪维度的可行先例；② 样本外复盘范式（逐段说明何时平仓、做空、再做多）；③ 提示期权情绪信号切换频繁、对节奏把握关键</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+<tr>
+<td>华泰金工《多维择时模型的拆解与重构》2026.05<br><a href="https://finance.sina.com.cn/wm/2026-05-21/doc-inhyrmmr6404661.shtml">新浪财经</a></td>
+<td>26 因子/12 子维度，按追高/抄底/追空/逃顶四条路径拆解收益来源；结论：量价偏追高、期权隐波偏抄底、资金类右侧入场左侧离场；路径优选模型日频夏普1.72</td>
+<td>① <strong>按"因子擅长场景"分配权重</strong>的思路，可避免五维等权稀释；② 明确提示路径优选"需关注过拟合风险"；③ 降频后夏普衰减至 0.9–1.3，提醒频率选择的重要性</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+<tr>
+<td>华泰金工《金融工程2024年度策略：三维情绪模型》<br><a href="https://news.10jqka.com.cn/20230210/c653602194.shtml">同花顺财经</a></td>
+<td>情绪温度（主力买入率）+ 情绪预期（沪深300升贴水率与50ETF成交额PCR倒数的均值/主成分）+ 情绪浓度（PCA 资产相关性）；2010–2023 年化6.46%、夏普0.4248</td>
+<td>① 与五维中的"基差+PCR+主力资金"几乎同一组材料，展示了另一种合成方式（均值/PCA）；② 按信号更新频率分层使用（基本/次级/日常波动）</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+<tr>
+<td>中金《权益衍生品中的择时信号》2026.10<br><a href="https://finance.sina.com.cn/stock/stockzmt/2026-10-16/doc-inivkncx8221079.shtml">新浪财经</a></td>
+<td>统一框架检验基差年化率、前20大持仓、PCR、VIX、纯化IVR 五类指标；信息集中于中证1000；IVR-BS 不对称多空组合夏普2.9，IM02 落地费后年化55.6%</td>
+<td>① <strong>纯化 IVR 做法</strong>：对隐波与基差滚动回归取残差，解决两者同步波动的共线性；② 不对称多空结构（IVR 管多头、基差管空头、冲突清仓）；③ 明确"上证50/沪深300 单指标稳定性欠佳"——标的选取很关键</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+</table>
+
+<h3>2.2 单维度实证与信号构造</h3>
+<table>
+<tr><th style="width:22%">来源与链接</th><th style="width:24%">主要特点</th><th style="width:30%">可借鉴之处</th><th style="width:14%">匹配度</th></tr>
+<tr>
+<td>招商证券"魔法石"——基于期权交易者情绪的市场择时<br><a href="https://bigquant.com/papers/ae1f234b-c867-424f-939b-39bea7e02918">BigQuant</a></td>
+<td>PCR 分层：Top 组未来10日 +0.654% vs Bottom −0.533%；近月+平值复合信号；尾盘量加权高频信号年化17.04%、夏普1.11、胜率65%</td>
+<td>① PCR 用"近月+平值"复合可提升信息量；② 分层单调性检验是验证信号有效性的标准方法；③ 高频信号需尾盘量加权，提示<strong>信号时点选择</strong></td>
+<td><span class="tag t-md">中</span></td>
+</tr>
+<tr>
+<td>华泰金工《A股择时之情绪面指标测试》2021.02<br><a href="https://finance.sina.com.cn/stock/stockzmt/2021-02-05/doc-ikftpnny5011008.shtml">新浪财经</a></td>
+<td>成交 PCR 最优为 diff_ma60 类、持仓 PCR 最优为 raw_ma20 同比动量；IC00/IF00 基差率 raw_ma1_Aberration 波动仅5%、过拟合概率低；推荐同时跟踪成交与持仓 PCR</td>
+<td>① 给出 PCR 与基差的<strong>具体信号构造范式</strong>（反向布林带 / 同比动量 / 偏离度）；② 用 PBO 筛掉融券类逻辑不清指标；③ "机会少但确定性较强"的基差策略定位</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+<tr>
+<td>中泰期货《隐波偏斜因子》多因子选期系列之五十<br><a href="https://goodsfu.10jqka.com.cn/20250923/c671339676.shtml">同花顺期货通</a></td>
+<td>隐波偏斜因子与价格相关系数 −61.47%；252日滚动分位，&lt;10% 做空、&gt;90% 做多；回落70% / 回升30% 平仓；单次止损2%</td>
+<td>① 一套完整的<strong>偏度因子开平仓规则模板</strong>（阈值+平仓+止损）；② 用滚动分位而非固定阈值；③ <strong>注意：因子完整公式与代码仅对白名单开放，公开信息不可完整复现</strong></td>
+<td><span class="tag t-md">中</span></td>
+</tr>
+<tr>
+<td>开源证券《知情交易者背后的择时信息》<br><a href="https://bigquant.com/square/paper/fbc06167-ea19-4a76-b0f8-df018aa3036b">BigQuant</a></td>
+<td>超大单+大单异常净流入（超 N 日均值 + Mσ），N=120/M=0.5 时年化9.88%、胜率54.21%、盈亏比1.13；密集度 D=过去20日异常流入数−流出数</td>
+<td>① 主力资金要构造<strong>异常值（Z-score）</strong>而非原始净额；② 密集度 D 作为过滤条件；③ 参数稳健性表（多组 M/N 对比）值得照此做敏感性分析</td>
+<td><span class="tag t-md">中</span></td>
+</tr>
+<tr>
+<td>FactorHub《主力资金净流入到底有没有用？》<br><a href="https://factorhub.cn/blog/quant-0808-71b55813">FactorHub</a></td>
+<td>当日 IC 0.021(t=2.8) 但 ICIR 仅0.31、胜率54%；5/10/20日 IC 降至0.015/0.009/0.004；月频多空−1.5%，日频多空约+7.7%</td>
+<td>① <strong>反面证据</strong>：直接说明主力资金不能做月频；② 提供 IC/ICIR/分组净值/调仓频率四维检验模板，可用于自查五维中每一维</td>
+<td><span class="tag t-md">中</span></td>
+</tr>
+<tr>
+<td>东吴宏观《基于宏微观的权益月度择时模型》<br><a href="https://www.163.com/dy/article/L9TLRD5I0556KXRR.html">网易</a></td>
+<td>前20净持仓逆向规则胜率59.14%/超额7.73%；50ETF PCR 顺势规则胜率53.76%/超额5.70%；融资余额需逆向</td>
+<td>① 同一指标顺/逆向规则结果可完全相反（PCR 顺势53.76% vs 逆向46.24%），提示<strong>方向必须实证确定，不能凭直觉</strong>；② 月频信号构造示例</td>
+<td><span class="tag t-md">中</span></td>
+</tr>
+<tr>
+<td>建投《股指期权指标择时系列之二》<br><a href="https://www.haotouxt.com/article/8645">好投汇</a></td>
+<td>系统区分成交 PCR（反向）与持仓 PCR（顺向）；信号分短期滚动分位与中长期固定阈值两类；按价内/价外分档测试</td>
+<td>① 明确 PCR 两类方向的经济逻辑；② 两种信号生成方式的分类框架，可直接用于定义五维中 PCR 的口径</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+<tr>
+<td>东方财富财富号《用11年上交所数据检验 PCR》<br><a href="https://caifuhao.eastmoney.com/news/20261022232150104683680">东方财富</a></td>
+<td>PCR 均值0.8251、区间0.515–1.242、AR(1)=0.951 半衰期约14个交易日；分位分组未来收益差异不显著</td>
+<td>① <strong>定线前先看自身分布</strong>的实证依据；② 情绪是慢变量的量化证据；③ 提示"阈值分组差异不显著"——不要把 PCR 当单独买卖信号</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+<tr>
+<td>中金《衍生品月报(29)》2026.12.15<br><a href="https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/850668626738/index.phtml">新浪财经</a></td>
+<td>期货基差+隐波比值多空指标：近一月绝对收益−15.46%、跑输基准−13.2%；9月以来样本外累计−26.13%</td>
+<td>① <strong>最新失效证据</strong>：高夏普组合也会阶段性大幅回撤；② 提醒必须做样本外持续跟踪，不能只看历史回测</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+</table>
+
+<h3>2.3 开源代码与工程管线</h3>
+<table>
+<tr><th style="width:22%">来源与链接</th><th style="width:24%">主要特点</th><th style="width:30%">可借鉴之处</th><th style="width:14%">匹配度</th></tr>
+<tr>
+<td><code>chrisjiskr/panic-monitor</code><br><a href="https://github.com/chrisjiskr/panic-monitor">GitHub</a></td>
+<td>A股双引擎监控：<strong>引擎A（急跌踩踏7维）含 iVIX、期权偏度 Skew、IM 贴水、期权 PCR、回撤、新低占比、ERP</strong>；引擎B（地量绝望4维）；带 <code>walk_forward_audit.py</code> 做 ±10% 阈值敏感性与样本外审计</td>
+<td>① <strong>与五维最贴近的现成工程实现</strong>：PCR/偏度/基差/资金/估值齐备；② 可直接借鉴其 walk-forward 审计脚本思路；③ 四屏决策漏斗 UI 可参考展示层设计。注意：它做的是"监控仪表盘"不是完整回测，且含 IBKR 海外模块需剥离</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+<tr>
+<td>QuantLearning《50ETF期权择时指数 1.0》<br><a href="https://github.com/apachecn/quant-learning/blob/master/docs/231.md">GitHub</a></td>
+<td><code>histPCR50ETF()</code> 一次算出 volPCR/valuePCR/openIntPCR/near* 六种 PCR 及差分；策略示例：PCRD&lt;0 全仓 510050，否则清仓</td>
+<td>① <strong>最直接的 A股 PCR 计算代码</strong>，口径覆盖成交/成交额/持仓/近月；② 差分（PCRD）构造可照搬；③ 示例策略过于简单，只借数据处理部分</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+<tr>
+<td><code>A-cyan/iVIX</code> 中国版 VIX 重建<br><a href="https://github.com/A-cyan/iVIX">GitHub</a></td>
+<td>按 CBOE 手册实现近月/次月选择（剩余&lt;7天切换）、SHIBOR 样条插值、远期价格 F、K0 选择、σ² 与 VIX 公式，并与上交所 iVIX 对比</td>
+<td>① 隐波类指标的<strong>标准计算管线</strong>与官方对标验证方法；② 近月切换规则可直接用于偏度计算的合约选取；③ 需按你实际数据源替换 SHIBOR 取数</td>
+<td><span class="tag t-md">中</span></td>
+</tr>
+<tr>
+<td>AkShare 期权数据接口<br><a href="https://akshare.akfamily.xyz/">官方文档</a> · <a href="https://github.com/akfamily/akshare">GitHub</a> · <a href="https://github.com/delon-xie/aksharepro/blob/main/docs/akshare_help_summary.md">接口汇总</a></td>
+<td>覆盖上交所 50/300/500ETF 期权、中金所 IO/MO 股指期权、商品期权、中金所期货日线、个股/板块资金流；无需 API Key</td>
+<td>① 可作为通达信之外的<strong>第二数据源交叉验证</strong>（上一轮发现隐波有 0.01 占位坏值，正需要交叉校验）；② 免费、Python 原生，适合快速原型</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+<tr>
+<td><code>zvtvz/zvt</code> 多因子框架<br><a href="https://github.com/zvtvz/zvt">GitHub</a></td>
+<td>可扩展 recorder/api/factor/选股/回测/交易/可视化；含 A股板块资金流、融资融券、龙虎榜、外资动向</td>
+<td>① 数据层与因子层的架构思路（统一 schema + 多 provider 交叉验证）；② 其 README 明确提醒"免费数据不稳定、维护代价大"，与你的数据源选择直接相关</td>
+<td><span class="tag t-lo">低</span></td>
+</tr>
+<tr>
+<td>海外 Backtrader PCR/VIX 策略示例<br><a href="https://github.com/search?q=put+call+ratio+strategy+backtrader">GitHub 搜索</a>（如 <code>test_23_put_call_strategy.py</code>）</td>
+<td>PCR&gt;1.0 买入、&lt;0.45 卖出；VIX&gt;35 买 SPY、&lt;10 离场；11年仅6次买入、年化11.2%</td>
+<td>① 仅可参考<strong>代码组织结构</strong>（信号类、仓位管理、绩效统计）；② <strong>阈值是美股口径，绝对不可照搬到 A股</strong></td>
+<td><span class="tag t-lo">低</span></td>
+</tr>
+</table>
+
+<h3>2.4 本地语音转写（解决口播稿阻塞）</h3>
+<table>
+<tr><th style="width:22%">来源与链接</th><th style="width:24%">主要特点</th><th style="width:30%">可借鉴之处</th><th style="width:14%">匹配度</th></tr>
+<tr>
+<td>SYSTRAN/faster-whisper 官方项目<br><a href="https://github.com/SYSTRAN/faster-whisper">GitHub</a> · <a href="https://openalt.pro/zh/tools/faster-whisper-2f546cbd">项目说明</a></td>
+<td>CTranslate2 重构 Whisper，速度最高快4倍、显存大幅降低；int8 量化；词级时间戳；MIT 协议；支持 tiny→large-v3</td>
+<td>① 解决平台转写超时的<strong>首选方案</strong>，本地运行、无 API 费用；② <code>language="zh"</code> 可显著提速提准；③ Windows 安装 CTranslate2 可能有兼容问题，需预留调试时间</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+<tr>
+<td>Windows 本地部署实战<br><a href="https://computeforge.cn/2026/08/14/lab/faster-whisper-transcription">智算工坊</a> · <a href="https://www.cn486.com/news/4417348">菜鸟AI 配置指南</a></td>
+<td>推荐虚拟环境隔离；GPU 用 int8_float16、CPU 用 int8；长音频先用 FFmpeg 切 10–30 分钟分段再合并；medium/small 模型实测</td>
+<td>① 分段转写策略直接对应你手上 8–98 秒音频（其实更短，可批量）；② 明确"别污染系统环境"——符合你所有依赖装 <code>D:\Software</code> 的长期规则；③ 注意 ffmpeg not found 需配 PATH</td>
+<td><span class="tag t-hi">高</span></td>
+</tr>
+<tr>
+<td><code>QDchuan/dsh-voice-input</code> 的 local-asr<br><a href="https://github.com/QDchuan/dsh-voice-input/blob/main/local-asr/README.md">GitHub</a></td>
+<td>faster-whisper + <strong>OpenAI 兼容 HTTP 外壳</strong>（<code>/v1/audio/transcriptions</code>）；PowerShell 一键 setup/start；GPU 实测约8×实时、CPU 0.73×实时；离线无 Key</td>
+<td>① 若本地 ASR 需要被其他工具调用，可参考其"套 OpenAI 协议外壳"设计；② 其 Windows 端口冲突处理（8080 被保留改用 8081）是本机环境的具体经验；③ 模型路径与脚本仅为参考，需按你的目录重写</td>
+<td><span class="tag t-md">中</span></td>
+</tr>
+</table>
+</div>
+
+<div class="card">
+<h2>3. 适合参考的部分（建议采纳）</h2>
+<ol>
+<li><strong>分层合成 + 左右侧分工</strong>：把五维先归入情绪（PCR、偏度、基差、持仓比）与资金（主力资金）两类，再合成；不要用简单等权一把梭。华泰的分层方案在样本外有超额记录，且过拟合概率低于单指标。</li>
+<li><strong>信号构造范式</strong>：PCR 用"反向布林带（成交口径）/ 同比动量（持仓口径）"；偏度用 252 日滚动分位 + 平仓阈值 + 止损；主力资金用"异常净流入（Z-score）+ 密集度过滤"；基差用年化基差率的偏离度（Aberration）。这些都是公开可复现的构造方式。</li>
+<li><strong>正交化处理</strong>：隐波与基差同步波动，应先滚动回归取残差（中金"纯化 IVR"），否则五维之间共线性会让"合成"变成"重复下注同一风险"。</li>
+<li><strong>验证流程</strong>：每一维先做 IC/ICIR + 分组单调性 + 调仓频率敏感性检验，再做合成；合成后用 CSCV/PBO 与 walk-forward 审计（±10% 阈值扰动）；最后留出真正的样本外区间持续跟踪。</li>
+<li><strong>数据源交叉验证</strong>：通达信作为主源，AkShare 作为第二源；上一轮发现的隐波 0.01 占位坏值必须在清洗阶段处理。</li>
+<li><strong>先监控、后交易</strong>：参考 <code>panic-monitor</code> 的双引擎仪表盘，先把五维做成可观测面板，人工跟踪一段时间验证信号质量，再谈自动交易。</li>
+<li><strong>口播稿获取</strong>：装 faster-whisper 到本地 <code>D:\Software</code>，用 <code>language="zh"</code> + int8 量化；对已下载的 10 条音频批量转写，拿到带时间戳的逐字稿后重新评估接入价值。</li>
+</ol>
+</div>
+
+<div class="card">
+<h2>4. 需要避免直接照搬的部分（重点）</h2>
+<div class="danger"><strong>总原则：</strong>网上任何材料都不能替代视频原规则。在拿到逐字稿之前，把别人的研报参数安到"五维择时"头上，得到的仍是我们自己发明的策略，不能用来回答"这个博主的策略有没有用"。</div>
+<ol>
+<li><strong>不要把研报回测数字当作预期收益。</strong>华泰年化22–26%、中金夏普2.9、招商年化17%、BigQuant 62% 等，标的、区间、成本假设、调仓频率全都不同，且多为样本内；中金同一组合 2026 年 9 月以来样本外已回撤 −26.13%，是最好的反例。</li>
+<li><strong>不要照搬 PCR&gt;1 / PCR&lt;0.5 这类固定阈值。</strong>50ETF 期权 PCR 长期均值 0.825、区间 0.515–1.242；美股 Backtrader 示例的 1.0/0.45 更是异市场口径。必须用自身历史分位或 z-score 定线。</li>
+<li><strong>不要把成交 PCR 与持仓 PCR 混为一个方向。</strong>两者经济含义相反（短期投机热度 vs 长期谨慎持仓），多家报告结论一致；视频只说"期权 PCR"，方向待确认。</li>
+<li><strong>不要默认"持仓比"是某个含义。</strong>华泰的会员多空持仓比与东吴的前20净持仓环比是两个东西，信号方向甚至相反。这一维必须先确认口径，否则回测无意义。</li>
+<li><strong>不要把主力资金用于月频择时。</strong>FactorHub 检验显示月频多空为负（−1.5%），日频才有效；开源证券最优信号平均持仓仅 1.52 天。若视频声称用主力资金做中长线，需要重点核实。</li>
+<li><strong>不要照搬中泰偏度因子与 BigQuant 高收益案例。</strong>前者完整公式仅对白名单开放，公开部分无法复现；后者回测仅 2015–2018、最大回撤 −36.91%、高度依赖单一时段。</li>
+<li><strong>不要照搬路径优选类高夏普。</strong>华泰 2026 的路径优选是在样本内挑"每个场景夏普前8的子维度"，本身就是过拟合高风险操作，报告也明确提示。五维自由参数更少但仍需 PBO 检验。</li>
+<li><strong>不要直接部署通用框架。</strong><code>zvt</code>/<code>Qbot</code> 等工程量大、免费数据源维护成本高，与"接进现有工作台"的目标不匹配；应只借架构思路，不搬整套代码。</li>
+<li><strong>不要照搬别人的 ASR 性能数字与路径。</strong>GPU 8×实时、端口 8081 等是他人本机实测；你的硬件、端口占用、模型缓存位置都不同。安装一律进 <code>D:\Software</code>，音量化后先跑一条短音频验证。</li>
+<li><strong>不要忽略交易成本与执行时点。</strong>多份报告显示计入双边 0.3% 成本后胜率明显下降；多数信号是"次日开盘"执行，回测中必须用下一根 K 线开盘价，避免未来函数。</li>
+</ol>
+</div>
+
+<div class="card">
+<h2>5. 综合判断</h2>
+<div class="ok">
+<p><strong>资料层面：当前需求的方法论参考已经充足。</strong>公开领域不仅有覆盖全部五维的成熟框架（华泰多维择时系列、中金衍生品择时系列），还有与该组合高度相似的现成工程实现（<code>panic-monitor</code> 的 PCR+偏度+基差+资金+估值双引擎），以及 A股 PCR 计算代码、隐波重建代码、主力资金异常检验范式。五维择时作为一个<strong>研究方向</strong>是可实现的，工作台的数据与回测能力也足以承载。</p>
+</div>
+<div class="warn">
+<p><strong>但结论不变：现阶段仍不建议"接入"。</strong>原因不在资料不足，而在<strong>策略对象缺失</strong>——我们检索到的是别人的策略，不是视频里那个策略。五个维度中至少"持仓比"存在术语歧义、PCR 方向未定、资金频率未定，权重与仓位映射完全未知。用别人的规则拼出来的东西，即使回测漂亮也无法回答"该博主的策略值不值得接入"。</p>
+</div>
+<p><strong>建议的下一步（按性价比排序）：</strong></p>
+<ol>
+<li>装本地 faster-whisper（<code>D:\Software</code>），转写这条视频及该博主其余视频 → 拿到逐字稿，补齐规则；</li>
+<li>用本报告中"信号构造范式"建立单维信号模块 + 数据清洗（含隐波坏值）；</li>
+<li>先做监控面板（参考 panic-monitor），跑一段样本外观察，再决定是否合成交易信号；</li>
+<li>合成阶段强制加入 CSCV/PBO 与阈值敏感性审计，并把交易成本、次日开盘执行写进回测规则。</li>
+</ol>
+<p class="foot">本报告为资料检索与方法论整理，不构成任何投资建议。所有数值均为引用来源原文口径，未经独立复核。</p>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "script": "survivorship_stress.py",
+    "generated_at": "2026-12-25 12:04:23",
+    "capital": 100000.0,
+    "warmup_start": "2020-01-01",
+    "eval_start": "2021-01-04",
+    "end": "2026-12-24",
+    "cost_model": {
+      "commission_rate": 0.00025,
+      "min_commission": 5.0,
+      "slippage_rate_per_side": 0.0005,
+      "stamp_duty_sell_stock": 0.001,
+      "stamp_duty_etf": 0.0
+    },
+    "lot": 100,
+    "rebalance_threshold": 0.03,
+    "execution": "T日收盘信号 / T+1开盘成交 / 无未来函数 / 仅ffill不bfill",
+    "clean_rules": {
+      "adj": "qfq_only",
+      "history_basis": "full_history_before_slice",
+      "etf_max_jump": 0.3,
+      "etf_max_cum": 10.0,
+      "etf_min_first_px": 0.1,
+      "etf_min_days": 250,
+      "stock_max_jump": 0.3,
+      "stock_max_cum": 20.0,
+      "stock_min_first_px": 1.0,
+      "stock_min_days": 800,
+      "volume_unit": "shares_or_units_not_lots",
+      "volume_lot_batch_cutoff": "2019-12-31",
+      "forward_fill_only": true
+    },
+    "random_seed": 42,
+    "numpy_seed": 20261224,
+    "data_fingerprint": "f5f3f10f6d03c156",
+    "strategy": "S11_个股反转20日月频Top1",
+    "n_rounds": 70,
+    "nature": "参数化假设压力测试，非真实历史ST/退市面板还原",
+    "note": "本地仅持有当前时点名称清单；退市股历史行情缺失，真实幸存者偏差程度无法精确计量"
+  },
+  "base": {
+    "total_return": 8.435,
+    "max_drawdown": -0.6011,
+    "round_trips": 70
+  },
+  "stress": {
+    "p=2%": {
+      "hit_prob_per_round": 0.02,
+      "loss_rate_when_hit": 0.3,
+      "n_rounds": 70,
+      "n_sims": 100,
+      "total_return_quantiles": {
+        "P5": 6.386,
+        "P25": 9.3999,
+        "P50": 11.0004,
+        "P75": 12.0117,
+        "P95": 12.3368
+      },
+      "max_drawdown_median": -0.5366,
+      "max_drawdown_worst": -1.0,
+      "prob_return_below_0": 0.0
+    },
+    "p=5%": {
+      "hit_prob_per_round": 0.05,
+      "loss_rate_when_hit": 0.3,
+      "n_rounds": 70,
+      "n_sims": 100,
+      "total_return_quantiles": {
+        "P5": 0.7697,
+        "P25": 5.6737,
+        "P50": 8.7081,
+        "P75": 10.4739,
+        "P95": 11.9866
+      },
+      "max_drawdown_median": -0.8644,
+      "max_drawdown_worst": -1.0,
+      "prob_return_below_0": 0.05
+    },
+    "p=10%": {
+      "hit_prob_per_round": 0.1,
+      "loss_rate_when_hit": 0.3,
+      "n_rounds": 70,
+      "n_sims": 100,
+      "total_return_quantiles": {
+        "P5": -0.5076,
+        "P25": 3.0167,
+        "P50": 4.8879,
+        "P75": 6.593,
+        "P95": 10.0056
+      },
+      "max_drawdown_median": -1.0,
+      "max_drawdown_worst": -1.0,
+      "prob_return_below_0": 0.1
+    }
+  }
+}

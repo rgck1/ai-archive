@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>投资工作台 Skill 落地实施手册</title>
+<style>
+  body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;line-height:1.7;color:#1a1a1a;margin:0;background:#f5f6f8}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 34px 60px;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+  h1{font-size:26px;border-bottom:3px solid #2b6cb0;padding-bottom:12px;margin-top:0}
+  h2{font-size:20px;margin-top:36px;border-left:4px solid #2b6cb0;padding-left:10px}
+  h3{font-size:16px;margin-top:22px;color:#2b6cb0}
+  h4{font-size:14px;margin:14px 0 6px;color:#34506e}
+  table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13px}
+  th,td{border:1px solid #d0d7de;padding:7px 9px;text-align:left;vertical-align:top}
+  th{background:#eef3f8}
+  code{background:#f0f3f6;padding:1px 5px;border-radius:4px;font-family:Consolas,monospace;font-size:12px;word-break:break-all}
+  pre{background:#1e2430;color:#d8e2ee;padding:12px 15px;border-radius:8px;overflow-x:auto;font-size:12px;line-height:1.55}
+  .ok{color:#1a7f37;font-weight:bold}.warn{color:#b7791f;font-weight:bold}.fail{color:#c0392b;font-weight:bold}
+  .tag{display:inline-block;padding:2px 9px;border-radius:12px;font-size:12px;margin-right:6px;color:#fff}
+  .t-p0{background:#c0392b}.t-p1{background:#2b6cb0}.t-p2{background:#718096}.t-pre{background:#6b46c1}.t-sec{background:#b7791f}.t-done{background:#1a7f37}
+  .note{background:#fffbea;border-left:4px solid #d69e2e;padding:10px 14px;margin:14px 0}
+  .crit{background:#fff5f5;border-left:4px solid #c0392b;padding:10px 14px;margin:14px 0}
+  .info{background:#ebf4ff;border-left:4px solid #2b6cb0;padding:10px 14px;margin:14px 0}
+  .card{border:1px solid #d7dee6;border-radius:8px;padding:14px 18px;margin:16px 0;background:#fcfdfe}
+  .card>.hd{display:flex;align-items:center;gap:8px;border-bottom:1px solid #e6ebf0;padding-bottom:8px;margin-bottom:10px}
+  .card>.hd b{font-size:15px}
+  .kv{font-size:12.5px;color:#555;margin-left:auto}
+  .small{font-size:12px;color:#666}
+  ul,ol{margin:8px 0 8px 20px;padding:0}
+  li{margin:4px 0}
+  .phase{font-size:12px;color:#fff;background:#2b6cb0;padding:2px 8px;border-radius:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>投资工作台 Skill 落地实施手册</h1>
+<p class="small">生成时间：2026-12-17 ｜ 依据《新 Skill 提升投资工作台效率方案》结论 ｜ 数据源：27 项定时任务配置快照（2026-11-24，第一台机器）+ 7 个新 Skill 接口实测 ｜ 仅涉及工具与流程效率，不含任何投资建议</p>
+
+<div class="crit"><b>不改配置的底线</b>：本手册只说明"如何落地"，<b>不替你改写定时任务、不碰实盘、不下单、不自动部署</b>。线上投资工作台保持冻结；任何上线动作需你另行明确批准。配置快照来自另一台机器（路径 <code>C:\Users\RG\...</code>），执行前必须先读取你当前环境的真实自动化配置，<b>禁止照抄快照</b>。</div>
+
+<h2>一、落地总原则</h2>
+<div class="info">
+  <b>先通一个点，再铺一片。</b> 效率结论的核心瓶颈是 27 项任务的 <code>skills_json</code> 全为空、靠 prompt 硬编码命令。因此所有改进都围绕一条主线：<b>把新 Skill 逐步挂到任务配置上，用结构化入口替代 prompt 里的试错描述</b>。顺序遵循"低风险高可见 → 中风险高价值 → 规模化"：
+  <ol>
+    <li><b>前置</b>：让 Skill 真正可触发、状态与凭据落到持久位置。</li>
+    <li><b>试点</b>：选 1 项低风险任务跑通完整闭环，拿到实测基线。</li>
+    <li><b>推广</b>：按验证结果分批挂载其余任务，每批复核。</li>
+    <li><b>治理</b>：令牌轮换、脱敏、规则审批全程并行。</li>
+  </ol>
+</div>
+
+<h2>二、优先改进项清单</h2>
+<table>
+  <tr><th style="width:5%">序</th><th style="width:9%">优先级</th><th style="width:22%">改进项</th><th style="width:24%">解决什么问题</th><th style="width:11%">收益类型</th><th style="width:9%">风险</th><th>前置依赖</th></tr>
+  <tr><td>L0</td><td><span class="tag t-pre">前置</span></td><td>会话刷新 + 凭据/数据目录落位</td><td>新 Skill 不触发、去重状态与规则库升级即丢失</td><td>基础能力</td><td><span class="ok">低</span></td><td>无</td></tr>
+  <tr><td>L1</td><td><span class="tag t-p0">P0</span></td><td>单任务试点：每日要点挂 <code>ima-research</code>+<code>wecom-push</code></td><td>skills_json 全空、检索试错、推送刷屏</td><td>效率（可量化）</td><td><span class="ok">低</span></td><td>L0</td></tr>
+  <tr><td>L2</td><td><span class="tag t-p0">P0</span></td><td>交接闭环：<code>task-archive</code>+<code>task-resume</code></td><td>跨会话重读全部历史、A/B 协作交接慢</td><td>效率（可量化）</td><td><span class="ok">低</span></td><td>L0</td></tr>
+  <tr><td>L3</td><td><span class="tag t-p1">P1</span></td><td>上线门槛：<code>factor-validation</code> 串入复盘流程</td><td>平摊口径夏普虚高 √20 被当真、过拟合上线</td><td>质量 / 风控</td><td><span class="warn">中</span></td><td>L0</td></tr>
+  <tr><td>L4</td><td><span class="tag t-p1">P1</span></td><td>推送统一出口：<code>wecom-push</code> 覆盖通知侧</td><td>重复推送刷屏、失败无留痕、Cookie 告警无冷却</td><td>效率（可量化）</td><td><span class="warn">中</span></td><td>L1</td></tr>
+  <tr><td>L5</td><td><span class="tag t-p1">P1</span></td><td>规则治理：<code>self-growing-kb</code> 工作前 read / 工作后 reflect</td><td>偏好散落对话、下次不记得、规则漂移无审计</td><td>治理</td><td><span class="warn">中</span></td><td>L0</td></tr>
+  <tr><td>L6</td><td><span class="tag t-p2">P2</span></td><td>归档同步：<code>github-token-push</code></td><td>归档包上传靠手工、classic PAT 权限过大</td><td>效率 / 安全</td><td><span class="warn">中</span></td><td>L2</td></tr>
+  <tr><td>L7</td><td><span class="tag t-p2">P2</span></td><td>批量挂载其余任务</td><td>Skill 只停留在对话里，无法规模化</td><td>效率</td><td><span class="fail">高</span></td><td>L1–L5 全部验证后</td></tr>
+  <tr><td>S</td><td><span class="tag t-sec">横切</span></td><td>令牌轮换 + 脱敏 + 冻结线上</td><td>凭据泄露、误上线、误部署</td><td>安全</td><td>—</td><td>全程并行</td></tr>
+</table>
+
+<h2>三、逐项落地卡（步骤 / 效果 / 指标 / 风险）</h2>
+
+<div class="card">
+<div class="hd"><span class="tag t-pre">L0 前置</span><b>会话刷新 + 凭据与数据目录落位</b><span class="kv">风险 低 ｜ 依赖 无</span></div>
+<h4>实施步骤</h4>
+<ol>
+  <li>刷新 WorkBuddy 会话（新增/更新 Skill 需刷新后才进入可触发列表）；用一句显式触发语验证，如"看看有哪些规则"应加载 <code>self-growing-kb</code>。</li>
+  <li>给 <code>self-growing-kb</code> 指定持久数据目录 <code>KB_DATA_DIR</code>（指向当前工作区，不要用 Skill 内默认目录，避免升级丢失）：<code>KB_DATA_DIR=&lt;持久目录&gt; python scripts/kb.py status</code>。</li>
+  <li>首次使用前<b>逐条核对 9 条种子规则</b>（含历史遗留的力量训练约定等），删除或改写不适用于你的条目；此步只做核对，不做自动批准。</li>
+  <li>把去重状态目录 <code>push_state</code> 迁到持久路径；webhook 只从环境变量或本地安全文件读，写入前运行一次凭据扫描（<code>grep -E "ghp_|github_pat_|webhook" &lt;交付目录&gt;</code> 应为空）。</li>
+  <li>读取当前环境的真实自动化配置，记录 <code>skills_json</code> 字段的实际格式（快照显示为字符串 <code>"[]"</code>），<b>先用单一任务试点确认格式再谈批量</b>。</li>
+</ol>
+<h4>预期效果</h4><p>7 个新 Skill 可在真实对话中被触发；规则库与去重状态升级不丢失；敏感数据不进入交付物。</p>
+<h4>可衡量指标</h4>
+<table><tr><th>指标</th><th>基线</th><th>目标</th><th>测量方法</th></tr>
+<tr><td>Skill 可被触发数</td><td>0（未刷新）</td><td>7/7</td><td>逐条显式触发语，观察是否加载对应 SKILL.md</td></tr>
+<tr><td>规则库持久目录生效</td><td>默认 Skill 内</td><td>1 个当前工作区目录</td><td><code>kb.py status</code> 输出路径核对</td></tr>
+<tr><td>凭据泄漏命中数</td><td>未知</td><td>0</td><td>grep 扫描交付目录</td></tr>
+</table>
+<h4>风险与限制</h4>
+<ul>
+  <li>触发测试此前是脚本/结构/代理测试，<b>不是真实 LLM 触发</b>；负向误判此前仍有 2 条，需真实对话复核。</li>
+  <li><code>kb.py init --reset</code> 会清空全部数据且不可恢复，禁止在核对阶段使用。</li>
+  <li>配置快照过期且来自另一台机器，字段格式以当前环境为准。</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="hd"><span class="tag t-p0">L1 P0</span><b>单任务试点：每日要点挂 ima-research + wecom-push</b><span class="kv">风险 低 ｜ 依赖 L0</span></div>
+<h4>实施步骤</h4>
+<ol>
+  <li>在自动化配置中定位"A股库每日要点·生成并推送企微"任务（快照中 ID <code>109c442e-...</code>，注意快照未必是最新，以当前环境为准）。</li>
+  <li>把该任务 <code>skills_json</code> 从空数组改为挂载两个 Skill（<b>格式以 L0 实测为准</b>，示意）：<code>["ima-research","wecom-push"]</code>。</li>
+  <li>按 <code>ima-research</code> 的工作流改写 prompt 中的检索段：用 <code>search_knowledge_chunk_pro</code> + 已固化的 3 个 A股板块 folder_id，当日判断只用 <code>time_wording</code> 纯时刻规则，删掉"试库 ID/试 create_time_filter"的试错描述。</li>
+  <li>推送段交 <code>wecom-push</code>：先算内容 SHA → <code>should_push</code> 判定 → <code>notify</code> → 成功 <code>mark_ok</code>；失败 <code>mark_fail</code> 入重试队列。</li>
+  <li><b>连续运行两次</b>：第 1 次应推送，第 2 次同 SHA 应跳过（去重生效）。</li>
+  <li>试点通过后再考虑推广，不要同时改多个任务。</li>
+</ol>
+<h4>预期效果</h4><p>检索从"每次试库试 folder_id"变成按配置一次命中；重复运行不再刷屏；推送失败留痕可重放。</p>
+<h4>可衡量指标</h4>
+<table><tr><th>指标</th><th>基线</th><th>目标</th><th>测量方法</th></tr>
+<tr><td>单次要点检索的 chunk_pro 调用次数</td><td>约 2–4 次（试库/试板块）</td><td>≤ 板块数，且无失败试调用</td><td>任务日志中 MCP 调用计数</td></tr>
+<tr><td>同 SHA 重复推送条数</td><td>Exists（刷屏）</td><td>0</td><td><code>push_state/&lt;name&gt;.json</code> 的 history 中同 SHA 成功次数</td></tr>
+<tr><td>失败可重放率</td><td>0（无留痕）</td><td>100%</td><td>注入一次失败，检查 <code>pending_retry</code> 非空</td></tr>
+<tr><td>skills_json 挂载任务数</td><td>0/27</td><td>1/27（试点）</td><td>automations 表统计</td></tr>
+</table>
+<h4>风险与限制</h4>
+<ul>
+  <li><code>search_knowledge_base</code> 搜不到正文，必须用 <code>search_knowledge_chunk_pro</code>；<code>create_time_filter</code> 实测拿不到当日数据，勿用。</li>
+  <li>库 ID / folder_id 快照为 2026-12-07，失效时以 MCP 实时结果为准并更新快照。</li>
+  <li>webhook 是敏感凭据，绝不写进脚本、仓库、报告；未配置时返回 <code>no_config</code>，不假装成功。</li>
+  <li>输出必须无买卖建议、无目标价；研报"利润增长"须提示核对扣非口径。</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="hd"><span class="tag t-p0">L2 P0</span><b>交接闭环：task-archive + task-resume</b><span class="kv">风险 低 ｜ 依赖 L0</span></div>
+<h4>实施步骤</h4>
+<ol>
+  <li>确定一个真实交接场景（A/B 协作或换机器续接），建立归档目录，按 <code>assets/</code> 四模板填写 CONTEXT / STATUS / TASKS / RECOVER，把"路径、命令、关键决策、未完成项"写全，不留"我记得上次……"的隐含上下文。</li>
+  <li>生成清单：<code>python scripts/pack_task.py &lt;bundle_dir&gt; --task-id &lt;id&gt; --title &lt;标题&gt; --workspace &lt;源工作区&gt;</code>，输出应含 <code>ALL_MATCH_READY = True</code>。</li>
+  <li>推送前 grep 归档包确认无 token / 凭据 / 手机号；再用 <code>github-token-push</code> 上传到 <code>task-archives/&lt;task-id&gt;/</code>（推送方式见 L6）。</li>
+  <li>在 B 端恢复：<code>python scripts/fetch_task.py &lt;raw_base&gt; &lt;target_dir&gt; --repo rgck1/ai-archive --bundle task-archives/&lt;task-id&gt;</code>，应逐文件 <code>OK</code> 且 <code>ALL_MATCH = True</code>。</li>
+  <li>按 CONTEXT → STATUS → TASKS → RECOVER 顺序续接，<b>不重读全部历史会话</b>。</li>
+</ol>
+<h4>预期效果</h4><p>跨会话/跨机器续接从"重读全部会话（分钟~小时级）"变成"读四件套 + SHA 校验（分钟级）"，且传输损坏可被检测。</p>
+<h4>可衡量指标</h4>
+<table><tr><th>指标</th><th>基线</th><th>目标</th><th>测量方法</th></tr>
+<tr><td>单次交接恢复耗时</td><td>30–120 分钟（重读会话，估计）</td><td>≤ 5 分钟</td><td>从发起 fetch 到读完四件套的计时</td></tr>
+<tr><td>ALL_MATCH 校验通过率</td><td>无校验</td><td>100%</td><td>恢复日志汇总</td></tr>
+<tr><td>损坏检出能力</td><td>无</td><td>改 1 个文件必报 MISMATCH</td><td>注入改动后复验</td></tr>
+<tr><td>归档包凭据命中数</td><td>未知</td><td>0</td><td>grep 归档目录</td></tr>
+</table>
+<h4>风险与限制</h4>
+<ul>
+  <li>MANIFEST 的 sha256 只对打包目录内文件有效；打包后任何文件变动都要重跑 <code>pack_task.py</code>，否则恢复校验失败。</li>
+  <li>脚本跳过隐藏目录；<code>--repo/--branch</code> 必须与归档时一致。</li>
+  <li>raw.githubusercontent.com 被拦截时脚本自动回退 Contents API（公开读无需令牌），无需手动换源。</li>
+  <li><code>ALL_MATCH=False</code> 时严禁继续任务——文件可能损坏或被篡改，先重新拉取。</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="hd"><span class="tag t-p1">L3 P1</span><b>上线门槛：factor-validation 串入策略复盘</b><span class="kv">风险 中 ｜ 依赖 L0</span></div>
+<h4>实施步骤</h4>
+<ol>
+  <li>把 <code>factor-validation</code> 挂到"因子/策略周度复盘、上线前审查"类任务；在工作流中先跑回测 Skill 出净值，再做有效性判定。</li>
+  <li><b>先判口径</b>：确认结果是逐日 mark-to-market；若沿用旧平摊口径，直接判不可信并停止，绝不用其夏普 5.62 / 日胜率 65.6% 作通过依据。</li>
+  <li>零依赖门槛判定：<code>python scripts/gate_check.py &lt;result.json&gt; --out &lt;report.md&gt;</code>；结论口径为"硬门槛不过→否决；仅软门槛/UNKNOWN→需你拍板；全过→通过"。</li>
+  <li>需要处理复杂检验（安慰剂、BH-FDR、Walk-Forward、DSR/PBO）时，先确认 numpy/pandas 与数据文件齐备、并把脚本里的硬编码路径 <code>D:/我的工作台/02.输出区</code> 改成实际路径，再运行对应脚本；不齐备就只用 <code>gate_check.py</code> 做口径判定。</li>
+  <li>把 <code>report.md</code> 归档，作为该候选策略是否进入下一步的书面依据。</li>
+</ol>
+<h4>预期效果</h4><p>用可审计的 12 门槛替代"漂亮回测直接采信"，杜绝平摊口径夏普虚高与过拟合策略被误放行。</p>
+<h4>可衡量指标</h4>
+<table><tr><th>指标</th><th>基线</th><th>目标</th><th>测量方法</th></tr>
+<tr><td>候选策略 gate_check 报告归档率</td><td>0</td><td>100%</td><td>归档报告数 / 候选策略数</td></tr>
+<tr><td>硬门槛误放行数</td><td>曾采信平摊口径</td><td>0</td><td>结论"否决"却进入下一步的条目数</td></tr>
+<tr><td>UNKNOWN 被填 0/前值的次数</td><td>未知</td><td>0</td><td>审阅 report.md 的 UNKNOWN 条目</td></tr>
+</table>
+<h4>风险与限制</h4>
+<ul>
+  <li>重检验脚本需 numpy/pandas 且原路径硬编码，本机只保证 <code>gate_check.py</code> 零依赖可跑；不要假设重脚本能直接运行。</li>
+  <li>结论"通过"只表示统计门槛达到，<b>不构成任何投资建议</b>，也不承诺收益。</li>
+  <li>事件总数 &lt;20 统计不足，须降级为描述性；多因子/多试验必须做 BH-FDR(q=0.10) 或 Bonferroni。</li>
+  <li>历史事实源显示六组因子全部未过门槛——复用的是方法论，展示时按实际判定结果，不要预设立场。</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="hd"><span class="tag t-p1">L4 P1</span><b>推送统一出口：wecom-push 覆盖通知侧</b><span class="kv">风险 中 ｜ 依赖 L1</span></div>
+<h4>实施步骤</h4>
+<ol>
+  <li>梳理所有会产生通知的任务：净值探测（8 项整点，快照显示已 PAUSED 并合并为 HOURLY）、持仓抓取、信息雷达、每日要点；<b>只改 ACTIVE 项，PAUSED/已合并项先不动</b>。</li>
+  <li>把各任务的"推送/告警"段统一改为调用 <code>wecom-push</code>：普通通知用 <code>should_push</code>（单 SHA）；状态迁移场景（如调仓 pending→success）用 <code>should_push_state</code>（id+status 双字段）。</li>
+  <li>Cookie/风控告警统一走 <code>cookie_alert</code>（服务器侧 6 小时冷却）；消息按 <code>references/消息类型与优先级.md</code> 分级，P0 立即推、低优先级按会话窗口合并。</li>
+  <li>长内容依赖 <code>notify</code> 自动截断（1500 字 / 4096 字节）；失败一律 <code>mark_fail</code> 入 <code>pending_retry</code>，下次任务开头先 <code>pending(name)</code> 重放。</li>
+  <li>先在一项 ACTIVE 任务上观察 1–2 个运行周期，确认无刷屏、无漏报后再横向推广。</li>
+</ol>
+<h4>预期效果</h4><p>通知去重、失败可重放、Cookie 告警有冷却，减少无效打扰和漏报。</p>
+<h4>可衡量指标</h4>
+<table><tr><th>指标</th><th>基线</th><th>目标</th><th>测量方法</th></tr>
+<tr><td>重复推送条数</td><td>Exists</td><td>0</td><td>push_state history 同 SHA 成功次数</td></tr>
+<tr><td>Cookie 告警 6h 内条数</td><td>每次失败即告警</td><td>≤ 1</td><td>告警日志按 6h 窗口计数</td></tr>
+<tr><td>失败可重放率</td><td>0</td><td>100%</td><td>pending_retry 非空比例</td></tr>
+<tr><td>超长消息截断合规率</td><td>未知</td><td>100%</td><td>推送文本长度 ≤ 限制</td></tr>
+</table>
+<h4>风险与限制</h4>
+<ul>
+  <li>单 SHA 去重对"内容不变但状态变"会漏报（如已成交），必须用双字段模式。</li>
+  <li>探测脚本（净值/持仓）强依赖雪球 Cookie + TAT 通道 + 住宅 IP，环境耦合重，<b>不适合封装为通用 Skill</b>，只统一其通知侧。</li>
+  <li>推送失败不得静默吞掉，也不得影响探测主流程；webhook 不得进入任何交付物。</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="hd"><span class="tag t-p1">L5 P1</span><b>规则治理：self-growing-kb 工作前 read / 工作后 reflect</b><span class="kv">风险 中 ｜ 依赖 L0</span></div>
+<h4>实施步骤</h4>
+<ol>
+  <li>形成固定动作：每日开工先 <code>KB_DATA_DIR=&lt;dir&gt; python scripts/kb.py read</code>，把生效规则作为本次约束；收工运行 <code>reflect</code> 回流本次对规则的采纳或修正。</li>
+  <li>出现规则意图时按序操作：<code>event</code>/<code>signal</code> 记录原始事实（只追加）→ <code>candidate</code> 登记候选 → <code>compile</code> 产出变更候选。</li>
+  <li><b>审批权在你</b>：只有你明确同意后，才由你执行 <code>apply --approve &lt;id&gt;</code>；不同意用 <code>apply --reject &lt;id&gt;</code> 留痕。AI 不得自行批准。</li>
+  <li>定期 <code>sync-docs</code> 渲染回 rules.md；你说"挑战我"时用 <code>challenge</code> 主动审视规则矛盾。</li>
+</ol>
+<h4>预期效果</h4><p>偏好与硬性规则从散落对话变成可审计内核，规则变更可追溯、不漂移。</p>
+<h4>可衡量指标</h4>
+<table><tr><th>指标</th><th>基线</th><th>目标</th><th>测量方法</th></tr>
+<tr><td>规则变更审批留痕一致性</td><td>0</td><td>100%</td><td><code>status</code> 中审批记录数 = 你的明确批准次数</td></tr>
+<tr><td>AI 自行批准次数</td><td>—</td><td>0</td><td>审阅 apply 记录的来源</td></tr>
+<tr><td>工作前 read 执行率</td><td>0</td><td>≥ 90% 工作日</td><td>工作日志打卡</td></tr>
+</table>
+<h4>风险与限制</h4>
+<ul>
+  <li>核心纪律：AI 只能产出候选并请你确认，<b>绝对不能自行 <code>apply --approve</code></b>。</li>
+  <li>事件/信号流只追加，不要手工编辑 JSONL 历史；要改规则只能走 apply。</li>
+  <li>规则文本不要写精确健康细节、绝对路径或凭据；公开仓库前脱敏。</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="hd"><span class="tag t-p2">L6 P2</span><b>归档同步：github-token-push</b><span class="kv">风险 中 ｜ 依赖 L2</span></div>
+<h4>实施步骤</h4>
+<ol>
+  <li>先探环境：<code>python scripts/github_push.py --repo &lt;owner&gt;/&lt;repo&gt; --source &lt;dir&gt; --dry-run</code>，看自动探测的凭据方式与规划路径。</li>
+  <li>冒烟：<code>--limit 1 --mode pat</code> 单文件验证 created/unchanged 与目标路径；再全量运行并用 <code>--out</code> 保存结果 JSON。</li>
+  <li>凭据选择优先级：Actions 内置 <code>GITHUB_TOKEN</code> &gt; GitHub App 安装令牌 &gt; fine-grained PAT；<b>撤销 classic PAT</b>，令牌只从环境变量读，绝不落盘。</li>
+  <li>逐文件核对结果 JSON 的字节数与 blob 链接；重复运行同一目录应全部 <code>unchanged</code>（幂等）。</li>
+  <li>如需配置自动同步 workflow，注意 <code>.github/workflows/</code> 的写入需额外 <b>Workflows: write</b> 权限，通常由网页创建或单独授权。</li>
+</ol>
+<h4>预期效果</h4><p>归档包上传幂等、结果可核对；凭据最小权限、无长期 PAT 落盘风险。</p>
+<h4>可衡量指标</h4>
+<table><tr><th>指标</th><th>基线</th><th>目标</th><th>测量方法</th></tr>
+<tr><td>重复上传的写入抖动</td><td>可能每次都 PUT</td><td>0（第二次全 unchanged）</td><td>结果 JSON 的 unchanged 计数</td></tr>
+<tr><td>classic PAT 数量</td><td>1（scope=repo）</td><td>0</td><td>GitHub Settings → PAT 列表</td></tr>
+<tr><td>结果 JSON 令牌字段</td><td>—</td><td>0</td><td>grep <code>ghp_|github_pat_</code></td></tr>
+</table>
+<h4>风险与限制</h4>
+<ul>
+  <li>写 <code>.github/workflows/</code> 即使有 Contents 写权限也会 403，需单独 Workflows 权限；GitHub App 本体需网页一次性创建。</li>
+  <li><code>GITHUB_TOKEN</code> 推送不触发新 workflow，需串联时用 App 令牌；细粒度 PAT 的 Contents 默认只读，要手动改 Read and write。</li>
+  <li>令牌一旦进入对话或文件即视为泄露，应立即撤销。</li>
+  <li>归档包推送公开仓库前必须脱敏。</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="hd"><span class="tag t-p2">L7 P2</span><b>批量挂载其余任务</b><span class="kv">风险 高 ｜ 依赖 L1–L5 全部验证</span></div>
+<h4>实施步骤</h4>
+<ol>
+  <li>仅在 L1–L5 均有实测通过记录后启动；按《效率方案》的"任务类型 → Skill 挂载映射"分组，<b>一批最多 3–5 项</b>。</li>
+  <li>每批改前先导出当前 automations 配置备份；改 <code>skills_json</code> 时保持其他字段（prompt、rrule、cwds、status）不变。</li>
+  <li>每批运行 1–2 个周期，核对三项：任务是否成功触发 Skill、输出是否符合预期、是否出现异常推送或错误结论；有异常立即回退该批。</li>
+  <li>全部通过后，再统计挂载率并更新任务映射文档。</li>
+</ol>
+<h4>预期效果</h4><p>Skill 从"对话里可用"变成"定时任务自动可用"，规模化释放效率。</p>
+<h4>可衡量指标</h4>
+<table><tr><th>指标</th><th>基线</th><th>目标</th><th>测量方法</th></tr>
+<tr><td>skills_json 非空任务占比</td><td>0/27</td><td>试点 1/27 → 分批至 ACTIVE 全覆盖</td><td>automations 表统计（ACTIVE 项优先）</td></tr>
+<tr><td>批量后任务异常率</td><td>—</td><td>0（有异常即回退）</td><td>每批运行日志</td></tr>
+</table>
+<h4>风险与限制</h4>
+<ul>
+  <li>这是<b>全清单中风险最高的一步</b>：批量修改可能同时影响多项任务，务必小批、可回滚、逐批验证。</li>
+  <li>快照中多条整点任务已 PAUSED 并合并为 HOURLY，挂载前先确认真实状态，避免对无效任务做改动。</li>
+  <li>任何涉及实盘持仓同步、线上部署的动作都不在批量挂载范围内，需另行批准。</li>
+</ul>
+</div>
+
+<h2>四、度量看板（基线 → 目标）</h2>
+<table>
+  <tr><th style="width:24%">指标</th><th style="width:22%">基线（来源）</th><th style="width:20%">阶段目标</th><th>说明</th></tr>
+  <tr><td>跨会话交接恢复耗时</td><td>30–120 分钟（估计，来自"重读会话"现状）</td><td>≤ 5 分钟</td><td>L2 试点期先记录实测基线，再设硬目标</td></tr>
+  <tr><td>检索一次命中率</td><td>2–4 次调用（试库试板块）</td><td>无失败试调用</td><td>L1 任务日志计数</td></tr>
+  <tr><td>同 SHA 重复推送条数</td><td>存在刷屏（推送说明文档）</td><td>0</td><td>L1/L4 push_state</td></tr>
+  <tr><td>候选策略门槛报告归档率</td><td>0（无门槛记录）</td><td>100%</td><td>L3 报告归档数/候选数</td></tr>
+  <tr><td>硬门槛误放行数</td><td>曾采信平摊口径</td><td>0</td><td>L3 结论"否决"仍上线数</td></tr>
+  <tr><td>规则变更审批一致率</td><td>0（无审计）</td><td>100%</td><td>L5 审批记录对齐</td></tr>
+  <tr><td>skills_json 挂载任务数</td><td>0/27（配置快照实测）</td><td>1 → ACTIVE 覆盖</td><td>L1/L7 分批推进</td></tr>
+  <tr><td>classic PAT 数量</td><td>1（快照提醒项）</td><td>0</td><td>S 令牌轮换</td></tr>
+  <tr><td>交付物凭据命中数</td><td>未知</td><td>0</td><td>每轮 grep 扫描</td></tr>
+</table>
+<div class="note"><b>关于基线</b>：标注"估计"的项目来自现状描述而非实测。L1/L2 试点期必须先记录真实基线，再把上表目标固化为硬指标，避免用估算值考核。</div>
+
+<h2>五、分阶段路线图</h2>
+<table>
+  <tr><th style="width:12%">阶段</th><th style="width:26%">内容</th><th style="width:20%">通过条件</th><th>不通过时</th></tr>
+  <tr><td><span class="phase">第 0 步 前置</span></td><td>L0：刷新会话、目录落位、规则核对、凭据扫描</td><td>7/7 可触发、凭据命中 0</td><td>停在 L0，排查触发与凭据</td></tr>
+  <tr><td><span class="phase">第 1 步 试点</span></td><td>L1 每日要点 + L2 交接闭环</td><td>两指标达标、连续两次去重通过、ALL_MATCH=True</td><td>回退试点任务，修 prompt/配置格式</td></tr>
+  <tr><td><span class="phase">第 2 步 扩面</span></td><td>L3 门槛 + L4 推送 + L5 规则</td><td>报告归档 100%、无刷屏、审批留痕一致</td><td>逐项回退，缩小到单项再验证</td></tr>
+  <tr><td><span class="phase">第 3 步 同步</span></td><td>L6 GitHub 同步 + S 令牌轮换收口</td><td>幂等成立、classic PAT 撤销</td><td>暂停同步，走网页授权</td></tr>
+  <tr><td><span class="phase">第 4 步 规模化</span></td><td>L7 小批挂载其余 ACTIVE 任务</td><td>每批无异常</td><td>立即回退该批，保留已验证部分</td></tr>
+</table>
+
+<h2>六、风险登记册与限制</h2>
+<table>
+  <tr><th style="width:5%">#</th><th style="width:24%">风险 / 限制</th><th style="width:12%">影响</th><th>缓解措施</th></tr>
+  <tr><td>1</td><td>配置快照过期且来自另一台机器（2026-11-24，路径 <code>C:\Users\RG</code>）</td><td>高</td><td>执行前读取当前环境真实 automations 配置；禁止照抄快照路径与 ID</td></tr>
+  <tr><td>2</td><td>多条整点任务已 PAUSED 并合并为 HOURLY</td><td>中</td><td>只改 ACTIVE 项；PAUSED/已合并项先不动，避免无效改动</td></tr>
+  <tr><td>3</td><td><code>skills_json</code> 字段格式未在本环境验证</td><td>高</td><td>L0 先记录格式；L1 单任务试点确认后再批量</td></tr>
+  <tr><td>4</td><td>新 Skill 需刷新会话才触发；触发测试非真实 LLM</td><td>中</td><td>刷新后逐条显式触发验证；复核此前 2 条负向误判</td></tr>
+  <tr><td>5</td><td>重检验脚本依赖 numpy/pandas + 硬编码路径</td><td>中</td><td>先用 <code>gate_check.py</code>；重脚本前改路径、装依赖，否则明确告知缺什么</td></tr>
+  <tr><td>6</td><td>self-growing-kb 种子规则含非适用条目</td><td>中</td><td>首次 init 后逐条核对删改；AI 不得自行批准</td></tr>
+  <tr><td>7</td><td>webhook / token / 归档含敏感信息</td><td>高</td><td>环境变量读取；推送前脱敏；每轮 grep 扫描；不进任何交付物</td></tr>
+  <tr><td>8</td><td><code>.github/workflows/</code> 写入 403；App 本体需网页创建</td><td>中</td><td>网页创建或补 Workflows: write；不假定 API 可写</td></tr>
+  <tr><td>9</td><td>线上工作台冻结，误上线 / 误部署 / 误下单</td><td>高</td><td>本手册全程不碰实盘、不下单、不自动部署；上线需另行批准</td></tr>
+  <tr><td>10</td><td>部分基线为估计值</td><td>低</td><td>试点期记录实测基线后再固化硬目标</td></tr>
+</table>
+
+<h2>七、一句话结论</h2>
+<div class="info">先刷新会话做 L0，再用"每日要点"和"交接闭环"两项拿到可量化战果（L1/L2）；确认格式与指标后再推 L3–L5 的质量与治理能力；同步（L6）与令牌轮换（S）并行收口；<b>只有前面全部验证通过，才做 L7 批量挂载</b>。每一步都留可回退的备份，全程不碰实盘、不上线、不下单。</div>
+
+<p class="small">边界声明：本手册仅评估工具与流程效率，所列 Skill 均不产生买卖指令、目标价或收益承诺；任何投研结论以你自己的判断为准。</p>
+</div>
+</body>
+</html>

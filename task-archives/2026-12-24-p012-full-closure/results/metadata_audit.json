@@ -1,0 +1,122 @@
+{
+  "audit": {
+    "aggressive_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "bias_analysis_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "execution_sensitivity_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "final_candidates_metrics.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "final_summary.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "finalization_report.json": {
+      "status": "patched",
+      "had_meta": false,
+      "added": [
+        "capital",
+        "clean_rules",
+        "cost_model",
+        "data_fingerprint",
+        "end",
+        "eval_start",
+        "execution",
+        "generated_at",
+        "lot",
+        "numpy_seed",
+        "random_seed",
+        "rebalance_threshold",
+        "schema_version",
+        "script",
+        "warmup_start"
+      ]
+    },
+    "portfolio_weighting_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "risk_and_target_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "robustness_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "screened_etf_robustness_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "screened_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "screened_robustness_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "stock_aggressive_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "stock_robustness_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "strategy_metrics.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "survivorship_stress_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "target_ladder.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "unified_11_strategies.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "unified_benchmark.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "vol_target_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "walk_forward_bootstrap_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    }
+  },
+  "unified_fields": [
+    "schema_version",
+    "script",
+    "generated_at",
+    "capital",
+    "warmup_start",
+    "eval_start",
+    "end",
+    "cost_model",
+    "lot",
+    "rebalance_threshold",
+    "execution",
+    "clean_rules",
+    "random_seed",
+    "numpy_seed",
+    "data_fingerprint"
+  ]
+}

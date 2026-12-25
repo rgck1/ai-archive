@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "script": "execution_sensitivity.py",
+    "generated_at": "2026-12-25 12:02:42",
+    "capital": 100000.0,
+    "warmup_start": "2020-01-01",
+    "eval_start": "2021-01-04",
+    "end": "2026-12-24",
+    "cost_model": {
+      "commission_rate": 0.00025,
+      "min_commission": 5.0,
+      "slippage_rate_per_side": 0.0005,
+      "stamp_duty_sell_stock": 0.001,
+      "stamp_duty_etf": 0.0
+    },
+    "lot": 100,
+    "rebalance_threshold": 0.03,
+    "execution": "T日收盘信号 / T+1开盘成交 / 无未来函数 / 仅ffill不bfill",
+    "clean_rules": {
+      "adj": "qfq_only",
+      "history_basis": "full_history_before_slice",
+      "etf_max_jump": 0.3,
+      "etf_max_cum": 10.0,
+      "etf_min_first_px": 0.1,
+      "etf_min_days": 250,
+      "stock_max_jump": 0.3,
+      "stock_max_cum": 20.0,
+      "stock_min_first_px": 1.0,
+      "stock_min_days": 800,
+      "volume_unit": "shares_or_units_not_lots",
+      "volume_lot_batch_cutoff": "2019-12-31",
+      "forward_fill_only": true
+    },
+    "random_seed": 42,
+    "numpy_seed": 20261224,
+    "data_fingerprint": "f5f3f10f6d03c156",
+    "variants": [
+      "baseline",
+      "liq_0p3pct",
+      "liq_0p1pct",
+      "signal_lag1d",
+      "exec_ohlc4",
+      "stress_liq_slip"
+    ],
+    "participation_upper_bounds": {
+      "baseline": "1%",
+      "liq_0p3pct": "0.3%",
+      "liq_0p1pct": "0.1%"
+    },
+    "ohlc4_warning": "OHLC4 需T+1收盘后才知道，仅作乐观上界，不可作为可执行成交口径",
+    "strict_matching": true
+  },
+  "strategies": {
+    "C_推荐组合": {
+      "baseline": {
+        "total_return": 0.8264,
+        "annual_return": 0.1105,
+        "max_drawdown": -0.2686,
+        "volatility": 0.1733,
+        "sharpe": 0.576,
+        "calmar": 0.411,
+        "win_rate": 0.5223,
+        "profit_loss_ratio": 1.78,
+        "round_trips": 649,
+        "total_orders": 1318,
+        "final_equity": 182639.91,
+        "avg_exposure": 0.9442
+      },
+      "liq_0p3pct": {
+        "total_return": 0.8026,
+        "annual_return": 0.108,
+        "max_drawdown": -0.2682,
+        "volatility": 0.1724,
+        "sharpe": 0.565,
+        "calmar": 0.403,
+        "win_rate": 0.518,
+        "profit_loss_ratio": 1.772,
+        "round_trips": 639,
+        "total_orders": 1291,
+        "final_equity": 180263.54,
+        "avg_exposure": 0.9362
+      },
+      "liq_0p1pct": {
+        "total_return": 0.7984,
+        "annual_return": 0.1075,
+        "max_drawdown": -0.1786,
+        "volatility": 0.1487,
+        "sharpe": 0.627,
+        "calmar": 0.602,
+        "win_rate": 0.4978,
+        "profit_loss_ratio": 2.047,
+        "round_trips": 687,
+        "total_orders": 1380,
+        "final_equity": 179838.93,
+        "avg_exposure": 0.8656
+      },
+      "signal_lag1d": {
+        "total_return": 0.7236,
+        "annual_return": 0.0994,
+        "max_drawdown": -0.2684,
+        "volatility": 0.1749,
+        "sharpe": 0.515,
+        "calmar": 0.37,
+        "win_rate": 0.5066,
+        "profit_loss_ratio": 1.718,
+        "round_trips": 533,
+        "total_orders": 1068,
+        "final_equity": 172355.04,
+        "avg_exposure": 0.9504
+      },
+      "exec_ohlc4": {
+        "total_return": 0.6939,
+        "annual_return": 0.0961,
+        "max_drawdown": -0.2756,
+        "volatility": 0.1705,
+        "sharpe": 0.506,
+        "calmar": 0.349,
+        "win_rate": 0.5171,
+        "profit_loss_ratio": 1.692,
+        "round_trips": 615,
+        "total_orders": 1283,
+        "final_equity": 169392.87,
+        "avg_exposure": 0.9486
+      },
+      "stress_liq_slip": {
+        "total_return": 0.6768,
+        "annual_return": 0.0941,
+        "max_drawdown": -0.2702,
+        "volatility": 0.1722,
+        "sharpe": 0.492,
+        "calmar": 0.348,
+        "win_rate": 0.5333,
+        "profit_loss_ratio": 1.532,
+        "round_trips": 555,
+        "total_orders": 1098,
+        "final_equity": 167675.1,
+        "avg_exposure": 0.9407
+      }
+    },
+    "B0_动量Top1": {
+      "baseline": {
+        "total_return": 2.6135,
+        "annual_return": 0.2505,
+        "max_drawdown": -0.2752,
+        "volatility": 0.2524,
+        "sharpe": 0.933,
+        "calmar": 0.91,
+        "win_rate": 0.5745,
+        "profit_loss_ratio": 1.76,
+        "round_trips": 47,
+        "total_orders": 95,
+        "final_equity": 361350.09,
+        "avg_exposure": 0.8845
+      },
+      "liq_0p3pct": {
+        "total_return": 2.6985,
+        "annual_return": 0.2556,
+        "max_drawdown": -0.275,
+        "volatility": 0.2376,
+        "sharpe": 0.993,
+        "calmar": 0.929,
+        "win_rate": 0.5714,
+        "profit_loss_ratio": 1.92,
+        "round_trips": 42,
+        "total_orders": 85,
+        "final_equity": 369847.24,
+        "avg_exposure": 0.8119
+      },
+      "liq_0p1pct": {
+        "total_return": 3.0445,
+        "annual_return": 0.2753,
+        "max_drawdown": -0.2159,
+        "volatility": 0.2412,
+        "sharpe": 1.046,
+        "calmar": 1.275,
+        "win_rate": 0.5946,
+        "profit_loss_ratio": 3.139,
+        "round_trips": 37,
+        "total_orders": 76,
+        "final_equity": 404449.47,
+        "avg_exposure": 0.7675
+      },
+      "signal_lag1d": {
+        "total_return": 1.6865,
+        "annual_return": 0.1877,
+        "max_drawdown": -0.4097,
+        "volatility": 0.2859,
+        "sharpe": 0.675,
+        "calmar": 0.458,
+        "win_rate": 0.5306,
+        "profit_loss_ratio": 1.572,
+        "round_trips": 49,
+        "total_orders": 99,
+        "final_equity": 268650.45,
+        "avg_exposure": 0.9385
+      },
+      "exec_ohlc4": {
+        "total_return": 2.366,
+        "annual_return": 0.2352,
+        "max_drawdown": -0.2881,
+        "volatility": 0.2492,
+        "sharpe": 0.892,
+        "calmar": 0.816,
+        "win_rate": 0.5532,
+        "profit_loss_ratio": 1.84,
+        "round_trips": 47,
+        "total_orders": 95,
+        "final_equity": 336598.8,
+        "avg_exposure": 0.8834
+      },
+      "stress_liq_slip": {
+        "total_return": 2.2608,
+        "annual_return": 0.2284,
+        "max_drawdown": -0.2819,
+        "volatility": 0.2379,
+        "sharpe": 0.899,
+        "calmar": 0.81,
+        "win_rate": 0.5476,
+        "profit_loss_ratio": 1.906,
+        "round_trips": 42,
+        "total_orders": 85,
+        "final_equity": 326079.33,
+        "avg_exposure": 0.8114
+      }
+    }
+  },
+  "rolling_1y_excess_vs_hs300": {
+    "C_推荐组合": {
+      "P5": -0.0758,
+      "P50": 0.1246,
+      "P95": 0.4707,
+      "p_excess_ge_8pct": 0.6416
+    },
+    "B0_动量Top1": {
+      "P5": -0.0604,
+      "P50": 0.2843,
+      "P95": 0.7744,
+      "p_excess_ge_8pct": 0.7937
+    }
+  }
+}

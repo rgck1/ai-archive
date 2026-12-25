@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>量化舵·五维择时 — 工作台接入评估报告</title>
+<style>
+  :root{--bg:#f5f6f8;--card:#fff;--t:#1f2329;--sub:#646a73;--line:#e5e6eb;--red:#d92e20;--green:#1a9b4a;--amber:#d97706;--blue:#1664ff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--t);font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75;padding:34px 18px;font-size:14px}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:27px;margin:0 0 4px}
+  .meta{color:var(--sub);font-size:13px;margin-bottom:26px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 26px;margin-bottom:16px}
+  h2{font-size:18px;margin:0 0 14px;padding-left:11px;border-left:4px solid var(--blue)}
+  h3{font-size:15px;margin:18px 0 8px}
+  code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:12.5px;color:#c7254e;font-family:Consolas,monospace}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#f7f8fa;font-weight:600}
+  ul,ol{margin:8px 0;padding-left:22px} li{margin:4px 0}
+  .tag{display:inline-block;padding:2px 8px;border-radius:10px;font-size:11.5px;font-weight:600;color:#fff;white-space:nowrap}
+  .ok{background:var(--green)} .warn{background:var(--amber)} .bad{background:var(--red)} .grey{background:#8a9099}
+  .concl{background:#fff7e6;border-left:4px solid var(--amber);padding:14px 18px;border-radius:0 8px 8px 0;margin:14px 0}
+  .concl-red{background:#fff0ef;border-left-color:var(--red)}
+  .concl-green{background:#e9fbef;border-left-color:var(--green)}
+  .small{font-size:12.5px;color:var(--sub)}
+  .kpi{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+  .kpi div{flex:1;min-width:130px;background:#f7f8fa;border:1px solid var(--line);border-radius:8px;padding:12px}
+  .kpi b{display:block;font-size:21px;margin-top:3px}
+  .neg{color:var(--green)} .pos{color:var(--red)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>量化舵·五维择时 — 工作台接入评估报告</h1>
+<div class="meta">评估时间：2026-12-19 00:30 ｜ 对象：抖音「量化舵」五维择时科普视频 ｜ 数据：本机工作台能力 + 实测数据源 + 引擎自检回测</div>
+
+<div class="card">
+<h2>〇、一句话结论</h2>
+<div class="concl concl-red">
+<strong>现阶段不建议接入。</strong>核心障碍不是工作台能力不足，而是<strong>策略规则本身不可得</strong>——视频仅有 1 句文案、无逐字口播稿（转写服务连续两次超时，含 900 秒超时），无法确定 PCR/偏度/升贴水/持仓比/主力资金的计算口径、阈值、权重、标的与频率。工作台的回测/数据/展示链路已实测跑通，但<strong>没有可忠实还原的策略可供回测</strong>。建议按报告末尾的替代路径补全信息后再评估。
+</div>
+</div>
+
+<div class="card">
+<h2>一、能力匹配</h2>
+<p>你当前工作台已具备接入该类策略所需的全部基础设施，逐项实测结果如下：</p>
+<table>
+<tr><th>能力层</th><th>已有工具 / 状态</th><th>本次实测</th><th>匹配度</th></tr>
+<tr><td>数据接入</td><td>通达信 connector（实时行情、K线、F10、期货、期权T型报价）；腾讯/新浪行情源</td><td>中金所 IF/IH/IM 期货含持仓量、仓差✓；50ETF/300ETF 期权T型报价含隐波、希腊字母✓；个股主力资金 51 日历史✓；沪深300/50ETF 700 根日线✓</td><td><span class="tag ok">强</span></td></tr>
+<tr><td>指标计算</td><td>多周期技术面、多因子打分、事件归因、组合健康检查</td><td>回测引擎内置绩效计算，收益/回撤/夏普/胜率/交易次数均正常输出</td><td><span class="tag ok">强</span></td></tr>
+<tr><td>策略回测</td><td>a-share-backtest-engine（收盘确认→次日开盘成交→整手→成本口径固化）；因子验证 anti-overfit</td><td>本次自检回测全链路跑通，样本内外切分、参数敏感性均可执行</td><td><span class="tag ok">强</span></td></tr>
+<tr><td>自动化</td><td>定时 automation（日/周/月）、企微推送</td><td>可将择时信号做成每日盘前自动任务（前提：信号规则确定）</td><td><span class="tag ok">强</span></td></tr>
+<tr><td>展示</td><td>HTML 报告、内联图表、仪表盘、MCP 研究卡片</td><td>绩效可视化、净值曲线、信号看板均可承载</td><td><span class="tag ok">强</span></td></tr>
+</table>
+<div class="concl">结论：<strong>工程能力不是瓶颈。</strong>五个维度所需的原始数据在工作台内均可获取（部分需注意口径，见第二节）。真正缺的是<strong>策略定义</strong>。</div>
+</div>
+
+<div class="card">
+<h2>二、缺失信息（必须补充，否则无法接入）</h2>
+<p>视频 <code>13_7719356538686688521</code> 的全部可用文案仅有：</p>
+<p class="small">「从零搭建量化策略：五维择时——综合期权PCR、偏度以及期货升贴水、持仓比和主力资金相关的信号合成一个完整的量化策略，内容均为科普，不作为任何建议。」（289秒视频）</p>
+<p>逐字口播稿两次转写均超时（平台侧服务故障，本机无本地 ASR 引擎）。以下是逐维缺口及影响：</p>
+<table>
+<tr><th>维度</th><th>数据可得性（实测）</th><th>必须补充的信息</th><th>缺失影响</th></tr>
+<tr><td>① 期权 PCR</td><td>50ETF/300ETF 期权T型报价可取，但<strong>只有隐波/希腊字母，无成交量与持仓量</strong>，PCR 无法直接计算</td><td>PCR 口径（成交量/持仓量）、标的（50ETF还是300ETF）、期限、阈值</td><td><span class="tag bad">硬缺口</span> 需另行接入期权持仓/成交量数据源，否则该维无法落地</td></tr>
+<tr><td>② 偏度 Skew</td><td>期权隐波可取，可自行构造（如 25Δ 风险反转）</td><td>偏度定义、计算窗口、高低阈值</td><td><span class="tag warn">中</span> 口径 discretion 大，不同定义结果差异显著</td></tr>
+<tr><td>③ 期货升贴水</td><td>IF/IH/IM 当月/次月合约与现货指数均可取（本次实测到价差）</td><td>用哪个品种、近月还是远月、年化与否、阈值</td><td><span class="tag warn">中</span> 数据可得，但阈值需定义</td></tr>
+<tr><td>④ 持仓比</td><td>期货持仓量、仓差可取；融资融券等亦可查</td><td>「持仓比」具体指什么（期指持仓/成交？多空持仓？）</td><td><span class="tag bad">硬缺口</span> 术语歧义大，无法猜测</td></tr>
+<tr><td>⑤ 主力资金</td><td>个股主力净流入可取（51日历史）；指数级/全市场口径未验证</td><td>资金口径（个股/板块/全市场）、时间窗口、方向映射</td><td><span class="tag warn">中</span> 需明确是横截面选股还是总量择时</td></tr>
+</table>
+<h3>共性缺口（影响全局）</h3>
+<ul>
+<li><strong>标的与市场</strong>：视频未明确是 A股大盘择时（对应哪个指数）、个股选股，还是 ETF 轮动 → <span class="tag bad">待确认</span></li>
+<li><strong>频率</strong>：日频 / 周频 / 分钟级未说明 → <span class="tag bad">待确认</span></li>
+<li><strong>合成方式</strong>：五维是等权打分、投票、还是加权回归？权重多少？→ <span class="tag bad">待确认（最关键）</span></li>
+<li><strong>信号到仓位</strong>：得分如何映射到买卖/仓位？有无止损、持有期？→ <span class="tag bad">待确认</span></li>
+<li><strong>回测区间与参数来源</strong>：阈值是样本内拟合还是先验设定？→ <span class="tag bad">待确认</span></li>
+</ul>
+</div>
+
+<div class="card">
+<h2>三、回测方案与结果</h2>
+<div class="concl concl-red"><strong>重要声明：</strong>由于原策略规则不可得，<u>本次未回测「五维择时」，下表结果不代表该策略表现</u>。下表是<strong>引擎自检 demo</strong>（50ETF 双均线 20/60 择时）的结果，目的仅为验证工作台回测链路与绩效口径正确、并演示风险检查方法。</div>
+<h3>回测口径（遵循共享数据契约）</h3>
+<ul>
+<li>标的：50ETF（510050），前复权日线 700 根，2024-01-26 ~ 2026-12-18</li>
+<li>交易规则：收盘确认信号 → 次日开盘成交 → 100 股整手 → T+1</li>
+<li>成本：佣金 0.025% + 滑点 0.05%/边 + 卖出印花税 0.1%；初始资金 100 万</li>
+<li>参数来源：demo 采用通用双均线参数（非视频策略参数）；信号仅用当期及历史数据，无未来函数</li>
+</ul>
+<h3>自检绩效（demo，非策略）</h3>
+<div class="kpi">
+<div>总收益<b class="neg">-4.71%</b></div>
+<div>年化收益<b class="neg">-1.72%</b></div>
+<div>最大回撤<b>15.03%</b></div>
+<div>夏普比率<b class="neg">-0.271</b></div>
+<div>胜率<b>28.57%</b></div>
+<div>买入次数<b>8</b></div>
+</div>
+<p class="small">对照：同期 50ETF 买入持有总收益 +32.56%、年化 +10.68%、最大回撤 12.61%——该 demo 策略跑输基准，属预期内（仅用于验证引擎，非策略研究结论）。</p>
+<h3>若规则补全后的正式回测方案（已就绪，可执行）</h3>
+<ol>
+<li><strong>数据区间</strong>：建议 2019-01-01 ~ 2026-12-18（覆盖 2019 结构牛、2020-21 成长、2022 熊、2023-24 震荡、2025-26 反弹），含样本外 2025 年后段。</li>
+<li><strong>五维面板构建</strong>：逐交易日对齐 PCR、偏度、升贴水、持仓比、主力资金；期权类需解决历史成交量/持仓量数据源。</li>
+<li><strong>信号合成</strong>：按视频定义的权重/打分规则生成目标仓位；收盘确认、次日开盘成交。</li>
+<li><strong>成本假设</strong>：沿用固化口径（佣金 0.025%+滑点 0.05%/边+印花税 0.1%），另测 ETF 免印花税口径。</li>
+<li><strong>输出指标</strong>：总收益、年化、最大回撤、夏普、Sortino、Calmar、胜率、盈亏比、交易次数、换手率、与基准对比。</li>
+<li><strong>稳健性</strong>：样本内外切分、滚动窗口、参数网格敏感性、蒙特卡洛置换检验。</li>
+</ol>
+</div>
+
+<div class="card">
+<h2>四、风险检查</h2>
+<table>
+<tr><th>风险类型</th><th>本次检查</th><th>对五维择时的针对性提示</th></tr>
+<tr><td>未来函数</td><td><span class="tag ok">已规避</span> demo 信号用 i-1 收盘、i 开盘成交；通道指标未用当根</td><td>PCR/升贴水必须取当日收盘后已公布值；主力资金当日盘后才可得，不可盘中用当日值</td></tr>
+<tr><td>数据泄露</td><td><span class="tag ok">已检查</span> 样本内外按时间顺序切分（前70%/后30%），无 shuffling</td><td>五维阈值若在全样本上优化即泄露；须在训练段定参、检验段验证</td></tr>
+<tr><td>过拟合</td><td><span class="tag warn">demo 已暴露</span> 邻近参数结果差异大：30/90 组合 +1.02% vs 15/45 组合 -21.48%，说明参数敏感</td><td>五维含更多自由参数（阈值×权重），过拟合风险显著更高；必须做参数敏感性+样本外验证，警惕「五维」实为噪声堆砌</td></tr>
+<tr><td>数据口径</td><td><span class="tag ok">已核对</span> 复权口径写入文件名、成本参数未改动</td><td>期权隐波存在异常值（本次 T 型报价中认购隐波多处为 0.01 的占位值），偏度计算前须清洗</td></tr>
+<tr><td>可得性偏差</td><td><span class="tag warn">提示</span> demo 仅 2.7 年样本</td><td>PCR/偏度历史序列的连续可得性未验证；若只能取截面无法回测</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>五、接入结论</h2>
+<div class="concl concl-red">
+<strong>明确结论：现阶段不接入。</strong>理由：①策略规则不可得，无法忠实还原，任何"回测"都是自拟策略，无决策价值；②五维中至少两维（PCR 成交量/持仓量、持仓比定义）存在硬缺口；③视频作者自身声明「仅为科普、不构成建议」，规则完整性与可复制性存疑。<br><br>
+<strong>什么条件下值得接入：</strong>能拿到逐字口播稿或作者公开的策略说明，且五维口径、权重、标的、频率全部明确，并能通过样本外检验——届时工作台能力完全够用，接入价值高。
+</div>
+</div>
+
+<div class="card">
+<h2>六、障碍与替代方案</h2>
+<table>
+<tr><th>障碍</th><th>替代方案</th><th>可行性</th></tr>
+<tr><td>口播稿拿不到（转写服务超时）</td><td>安装本地 ASR（faster-whisper）到 D:\\Software，离线转写已下载的音频；或抽帧 OCR 画面字幕</td><td><span class="tag ok">高</span> 需一次性部署</td></tr>
+<tr><td>PCR 无成交量/持仓量</td><td>接入覆盖期权持仓/成交的数据源（如专业数据接口），或改用隐波偏度等可取代理变量</td><td><span class="tag warn">中</span> 可能需额外数据源</td></tr>
+<tr><td>策略规则不完整</td><td>先用可验证的单维信号（如期货升贴水择时）做研究，验证有效后再逐步合成</td><td><span class="tag ok">高</span> 可立即开始</td></tr>
+<tr><td>避免依赖单一博主</td><td>用工作台已有的 nl-strategy-to-backtest / factor-validation，把你的自然语言策略直接转成可回测配置</td><td><span class="tag ok">高</span> 已具备</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>七、后续视频处理</h2>
+<h3>能否获取该博主其余视频？——可以，实测已验证</h3>
+<ul>
+<li>从原视频详情提取到作者 <code>sec_uid</code>，主页：<code>https://www.douyin.com/user/MS4wLjAB..._7yldxqcYl18XCZi</code></li>
+<li>用工作台现成脚本探测主页，<strong>合法可访问范围内成功获取 10 条公开视频链接</strong>，并抽查抓取了 3 条元数据（全部成功）</li>
+<li>链接清单已保存：<code>batch_out/author_links.md</code></li>
+</ul>
+<h3>提取与回测价值评估</h3>
+<p>抽样 3 条的文案：</p>
+<ul>
+<li>「AI会不会取代量化？」（115秒）</li>
+<li>「一分钟宏观模型：恐贪指标」（122秒）</li>
+<li>「五分钟，看懂通货膨胀的本质」（307秒）</li>
+</ul>
+<p><strong>判断：</strong>该博主内容以<strong>科普/概念讲解</strong>为主，文案层面规则密度低（与五维择时一样，细节在口播里）。<span class="tag warn">提取价值中等</span>——若本地 ASR 部署成功，可批量转写这 10 条，其中「恐贪指标」等量化指标类视频可能有明确的构造规则，具备提取与回测价值；纯科普类（通胀本质、AI取代量化）价值低。<strong>但在口播稿可得之前，不建议投入批量回测资源。</strong></p>
+</div>
+
+<div class="card">
+<h2>附：本次产出文件</h2>
+<ul>
+<li>本报告：<code>output/五维择时接入评估.html</code></li>
+<li>引擎自检回测脚本：<code>output/demo_backtest.py</code>；数据：<code>output/demo_510050_qfq.csv</code>；结果：<code>output/demo_backtest_result.json</code></li>
+<li>博主视频链接清单：<code>output/douyin_batch/batch_out/author_links.md</code></li>
+<li>抽查样本：<code>output/douyin_batch/author_probe/out/</code></li>
+</ul>
+<p class="small">风险提示：本报告为工作台能力评估与方法演示，不构成任何投资建议。demo 回测结果不代表任何真实策略表现。</p>
+</div>
+
+</div>
+</body>
+</html>

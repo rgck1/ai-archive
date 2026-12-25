@@ -1,0 +1,810 @@
+{
+  "summary": {
+    "mode": "static proxy (IDF n-gram overlap), not live LLM trigger test",
+    "pos_total": 51,
+    "pos_hit": 51,
+    "neg_total": 49,
+    "neg_ok": 47,
+    "neg_hit_neighbor": 41
+  },
+  "rows": [
+    {
+      "skill": "a-share-backtest-engine",
+      "query": "帮我验证一下这个双均线规则历史上胜率怎么样",
+      "kind": "should_trigger",
+      "top1": "a-share-backtest-engine",
+      "pass": true
+    },
+    {
+      "skill": "a-share-backtest-engine",
+      "query": "跑个7年的策略回测，看看最大回撤和资金曲线",
+      "kind": "should_trigger",
+      "top1": "a-share-backtest-engine",
+      "pass": true
+    },
+    {
+      "skill": "a-share-backtest-engine",
+      "query": "全市场逐股批量回测一下这套策略",
+      "kind": "should_trigger",
+      "top1": "a-share-backtest-engine",
+      "pass": true
+    },
+    {
+      "skill": "a-share-backtest-engine",
+      "query": "现在510300折溢价多少",
+      "kind": "near_miss",
+      "expected_not": "a-share-backtest-engine",
+      "expected_neighbor": "etf-nav-premium",
+      "top1": "etf-nav-premium",
+      "pass": true
+    },
+    {
+      "skill": "a-share-backtest-engine",
+      "query": "帮我算一下这只票的MACD",
+      "kind": "near_miss",
+      "expected_not": "a-share-backtest-engine",
+      "expected_neighbor": "multi-timeframe-technicals",
+      "top1": "multi-timeframe-technicals",
+      "pass": true
+    },
+    {
+      "skill": "etf-backtest-suite",
+      "query": "这几只ETF定投和网格哪个收益高",
+      "kind": "should_trigger",
+      "top1": "etf-backtest-suite",
+      "pass": true
+    },
+    {
+      "skill": "etf-backtest-suite",
+      "query": "510300 用MACD零轴择时划不划算",
+      "kind": "should_trigger",
+      "top1": "etf-backtest-suite",
+      "pass": true
+    },
+    {
+      "skill": "etf-backtest-suite",
+      "query": "把这几只ETF按费率排个序",
+      "kind": "near_miss",
+      "expected_not": "etf-backtest-suite",
+      "expected_neighbor": "etf-comparison-screen",
+      "top1": "etf-comparison-screen",
+      "pass": true
+    },
+    {
+      "skill": "etf-backtest-suite",
+      "query": "510300最新单位净值是多少",
+      "kind": "near_miss",
+      "expected_not": "etf-backtest-suite",
+      "expected_neighbor": "etf-nav-premium",
+      "top1": "etf-nav-premium",
+      "pass": true
+    },
+    {
+      "skill": "intraday-t-backtest",
+      "query": "用5分钟数据回测一下正T低吸高抛能不能增厚收益",
+      "kind": "should_trigger",
+      "top1": "intraday-t-backtest",
+      "pass": true
+    },
+    {
+      "skill": "intraday-t-backtest",
+      "query": "日内做T和日线近似差多少",
+      "kind": "should_trigger",
+      "top1": "intraday-t-backtest",
+      "pass": true
+    },
+    {
+      "skill": "intraday-t-backtest",
+      "query": "回测一下这个日线策略的胜率",
+      "kind": "near_miss",
+      "expected_not": "intraday-t-backtest",
+      "expected_neighbor": "a-share-backtest-engine",
+      "top1": "a-share-backtest-engine",
+      "pass": true
+    },
+    {
+      "skill": "intraday-t-backtest",
+      "query": "ETF定投IRR怎么算",
+      "kind": "near_miss",
+      "expected_not": "intraday-t-backtest",
+      "expected_neighbor": "etf-backtest-suite",
+      "top1": "etf-backtest-suite",
+      "pass": true
+    },
+    {
+      "skill": "market-quote-snapshot",
+      "query": "现在看一下这组票的现价和涨跌幅",
+      "kind": "should_trigger",
+      "top1": "market-quote-snapshot",
+      "pass": true
+    },
+    {
+      "skill": "market-quote-snapshot",
+      "query": "拉个实时行情速览表，盘中的",
+      "kind": "should_trigger",
+      "top1": "market-quote-snapshot",
+      "pass": true
+    },
+    {
+      "skill": "market-quote-snapshot",
+      "query": "帮我算一下日线RSI和布林带",
+      "kind": "near_miss",
+      "expected_not": "market-quote-snapshot",
+      "expected_neighbor": "multi-timeframe-technicals",
+      "top1": "multi-timeframe-technicals",
+      "pass": true
+    },
+    {
+      "skill": "market-quote-snapshot",
+      "query": "510300现在折溢价率多少",
+      "kind": "near_miss",
+      "expected_not": "market-quote-snapshot",
+      "expected_neighbor": "etf-nav-premium",
+      "top1": "etf-nav-premium",
+      "pass": true
+    },
+    {
+      "skill": "multi-timeframe-technicals",
+      "query": "帮这只票算一下日线周线的MACD和RSI",
+      "kind": "should_trigger",
+      "top1": "multi-timeframe-technicals",
+      "pass": true
+    },
+    {
+      "skill": "multi-timeframe-technicals",
+      "query": "加上MA20和布林带指标",
+      "kind": "should_trigger",
+      "top1": "multi-timeframe-technicals",
+      "pass": true
+    },
+    {
+      "skill": "multi-timeframe-technicals",
+      "query": "现在600000现价多少",
+      "kind": "near_miss",
+      "expected_not": "multi-timeframe-technicals",
+      "expected_neighbor": "market-quote-snapshot",
+      "top1": "etf-nav-premium",
+      "pass": true
+    },
+    {
+      "skill": "multi-timeframe-technicals",
+      "query": "用5分钟数据回测做T",
+      "kind": "near_miss",
+      "expected_not": "multi-timeframe-technicals",
+      "expected_neighbor": "intraday-t-backtest",
+      "top1": "intraday-t-backtest",
+      "pass": true
+    },
+    {
+      "skill": "etf-nav-premium",
+      "query": "510300现在折溢价多少，净值和价格对得上吗",
+      "kind": "should_trigger",
+      "top1": "etf-nav-premium",
+      "pass": true
+    },
+    {
+      "skill": "etf-nav-premium",
+      "query": "查一下这几只ETF的单位净值和场内价",
+      "kind": "should_trigger",
+      "top1": "etf-nav-premium",
+      "pass": true
+    },
+    {
+      "skill": "etf-nav-premium",
+      "query": "ETF定投和网格回测对比",
+      "kind": "near_miss",
+      "expected_not": "etf-nav-premium",
+      "expected_neighbor": "etf-backtest-suite",
+      "top1": "etf-backtest-suite",
+      "pass": true
+    },
+    {
+      "skill": "etf-nav-premium",
+      "query": "把几只ETF按规模排序",
+      "kind": "near_miss",
+      "expected_not": "etf-nav-premium",
+      "expected_neighbor": "etf-comparison-screen",
+      "top1": "etf-comparison-screen",
+      "pass": true
+    },
+    {
+      "skill": "etf-comparison-screen",
+      "query": "把这几只宽基ETF按规模和成交额排个序",
+      "kind": "should_trigger",
+      "top1": "etf-comparison-screen",
+      "pass": true
+    },
+    {
+      "skill": "etf-comparison-screen",
+      "query": "同主题ETF横向对比一下费率",
+      "kind": "should_trigger",
+      "top1": "etf-comparison-screen",
+      "pass": true
+    },
+    {
+      "skill": "etf-comparison-screen",
+      "query": "510300的折溢价和净值",
+      "kind": "near_miss",
+      "expected_not": "etf-comparison-screen",
+      "expected_neighbor": "etf-nav-premium",
+      "top1": "etf-nav-premium",
+      "pass": true
+    },
+    {
+      "skill": "etf-comparison-screen",
+      "query": "用MACD零轴回测ETF收益",
+      "kind": "near_miss",
+      "expected_not": "etf-comparison-screen",
+      "expected_neighbor": "etf-backtest-suite",
+      "top1": "multi-timeframe-technicals",
+      "pass": true
+    },
+    {
+      "skill": "nl-stock-screener",
+      "query": "筛一下PE小于20且ROE大于15的股票",
+      "kind": "should_trigger",
+      "top1": "nl-stock-screener",
+      "pass": true
+    },
+    {
+      "skill": "nl-stock-screener",
+      "query": "把股息率高于3%的挑出来",
+      "kind": "should_trigger",
+      "top1": "nl-stock-screener",
+      "pass": true
+    },
+    {
+      "skill": "nl-stock-screener",
+      "query": "按PE和ROE多因子加权打分排序",
+      "kind": "near_miss",
+      "expected_not": "nl-stock-screener",
+      "expected_neighbor": "multi-factor-scoring",
+      "top1": "multi-factor-scoring",
+      "pass": true
+    },
+    {
+      "skill": "nl-stock-screener",
+      "query": "回测一下这个选股条件的历史收益",
+      "kind": "near_miss",
+      "expected_not": "nl-stock-screener",
+      "expected_neighbor": "a-share-backtest-engine",
+      "top1": "a-share-backtest-engine",
+      "pass": true
+    },
+    {
+      "skill": "portfolio-health-check",
+      "query": "看看我的持仓集中度高不高，回撤多大",
+      "kind": "should_trigger",
+      "top1": "portfolio-health-check",
+      "pass": true
+    },
+    {
+      "skill": "portfolio-health-check",
+      "query": "帮我做个持仓体检",
+      "kind": "should_trigger",
+      "top1": "portfolio-health-check",
+      "pass": true
+    },
+    {
+      "skill": "portfolio-health-check",
+      "query": "按波动率倒数生成组合权重",
+      "kind": "near_miss",
+      "expected_not": "portfolio-health-check",
+      "expected_neighbor": "portfolio-optimizer",
+      "top1": "portfolio-optimizer",
+      "pass": true
+    },
+    {
+      "skill": "portfolio-health-check",
+      "query": "把收益归因到行业和风格",
+      "kind": "near_miss",
+      "expected_not": "portfolio-health-check",
+      "expected_neighbor": "strategy-attribution",
+      "top1": "strategy-attribution",
+      "pass": true
+    },
+    {
+      "skill": "announcement-financial-digest",
+      "query": "这份半年报里营业收入和归母净利润是多少",
+      "kind": "should_trigger",
+      "top1": "announcement-financial-digest",
+      "pass": true
+    },
+    {
+      "skill": "announcement-financial-digest",
+      "query": "帮我快速提炼这份公告的财务要点",
+      "kind": "should_trigger",
+      "top1": "announcement-financial-digest",
+      "pass": true
+    },
+    {
+      "skill": "announcement-financial-digest",
+      "query": "扫一下公告有没有立案调查和减持风险",
+      "kind": "near_miss",
+      "expected_not": "announcement-financial-digest",
+      "expected_neighbor": "announcement-event-risk",
+      "top1": "announcement-event-risk",
+      "pass": true
+    },
+    {
+      "skill": "announcement-financial-digest",
+      "query": "把这些公告整理成每日简报",
+      "kind": "near_miss",
+      "expected_not": "announcement-financial-digest",
+      "expected_neighbor": "daily-research-brief",
+      "top1": "announcement-event-risk",
+      "pass": true
+    },
+    {
+      "skill": "announcement-event-risk",
+      "query": "扫一下这批公告有没有立案减持问询函这些雷",
+      "kind": "should_trigger",
+      "top1": "announcement-event-risk",
+      "pass": true
+    },
+    {
+      "skill": "announcement-event-risk",
+      "query": "公告排雷，看看有没有被处罚或预亏",
+      "kind": "should_trigger",
+      "top1": "announcement-event-risk",
+      "pass": true
+    },
+    {
+      "skill": "announcement-event-risk",
+      "query": "提取公告里的营业收入和归母净利润",
+      "kind": "near_miss",
+      "expected_not": "announcement-event-risk",
+      "expected_neighbor": "announcement-financial-digest",
+      "top1": "announcement-financial-digest",
+      "pass": true
+    },
+    {
+      "skill": "announcement-event-risk",
+      "query": "这只股票今天为什么跌",
+      "kind": "near_miss",
+      "expected_not": "announcement-event-risk",
+      "expected_neighbor": "event-attribution",
+      "top1": "event-attribution",
+      "pass": true
+    },
+    {
+      "skill": "compliance-output-guard",
+      "query": "交付前看看这段文案有没有荐股嫌疑",
+      "kind": "should_trigger",
+      "top1": "compliance-output-guard",
+      "pass": true
+    },
+    {
+      "skill": "compliance-output-guard",
+      "query": "帮我把这段带倾向性的描述改得中性客观",
+      "kind": "should_trigger",
+      "top1": "compliance-output-guard",
+      "pass": true
+    },
+    {
+      "skill": "compliance-output-guard",
+      "query": "帮我写一段产品介绍文案",
+      "kind": "near_miss",
+      "expected_not": "compliance-output-guard",
+      "expected_neighbor": null,
+      "top1": "compliance-output-guard",
+      "pass": false
+    },
+    {
+      "skill": "compliance-output-guard",
+      "query": "这只股票能不能买",
+      "kind": "near_miss",
+      "expected_not": "compliance-output-guard",
+      "expected_neighbor": null,
+      "top1": "intraday-t-backtest",
+      "pass": true
+    },
+    {
+      "skill": "daily-research-brief",
+      "query": "做一份今天盘前的晨会简报",
+      "kind": "should_trigger",
+      "top1": "daily-research-brief",
+      "pass": true
+    },
+    {
+      "skill": "daily-research-brief",
+      "query": "把行情净值公告汇总成一页HTML日报",
+      "kind": "should_trigger",
+      "top1": "daily-research-brief",
+      "pass": true
+    },
+    {
+      "skill": "daily-research-brief",
+      "query": "只查600000现在的实时行情",
+      "kind": "near_miss",
+      "expected_not": "daily-research-brief",
+      "expected_neighbor": "market-quote-snapshot",
+      "top1": "market-quote-snapshot",
+      "pass": true
+    },
+    {
+      "skill": "daily-research-brief",
+      "query": "生成一份完整的投资决策底稿",
+      "kind": "near_miss",
+      "expected_not": "daily-research-brief",
+      "expected_neighbor": "investment-data-dossier",
+      "top1": "investment-data-dossier",
+      "pass": true
+    },
+    {
+      "skill": "event-attribution",
+      "query": "这只票今天为什么大涨",
+      "kind": "should_trigger",
+      "top1": "event-attribution",
+      "pass": true
+    },
+    {
+      "skill": "event-attribution",
+      "query": "找一下和今天异动时间接近的公告新闻",
+      "kind": "should_trigger",
+      "top1": "event-attribution",
+      "pass": true
+    },
+    {
+      "skill": "event-attribution",
+      "query": "排除公告里的风险事件",
+      "kind": "near_miss",
+      "expected_not": "event-attribution",
+      "expected_neighbor": "announcement-event-risk",
+      "top1": "announcement-event-risk",
+      "pass": true
+    },
+    {
+      "skill": "event-attribution",
+      "query": "提取公告里的财务数据",
+      "kind": "near_miss",
+      "expected_not": "event-attribution",
+      "expected_neighbor": "announcement-financial-digest",
+      "top1": "investment-data-dossier",
+      "pass": true
+    },
+    {
+      "skill": "multi-factor-scoring",
+      "query": "按PE和ROE给股票打分排序，做行业中性化",
+      "kind": "should_trigger",
+      "top1": "multi-factor-scoring",
+      "pass": true
+    },
+    {
+      "skill": "multi-factor-scoring",
+      "query": "多因子z-score综合打分",
+      "kind": "should_trigger",
+      "top1": "multi-factor-scoring",
+      "pass": true
+    },
+    {
+      "skill": "multi-factor-scoring",
+      "query": "筛选PE小于20且ROE大于15的股票",
+      "kind": "near_miss",
+      "expected_not": "multi-factor-scoring",
+      "expected_neighbor": "nl-stock-screener",
+      "top1": "multi-factor-scoring",
+      "pass": false
+    },
+    {
+      "skill": "multi-factor-scoring",
+      "query": "回测一下这个多因子策略的收益",
+      "kind": "near_miss",
+      "expected_not": "multi-factor-scoring",
+      "expected_neighbor": "a-share-backtest-engine",
+      "top1": "a-share-backtest-engine",
+      "pass": true
+    },
+    {
+      "skill": "portfolio-optimizer",
+      "query": "按波动率倒数给这三只资产分配权重",
+      "kind": "should_trigger",
+      "top1": "portfolio-optimizer",
+      "pass": true
+    },
+    {
+      "skill": "portfolio-optimizer",
+      "query": "目标波动10%模拟一下组合权重",
+      "kind": "should_trigger",
+      "top1": "portfolio-optimizer",
+      "pass": true
+    },
+    {
+      "skill": "portfolio-optimizer",
+      "query": "检查我持仓的集中度和回撤",
+      "kind": "near_miss",
+      "expected_not": "portfolio-optimizer",
+      "expected_neighbor": "portfolio-health-check",
+      "top1": "portfolio-health-check",
+      "pass": true
+    },
+    {
+      "skill": "portfolio-optimizer",
+      "query": "把策略收益拆解到行业维度",
+      "kind": "near_miss",
+      "expected_not": "portfolio-optimizer",
+      "expected_neighbor": "strategy-attribution",
+      "top1": "strategy-attribution",
+      "pass": true
+    },
+    {
+      "skill": "strategy-attribution",
+      "query": "把收益拆解到选股和择时两个维度",
+      "kind": "should_trigger",
+      "top1": "strategy-attribution",
+      "pass": true
+    },
+    {
+      "skill": "strategy-attribution",
+      "query": "策略归因，看看主要靠什么赚钱",
+      "kind": "should_trigger",
+      "top1": "strategy-attribution",
+      "pass": true
+    },
+    {
+      "skill": "strategy-attribution",
+      "query": "看看我的持仓风险体检",
+      "kind": "near_miss",
+      "expected_not": "strategy-attribution",
+      "expected_neighbor": "portfolio-health-check",
+      "top1": "portfolio-health-check",
+      "pass": true
+    },
+    {
+      "skill": "strategy-attribution",
+      "query": "按波动率倒数算权重",
+      "kind": "near_miss",
+      "expected_not": "strategy-attribution",
+      "expected_neighbor": "portfolio-optimizer",
+      "top1": "portfolio-optimizer",
+      "pass": true
+    },
+    {
+      "skill": "execution-algo-planner",
+      "query": "10万股按5%参与率拆成TWAP要几天",
+      "kind": "should_trigger",
+      "top1": "execution-algo-planner",
+      "pass": true
+    },
+    {
+      "skill": "execution-algo-planner",
+      "query": "帮我算一下VWAP拆单每档多少股",
+      "kind": "should_trigger",
+      "top1": "execution-algo-planner",
+      "pass": true
+    },
+    {
+      "skill": "execution-algo-planner",
+      "query": "模拟盘跑一下这些信号",
+      "kind": "near_miss",
+      "expected_not": "execution-algo-planner",
+      "expected_neighbor": "paper-trading-simulator",
+      "top1": "paper-trading-simulator",
+      "pass": true
+    },
+    {
+      "skill": "execution-algo-planner",
+      "query": "回测一下这个策略的滑点和成本",
+      "kind": "near_miss",
+      "expected_not": "execution-algo-planner",
+      "expected_neighbor": "a-share-backtest-engine",
+      "top1": "a-share-backtest-engine",
+      "pass": true
+    },
+    {
+      "skill": "nl-strategy-to-backtest",
+      "query": "把这段策略描述转成能回测的配置草稿",
+      "kind": "should_trigger",
+      "top1": "nl-strategy-to-backtest",
+      "pass": true
+    },
+    {
+      "skill": "nl-strategy-to-backtest",
+      "query": "双均线金叉买入这句话写成策略配置",
+      "kind": "should_trigger",
+      "top1": "nl-strategy-to-backtest",
+      "pass": true
+    },
+    {
+      "skill": "nl-strategy-to-backtest",
+      "query": "用这个策略跑一下7年回测",
+      "kind": "near_miss",
+      "expected_not": "nl-strategy-to-backtest",
+      "expected_neighbor": "a-share-backtest-engine",
+      "top1": "a-share-backtest-engine",
+      "pass": true
+    },
+    {
+      "skill": "nl-strategy-to-backtest",
+      "query": "核查一下回测数字准不准",
+      "kind": "near_miss",
+      "expected_not": "nl-strategy-to-backtest",
+      "expected_neighbor": "data-audit-verifier",
+      "top1": "data-audit-verifier",
+      "pass": true
+    },
+    {
+      "skill": "paper-trading-simulator",
+      "query": "先跑一段纸上交易模拟，看看T+1下信号能不能成交",
+      "kind": "should_trigger",
+      "top1": "paper-trading-simulator",
+      "pass": true
+    },
+    {
+      "skill": "paper-trading-simulator",
+      "query": "模拟盘验证一下持仓和拒单",
+      "kind": "should_trigger",
+      "top1": "paper-trading-simulator",
+      "pass": true
+    },
+    {
+      "skill": "paper-trading-simulator",
+      "query": "回测一下双均线策略",
+      "kind": "near_miss",
+      "expected_not": "paper-trading-simulator",
+      "expected_neighbor": "a-share-backtest-engine",
+      "top1": "a-share-backtest-engine",
+      "pass": true
+    },
+    {
+      "skill": "paper-trading-simulator",
+      "query": "用5分钟数据回测做T",
+      "kind": "near_miss",
+      "expected_not": "paper-trading-simulator",
+      "expected_neighbor": "intraday-t-backtest",
+      "top1": "intraday-t-backtest",
+      "pass": true
+    },
+    {
+      "skill": "data-audit-verifier",
+      "query": "这些数字准确吗，有没有确认过来源",
+      "kind": "should_trigger",
+      "top1": "data-audit-verifier",
+      "pass": true
+    },
+    {
+      "skill": "data-audit-verifier",
+      "query": "交付前帮我全量核查一遍数据口径",
+      "kind": "should_trigger",
+      "top1": "data-audit-verifier",
+      "pass": true
+    },
+    {
+      "skill": "data-audit-verifier",
+      "query": "把缺失的估值和股东户数补全",
+      "kind": "near_miss",
+      "expected_not": "data-audit-verifier",
+      "expected_neighbor": "investment-data-dossier",
+      "top1": "investment-data-dossier",
+      "pass": true
+    },
+    {
+      "skill": "data-audit-verifier",
+      "query": "统计目录占用并清理",
+      "kind": "near_miss",
+      "expected_not": "data-audit-verifier",
+      "expected_neighbor": "storage-audit-cleanup",
+      "top1": "storage-audit-cleanup",
+      "pass": true
+    },
+    {
+      "skill": "investment-data-dossier",
+      "query": "把这批股票的估值分位、股东户数和财务三表补全",
+      "kind": "should_trigger",
+      "top1": "investment-data-dossier",
+      "pass": true
+    },
+    {
+      "skill": "investment-data-dossier",
+      "query": "补一下底稿缺的资金流和公告数据",
+      "kind": "should_trigger",
+      "top1": "investment-data-dossier",
+      "pass": true
+    },
+    {
+      "skill": "investment-data-dossier",
+      "query": "核查这些数字是否准确",
+      "kind": "near_miss",
+      "expected_not": "investment-data-dossier",
+      "expected_neighbor": "data-audit-verifier",
+      "top1": "data-audit-verifier",
+      "pass": true
+    },
+    {
+      "skill": "investment-data-dossier",
+      "query": "回测一下ETF定投收益",
+      "kind": "near_miss",
+      "expected_not": "investment-data-dossier",
+      "expected_neighbor": "etf-backtest-suite",
+      "top1": "etf-backtest-suite",
+      "pass": true
+    },
+    {
+      "skill": "storage-audit-cleanup",
+      "query": "统计一下这个目录占用和重复文件，给个瘦身方案",
+      "kind": "should_trigger",
+      "top1": "storage-audit-cleanup",
+      "pass": true
+    },
+    {
+      "skill": "storage-audit-cleanup",
+      "query": "磁盘占用太大，帮我看看哪些能压缩归档",
+      "kind": "should_trigger",
+      "top1": "storage-audit-cleanup",
+      "pass": true
+    },
+    {
+      "skill": "storage-audit-cleanup",
+      "query": "扫描一下这堆公告有没有风险关键词",
+      "kind": "near_miss",
+      "expected_not": "storage-audit-cleanup",
+      "expected_neighbor": "announcement-event-risk",
+      "top1": "announcement-event-risk",
+      "pass": true
+    },
+    {
+      "skill": "strategy-consolidator",
+      "query": "策略太多互相冲突，帮我整合成新人能照着做的方案",
+      "kind": "should_trigger",
+      "top1": "strategy-consolidator",
+      "pass": true
+    },
+    {
+      "skill": "strategy-consolidator",
+      "query": "把方案写成可勾选的执行清单",
+      "kind": "should_trigger",
+      "top1": "strategy-consolidator",
+      "pass": true
+    },
+    {
+      "skill": "strategy-consolidator",
+      "query": "把这段策略描述转成可回测规则",
+      "kind": "near_miss",
+      "expected_not": "strategy-consolidator",
+      "expected_neighbor": "strategy-research-extractor",
+      "top1": "strategy-research-extractor",
+      "pass": true
+    },
+    {
+      "skill": "strategy-consolidator",
+      "query": "跑一下这套策略7年回测",
+      "kind": "near_miss",
+      "expected_not": "strategy-consolidator",
+      "expected_neighbor": "a-share-backtest-engine",
+      "top1": "strategy-research-extractor",
+      "pass": true
+    },
+    {
+      "skill": "strategy-research-extractor",
+      "query": "搜一下网上公开的仓位管理方法，整理成可回测规则",
+      "kind": "should_trigger",
+      "top1": "strategy-research-extractor",
+      "pass": true
+    },
+    {
+      "skill": "strategy-research-extractor",
+      "query": "做一份策略综述并抽取规则",
+      "kind": "should_trigger",
+      "top1": "strategy-research-extractor",
+      "pass": true
+    },
+    {
+      "skill": "strategy-research-extractor",
+      "query": "回测这个已有的双均线策略",
+      "kind": "near_miss",
+      "expected_not": "strategy-research-extractor",
+      "expected_neighbor": "a-share-backtest-engine",
+      "top1": "a-share-backtest-engine",
+      "pass": true
+    },
+    {
+      "skill": "strategy-research-extractor",
+      "query": "把一堆策略整合成新人的执行清单",
+      "kind": "near_miss",
+      "expected_not": "strategy-research-extractor",
+      "expected_neighbor": "strategy-consolidator",
+      "top1": "strategy-consolidator",
+      "pass": true
+    }
+  ]
+}

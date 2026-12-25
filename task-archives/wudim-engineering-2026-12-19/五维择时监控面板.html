@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>五维择时监控面板</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#1f2430;--sub:#5b6472;--line:#e3e7ed;--accent:#2b5cad;
+--red:#c0392b;--green:#27ae60;--amber:#9a6700;--amberbg:#fff5dd}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.6}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 20px 50px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:16px;margin:0 0 10px;padding-left:9px;border-left:4px solid var(--accent)}
+.meta{color:var(--sub);font-size:12.5px;margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.kpi{background:#fafbfc;border:1px solid var(--line);border-radius:8px;padding:12px}
+.kpi .label{color:var(--sub);font-size:12px}.kpi .val{font-size:20px;font-weight:700;margin-top:3px}
+.up{color:var(--red)}.down{color:var(--green)}.flat{color:var(--sub)}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{border:1px solid var(--line);padding:6px 9px;text-align:left}
+th{background:#f0f3f8}.cell{display:inline-block;width:10px;height:22px;margin:1px;border-radius:2px}
+.warn{background:var(--amberbg);border-left:4px solid var(--amber);border-radius:6px;padding:10px 14px;margin:10px 0}
+.foot{color:var(--sub);font-size:12px;text-align:center;margin-top:20px}
+</style></head><body><div class="wrap">
+
+<h1>五维择时 · 监控面板</h1>
+<div class="meta">数据截至 2026-12-18 · 参数 window=20 / k=2.0 · 收盘出信号→次日收盘换仓→第三日算收益 · 成本已计</div>
+
+<div class="card"><h2>① 当前状态</h2>
+<div class="grid">
+<div class="kpi"><div class="label">最新合成信号</div><div class="val down">红利低波</div></div>
+<div class="kpi"><div class="label">总收益</div><div class="val up">+28.97%</div></div>
+<div class="kpi"><div class="label">年化</div><div class="val up">+9.19%</div></div>
+<div class="kpi"><div class="label">最大回撤</div><div class="val down">-20.89%</div></div>
+<div class="kpi"><div class="label">夏普</div><div class="val">0.600</div></div>
+<div class="kpi"><div class="label">换仓次数</div><div class="val">22</div></div>
+</div>
+<div class="warn"><strong>重要：</strong>当前 3/5 维可落地（期权PCR、<b>期货持仓比已补全至2026-12</b>、主力资金），期权偏度与期货基差因历史序列不可得暂缺。补全期货数据后样本外年化转正、PBO(strict) 降至 0.125，但阈值敏感性仍高、样本外仅4次交易，<b>可模拟观察，暂不实盘</b>。</div>
+</div>
+
+<div class="card"><h2>② 五维信号状态</h2>
+<table><tr><th>维度</th><th>最新信号</th><th>有信号天数</th><th>数据状态</th></tr>
+<tr><td>① 期权PCR</td><td class="up">偏多 +1</td><td>120/120 天有信号</td><td>已接入</td></tr><tr><td>③ 期货持仓比</td><td class="down">偏空 -1</td><td>120/120 天有信号</td><td>已接入</td></tr><tr><td>⑤ 主力资金</td><td class="down">偏空 -1</td><td>79/120 天有信号</td><td>已接入</td></tr><tr><td>② 期权偏度</td><td class="flat">待接入</td><td>—</td><td>历史序列不可得</td></tr><tr><td>④ 期货基差</td><td class="flat">待接入</td><td>—</td><td>历史序列不可得</td></tr></table>
+</div>
+
+<div class="card"><h2>③ 近60日合成信号时间线</h2>
+<div style="margin:8px 0"><span class="cell" style="background:#27ae60" title="2026-09-18 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-09-21 合成=-1 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-09-22 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-09-23 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-09-24 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-09-28 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-09-29 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-09-30 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-08 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-09 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-12 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-13 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-14 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-15 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-16 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-19 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-20 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-21 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-22 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-23 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-26 合成=0 红利低波"></span><span class="cell" style="background:#95a5a6" title="2026-10-27 合成=0 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-10-28 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-10-29 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-10-30 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-02 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-03 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-04 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-05 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-06 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-09 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-10 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-11 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-12 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-13 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-16 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-17 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-18 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-19 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-20 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-23 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-24 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-25 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-26 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-27 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-11-30 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-01 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-02 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-03 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-04 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-07 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-08 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-09 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-10 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-11 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-14 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-15 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-16 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-17 合成=-1 红利低波"></span><span class="cell" style="background:#27ae60" title="2026-12-18 合成=-1 红利低波"></span></div>
+<div style="font-size:12px;color:var(--sub)"><span style="display:inline-block;width:10px;height:10px;background:#c0392b"></span> 偏多(小盘)　
+<span style="display:inline-block;width:10px;height:10px;background:#27ae60"></span> 偏空(红利低波)　
+<span style="display:inline-block;width:10px;height:10px;background:#95a5a6"></span> 无信号</div>
+</div>
+
+<div class="card"><h2>④ 单维有效性（样本内）</h2>
+<table><tr><th>维度</th><th>年化</th><th>最大回撤</th><th>夏普</th><th>交易次数</th></tr>
+<tr><td>期权PCR(成交量+持仓量)</td><td>+3.00%</td><td>-31.64%</td><td>0.285</td><td>13</td></tr><tr><td>期货持仓前20会员多空比</td><td>+7.42%</td><td>-24.41%</td><td>0.518</td><td>18</td></tr><tr><td>主力资金(主力+超大单)</td><td>+2.70%</td><td>-18.42%</td><td>0.256</td><td>0</td></tr></table>
+</div>
+
+<div class="card"><h2>⑤ 阈值敏感性（window × k 网格）</h2>
+<table><tr><th>window</th><th>k</th><th>年化</th><th>最大回撤</th><th>夏普</th><th>交易</th></tr>
+<tr><td>10</td><td>1.5</td><td>-3.37%</td><td>-25.05%</td><td>0.097</td><td>46</td></tr><tr><td>10</td><td>2.0</td><td>+1.12%</td><td>-27.64%</td><td>0.259</td><td>30</td></tr><tr><td>10</td><td>2.5</td><td>-4.29%</td><td>-36.63%</td><td>-0.050</td><td>8</td></tr><tr><td>15</td><td>1.5</td><td>+2.55%</td><td>-21.55%</td><td>0.349</td><td>36</td></tr><tr><td>15</td><td>2.0</td><td>-8.49%</td><td>-39.92%</td><td>-0.177</td><td>30</td></tr><tr><td>15</td><td>2.5</td><td>+15.50%</td><td>-23.09%</td><td>0.789</td><td>15</td></tr><tr><td>20</td><td>1.5</td><td>+6.49%</td><td>-25.16%</td><td>0.503</td><td>30</td></tr><tr><td>20</td><td>2.0</td><td>+9.19%</td><td>-20.89%</td><td>0.600</td><td>22</td></tr><tr><td>20</td><td>2.5</td><td>-2.02%</td><td>-30.71%</td><td>0.059</td><td>12</td></tr><tr><td>25</td><td>1.5</td><td>+0.67%</td><td>-36.40%</td><td>0.256</td><td>34</td></tr><tr><td>25</td><td>2.0</td><td>+9.81%</td><td>-30.20%</td><td>0.653</td><td>20</td></tr><tr><td>25</td><td>2.5</td><td>+13.46%</td><td>-19.39%</td><td>0.787</td><td>10</td></tr><tr><td>30</td><td>1.5</td><td>+4.50%</td><td>-31.52%</td><td>0.422</td><td>28</td></tr><tr><td>30</td><td>2.0</td><td>+13.58%</td><td>-17.66%</td><td>0.903</td><td>18</td></tr><tr><td>30</td><td>2.5</td><td>+1.86%</td><td>-31.40%</td><td>0.233</td><td>10</td></tr></table>
+<div class="warn">参数扰动下结果差异显著 → <b>阈值敏感性高</b>（当前主要不稳定来源）。CSCV/PBO: strict=0.125（&lt;0.2，过拟合风险可控）, rank=0.375（样本内均夏普 0.998 → 样本外 0.152）；OOS 夏普含 -2.53 极端值，勿依赖单点参数。</div>
+</div>
+
+<div class="card"><h2>⑥ 接入结论</h2>
+<p>工程链路（信号模块、数据清洗、回测、审计、监控面板）已全部跑通，可复用。补全期货持仓数据后，样本外年化 <span class="up">+5.59%</span>（转正），PBO(strict)=0.125（过拟合风险可控）。但阈值敏感性仍高、样本外仅4次交易、仅3/5维可落地。结论较补全前上调为<b>「可模拟观察，暂不实盘」</b>；建议先补齐偏度/基差两维、扩大样本区间至视频所述8年、确认上下轨算法与费率后再评估实盘。</p>
+</div>
+
+<div class="foot">本面板为量化科普复现，不构成投资建议 · 数据来源 AkShare/腾讯行情 · 生成于 2026-12-19</div>
+</div></body></html>

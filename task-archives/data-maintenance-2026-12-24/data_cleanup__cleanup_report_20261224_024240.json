@@ -1,0 +1,14 @@
+{
+  "generated_time": "2026-12-24T02:42:40.146847",
+  "total_candidates": 0,
+  "total_size_mb": 0.0,
+  "total_size_gb": 0.0,
+  "risk_distribution": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "type_distribution": {},
+  "rule_distribution": {},
+  "candidates": []
+}

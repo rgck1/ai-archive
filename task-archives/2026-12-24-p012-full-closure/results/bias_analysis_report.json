@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "script": "bias_analysis.py",
+    "generated_at": "2026-12-25 12:03:37",
+    "capital": 100000.0,
+    "warmup_start": "2020-01-01",
+    "eval_start": "2021-01-04",
+    "end": "2026-12-24",
+    "cost_model": {
+      "commission_rate": 0.00025,
+      "min_commission": 5.0,
+      "slippage_rate_per_side": 0.0005,
+      "stamp_duty_sell_stock": 0.001,
+      "stamp_duty_etf": 0.0
+    },
+    "lot": 100,
+    "rebalance_threshold": 0.03,
+    "execution": "T日收盘信号 / T+1开盘成交 / 无未来函数 / 仅ffill不bfill",
+    "clean_rules": {
+      "adj": "qfq_only",
+      "history_basis": "full_history_before_slice",
+      "etf_max_jump": 0.3,
+      "etf_max_cum": 10.0,
+      "etf_min_first_px": 0.1,
+      "etf_min_days": 250,
+      "stock_max_jump": 0.3,
+      "stock_max_cum": 20.0,
+      "stock_min_first_px": 1.0,
+      "stock_min_days": 800,
+      "volume_unit": "shares_or_units_not_lots",
+      "volume_lot_batch_cutoff": "2019-12-31",
+      "forward_fill_only": true
+    },
+    "random_seed": 42,
+    "numpy_seed": 20261224,
+    "data_fingerprint": "f5f3f10f6d03c156",
+    "scope": "CSCV/PBO + 发现集/验证集 + 幸存者偏差数据缺口核查",
+    "cscv_s": 6,
+    "split": "2024-01-01",
+    "rng_seed": 20261224
+  },
+  "pbo_by_group": {
+    "screened": {
+      "columns": 46,
+      "months": 71,
+      "pbo_top1": {
+        "pbo": 0.3636,
+        "mean_test_rank": 0.4183,
+        "n_strategies": 46,
+        "n_months": 71,
+        "n_combinations": 924,
+        "s_blocks": 6,
+        "top_n": 1
+      },
+      "pbo_top5": {
+        "pbo": 0.4887,
+        "mean_test_rank": 0.4714,
+        "n_strategies": 46,
+        "n_months": 71,
+        "n_combinations": 924,
+        "s_blocks": 6,
+        "top_n": 5
+      },
+      "in_out": {
+        "split": "2024-01-01",
+        "n_strategies": 46,
+        "spearman_rank_corr": 0.1929,
+        "discovery_top10": [
+          "ETF|E4_低相关0.5|M25_T1",
+          "ETF|E4_低相关0.5|M60_T1",
+          "BENCH|B0_人工核心池动量Top1",
+          "ETF|E1_3000万|M25_T1",
+          "ETF|E5_低相关0.7|M25_T1",
+          "STK|S1_刚性|R20_T1",
+          "ETF|E4_低相关0.5|M25_T3",
+          "STK|S1_刚性|R20_T3",
+          "STK|S1_刚性|R20_T5",
+          "ETF|E1_3000万|M25_T3"
+        ],
+        "validation_top10": [
+          "ETF|E3_3000万_反追高|M25_T3",
+          "BENCH|B0_人工核心池动量Top1",
+          "STK|S1_刚性|R20_T1",
+          "STK|S4_反妖股|R20_T1",
+          "ETF|E1_3000万|R20_T3",
+          "STK|S2_低波30%|R20_T3",
+          "STK|S1_刚性|R20_T3",
+          "ETF|E2_1亿|M25_T3",
+          "BENCH|B1_沪深300ETF持有",
+          "ETF|E1_3000万|M25_T3"
+        ],
+        "top10_overlap": 4,
+        "top10_avg_val_sharpe": 0.1579,
+        "all_avg_val_sharpe": 0.0316
+      }
+    },
+    "stock_aggressive": {
+      "columns": 18,
+      "months": 71,
+      "pbo_top1": {
+        "pbo": 0.0249,
+        "mean_test_rank": 0.2216,
+        "n_strategies": 18,
+        "n_months": 71,
+        "n_combinations": 924,
+        "s_blocks": 6,
+        "top_n": 1
+      },
+      "pbo_top5": {
+        "pbo": 0.1082,
+        "mean_test_rank": 0.2675,
+        "n_strategies": 18,
+        "n_months": 71,
+        "n_combinations": 924,
+        "s_blocks": 6,
+        "top_n": 5
+      },
+      "in_out": {
+        "split": "2024-01-01",
+        "n_strategies": 18,
+        "spearman_rank_corr": 0.5294,
+        "discovery_top10": [
+          "S11_个股反转20日月频Top1",
+          "B0_ETF动量25日月频Top1",
+          "S14_个股反转20日周频Top3",
+          "S8_蓝筹300子池动量25日月频Top1",
+          "S10_个股反转30日月频Top3",
+          "S12_个股反转20日月频Top5",
+          "S5_个股反转20日月频Top3",
+          "S9_个股反转10日月频Top3",
+          "S13_个股反转20日月频Top10",
+          "S2_个股动量60日月频Top1"
+        ],
+        "validation_top10": [
+          "B0_ETF动量25日月频Top1",
+          "S11_个股反转20日月频Top1",
+          "S12_个股反转20日月频Top5",
+          "S5_个股反转20日月频Top3",
+          "S10_个股反转30日月频Top3",
+          "B1_沪深300ETF买入持有",
+          "S13_个股反转20日月频Top10",
+          "S14_个股反转20日周频Top3",
+          "S15_个股反转20日月频Top3+沪深300择时",
+          "S6_强势回踩动量Top1_周频"
+        ],
+        "top10_overlap": 7,
+        "top10_avg_val_sharpe": 0.2876,
+        "all_avg_val_sharpe": -0.0105
+      }
+    },
+    "aggressive": {
+      "columns": 9,
+      "months": 95,
+      "pbo_top1": {
+        "pbo": 0.0519,
+        "mean_test_rank": 0.1693,
+        "n_strategies": 9,
+        "n_months": 95,
+        "n_combinations": 924,
+        "s_blocks": 6,
+        "top_n": 1
+      },
+      "pbo_top5": {
+        "pbo": 0.2203,
+        "mean_test_rank": 0.2786,
+        "n_strategies": 9,
+        "n_months": 95,
+        "n_combinations": 924,
+        "s_blocks": 6,
+        "top_n": 5
+      },
+      "in_out": {
+        "split": "2024-01-01",
+        "n_strategies": 9,
+        "spearman_rank_corr": 0.9167,
+        "discovery_top10": [
+          "A0_动量25日月频Top1_基准",
+          "G4_高弹性池动量25日月频Top1",
+          "G3_高弹性池动量15日周频Top1",
+          "G1_全池动量15日周频Top1",
+          "G5_短反转5日周频Top1",
+          "G6_短反转10日周频Top1",
+          "G2_全池动量10日周频Top1",
+          "G8_双动量日频止损15%",
+          "G7_双动量日频止损8%"
+        ],
+        "validation_top10": [
+          "A0_动量25日月频Top1_基准",
+          "G4_高弹性池动量25日月频Top1",
+          "G3_高弹性池动量15日周频Top1",
+          "G1_全池动量15日周频Top1",
+          "G2_全池动量10日周频Top1",
+          "G6_短反转10日周频Top1",
+          "G5_短反转5日周频Top1",
+          "G7_双动量日频止损8%",
+          "G8_双动量日频止损15%"
+        ],
+        "top10_overlap": 9,
+        "top10_avg_val_sharpe": 0.1448,
+        "all_avg_val_sharpe": 0.1448
+      }
+    }
+  },
+  "survivorship_data_gap": {
+    "current_universe_total": 3193,
+    "current_name_st_or_delist": 140,
+    "has_historical_st_date_panel": false,
+    "has_delisting_date_panel": false,
+    "conclusion": "本地仅有当前时点名称清单，无法还原每个调仓日 T 的历史 ST/退市状态；退市股历史行情缺失，个股回测收益为幸存者偏差下的上界，不得作为实盘预期。"
+  }
+}
