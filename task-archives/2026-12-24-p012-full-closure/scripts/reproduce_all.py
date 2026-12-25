@@ -20,7 +20,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from config import make_meta, data_fingerprint
 
 BT = Path(__file__).parent
-CORE = ["unified_benchmark.py", "unified_11_strategies.py",
+CORE = ["test_p0_fixes.py", "unified_benchmark.py", "unified_11_strategies.py",
         "risk_and_target_analysis.py", "bias_analysis.py",
         "survivorship_stress.py", "metadata_and_reproduce.py"]
 FULL_EXTRA = ["run_backtests.py", "aggressive.py", "stock_aggressive.py",
