@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": "1.0",
     "script": "risk_and_target_analysis.py",
-    "generated_at": "2026-12-25 08:56:17",
+    "generated_at": "2026-12-25 11:59:56",
     "capital": 100000.0,
     "warmup_start": "2020-01-01",
     "eval_start": "2021-01-04",
