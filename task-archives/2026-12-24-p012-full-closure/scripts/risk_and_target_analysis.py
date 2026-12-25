@@ -20,7 +20,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).parent))
 from config import (CAPITAL, COST, DATA_START, EVAL_START, END, make_meta,
-                    REBALANCE_THRESHOLD)
+                    REBALANCE_THRESHOLD, DATA_ROOT)
 from data import load_panel, CORE_POOL
 from engine import Backtester, CostModel, RiskGuard, calc_metrics
 from strategies import momentum_rotation, rebalance_5050
@@ -81,6 +81,14 @@ def main():
         "C_推荐组合_50股债50动量": blend_weights(w_reb, w_mom, 0.5, 0.5, cal),
         "B0_ETF动量25日月频Top1": w_mom,
     }
+    # P0-2：当前 ST 名称清单（仅作保守近似，不可倒推历史 ST 状态；
+    # 当前个股池已由 config.stock_is_clean 剔除当前 ST/退市，故对 ETF 策略 B0/C 无影响）
+    st_codes = set()
+    uni_path = DATA_ROOT / "universe" / "universe_mainboard.json"
+    if uni_path.exists():
+        uni = json.loads(uni_path.read_text(encoding="utf-8"))
+        st_codes = {str(x["code"]).zfill(6) for x in uni.get("stocks", [])
+                    if "ST" in str(x.get("name", "")).upper() or "退" in str(x.get("name", ""))}
     guard = RiskGuard(warn_dd=-0.30, stop_dd=-0.40, cooldown_days=60)
     variants = [
         ("base", dict(strict_matching=False, risk_guard=None, cost=COST)),
@@ -98,7 +106,8 @@ def main():
         report["strategies"][sname] = {}
         for vname, kw in variants:
             bt = Backtester(panel, capital=CAPITAL, calendar=eval_cal,
-                            rebalance_threshold=REBALANCE_THRESHOLD, is_etf=True, **kw)
+                            rebalance_threshold=REBALANCE_THRESHOLD, is_etf=True,
+                            current_st_codes=st_codes, **kw)
             r = bt.run(weights, f"{sname}|{vname}")
             m = calc_metrics(r["equity"], r["trades"], CAPITAL)
             m["double_path"] = double_path_stats(r["equity"], CAPITAL)
@@ -125,6 +134,12 @@ def main():
         "risk_guard": {"warn_dd": guard.warn_dd, "stop_dd": guard.stop_dd,
                        "cooldown_days": guard.cooldown_days},
         "min_amount_ratio": 100.0, "suspension_reject_days": 5,
+        "p0_engine_fixes": {
+            "participation_basis": "T日及前19日滚动均额（不再引用T+1全天成交额/成交量）",
+            "limit_rules": "主板10%/创业板科创板20%/北交所30%/ST主板5%/上市前5日无涨跌幅/ETF统一10%",
+            "st_basis": "当前名称ST清单保守近似，本地无历史ST/上市日期PIT面板",
+            "current_st_count_in_universe": len(st_codes),
+        },
     }), **report}
     (OUT / "risk_and_target_report.json").write_text(
         json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
