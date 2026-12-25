@@ -37,15 +37,27 @@ class RiskGuard:
     lock_after_stop: bool = True
 
 
-def board_limit_pct(code: str, is_etf: bool = True) -> float:
-    """按板块返回涨跌停幅度（改进5）：ETF/主板10%、创业板与科创板20%、北交所30%。"""
+def board_limit_pct(code: str, is_etf: bool = True, is_st: bool = False,
+                    list_days: Optional[int] = None) -> Optional[float]:
+    """按板块返回涨跌停幅度（改进5 / P0-2）。
+
+    - ETF：统一 10%（跨境/债券 ETF 同为 10%，其特殊风险体现在折溢价与申赎停牌，
+      不虚构更高涨跌幅阈值）
+    - 上市前 5 个交易日：不设涨跌幅限制，返回 None（不做涨跌停拒单）
+    - ST：主板 5%；创业板/科创板 ST 仍为 20%
+    - 普通：主板 10%、创业板与科创板 20%、北交所 30%
+    """
     if is_etf:
         return 0.10
+    if list_days is not None and list_days <= 5:
+        return None
     c = str(code).zfill(6)
     if c.startswith(("300", "301", "688", "689")):
         return 0.20
     if c.startswith(("8", "4", "920")):
         return 0.30
+    if is_st:
+        return 0.05
     return 0.10
 
 
@@ -60,7 +72,10 @@ class Backtester:
                  cost: CostModel = None, lot: int = 100, calendar: List[str] = None,
                  rebalance_threshold: float = 0.03, is_etf: bool = True,
                  strict_matching: bool = False, min_amount_ratio: float = 100.0,
-                 suspension_reject_days: int = 5, risk_guard: Optional[RiskGuard] = None):
+                 suspension_reject_days: int = 5, risk_guard: Optional[RiskGuard] = None,
+                 current_st_codes: Optional[set] = None,
+                 listing_dates: Optional[Dict[str, str]] = None,
+                 new_stock_no_limit_days: int = 5):
         self.panel = panel  # {code: DataFrame(index=date, columns=open/high/low/close/volume)}
         self.capital = float(capital)
         self.cost = cost or CostModel()
@@ -71,10 +86,15 @@ class Backtester:
         self.min_amount_ratio = min_amount_ratio
         self.suspension_reject_days = suspension_reject_days
         self.risk_guard = risk_guard
+        self.current_st_codes = set(current_st_codes or ())
+        self.listing_dates = dict(listing_dates or {})
+        self.new_stock_no_limit_days = new_stock_no_limit_days
         all_dates = sorted(set().union(*[set(df.index.strftime("%Y-%m-%d")) for df in panel.values()]))
         self.calendar = [str(d) for d in (calendar or all_dates)]
+        self._cal_pos = {d: i for i, d in enumerate(self.calendar)}
         self.prices = {}
         self._suspend_run = {}
+        self._avg_amount = {}
         for code, df in panel.items():
             tmp = df.copy()
             tmp.index = tmp.index.strftime("%Y-%m-%d")
@@ -85,11 +105,42 @@ class Backtester:
             # 连续停牌天数（仅用于严格撮合的复牌首日拒单；T日可得）
             run = zero_vol.groupby((~zero_vol).cumsum()).cumsum()
             self._suspend_run[code] = run.where(~zero_vol, 0).shift(1).fillna(0)
+            # P0-1：20日滚动日均成交额，仅使用 <= t 的可观测数据，杜绝引用 T+1 成交额
+            if "amount" in tmp.columns:
+                daily_amt = pd.to_numeric(tmp["amount"], errors="coerce")
+            else:
+                daily_amt = pd.to_numeric(vol_col, errors="coerce") * pd.to_numeric(tmp["close"], errors="coerce")
+            self._avg_amount[code] = daily_amt.rolling(20, min_periods=5).mean()
             self.prices[code] = tmp.ffill()
+
+    def _list_days(self, code: str, t: str) -> Optional[int]:
+        """估计截至 t 日的已上市交易日数（P0-2，仅用 T 日可见信息）。"""
+        if code in self.listing_dates:
+            try:
+                ld = pd.Timestamp(self.listing_dates[code])
+                pos_t = self._cal_pos.get(t)
+                pos_l = self._cal_pos.get(ld.strftime("%Y-%m-%d"))
+                if pos_t is not None and pos_l is not None:
+                    return pos_t - pos_l
+                return int((pd.Timestamp(t) - ld).days * 252 / 365)
+            except Exception:
+                return None
+        # 无 PIT 上市日期时，以面板内首个有效成交日起算（真实上市日下界，保守近似）
+        df = self.prices.get(code)
+        if df is None or "volume" not in df.columns:
+            return None
+        vol = pd.to_numeric(df["volume"], errors="coerce").fillna(0)
+        nz = vol.loc[:t]
+        nz = nz[nz > 0]
+        if nz.empty:
+            return None
+        first_pos = self._cal_pos.get(str(nz.index[0]))
+        t_pos = self._cal_pos.get(t)
+        return None if first_pos is None or t_pos is None else t_pos - first_pos
 
     def _can_trade(self, code: str, t: str, nxt: str, side: str,
                    order_amount: float = 0.0) -> bool:
-        """严格撮合约束（T日收盘可知的信息，成交在T+1开盘）。"""
+        """严格撮合约束（T日收盘及T+1开盘可观测信息，不使用T+1全天量额）。"""
         if not self.strict_matching or code not in self.prices:
             return True
         df = self.prices[code]
@@ -99,24 +150,28 @@ class Backtester:
         prev_c = df.loc[t, "close"]
         if not all(pd.notna(x) and np.isfinite(x) and x > 0 for x in (op, hi, lo, prev_c)):
             return False
-        lim = board_limit_pct(code, self.is_etf)
-        if side == "BUY" and op >= prev_c * (1 + lim - 0.005):
-            return False  # 开盘涨停/一字板无法买入
-        if side == "SELL" and op <= prev_c * (1 - lim + 0.005):
-            return False  # 开盘跌停/一字板无法卖出
-        # 长停牌复牌首日拒单
+        lim = board_limit_pct(
+            code, self.is_etf,
+            is_st=(code in self.current_st_codes),
+            list_days=self._list_days(code, t),
+        )
+        if lim is not None:
+            if side == "BUY" and op >= prev_c * (1 + lim - 0.005):
+                return False  # 开盘涨停/一字板无法买入
+            if side == "SELL" and op <= prev_c * (1 - lim + 0.005):
+                return False  # 开盘跌停/一字板无法卖出
+        # 长停牌复牌首日拒单（_suspend_run 已 shift(1)，nxt 对应 T 日收盘可知状态）
         sr = self._suspend_run.get(code)
         if sr is not None and nxt in sr.index and float(sr.loc[nxt]) > self.suspension_reject_days:
             return False
-        # 单日成交额参与率上限：委托额 <= 当日成交额 / min_amount_ratio
-        if order_amount > 0 and "volume" in df.columns:
-            v = df.loc[nxt, "volume"]
-            if pd.notna(v) and np.isfinite(v) and v > 0:
-                day_amt = "amount" in df.columns and pd.notna(df.loc[nxt, "amount"]) \
-                    and float(df.loc[nxt, "amount"]) > 0
-                amt = float(df.loc[nxt, "amount"]) if day_amt else float(v) * float(op)
-                if order_amount > amt / self.min_amount_ratio:
+        # 成交额参与率上限：委托额 <= 过去20日日均成交额 / min_amount_ratio（P0-1 去前视）
+        if order_amount > 0 and code in self._avg_amount:
+            ref = self._avg_amount[code].loc[t] if t in self._avg_amount[code].index else np.nan
+            if pd.notna(ref) and np.isfinite(ref) and ref > 0:
+                if order_amount > float(ref) / self.min_amount_ratio:
                     return False
+            else:
+                return False  # 无足够历史成交额时保守拒单
         return True
 
     def run(self, target_weights_by_day: Dict[str, Dict[str, float]],
