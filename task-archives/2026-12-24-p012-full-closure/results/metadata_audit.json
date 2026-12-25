@@ -8,6 +8,10 @@
       "status": "already_complete",
       "had_meta": true
     },
+    "execution_sensitivity_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
     "final_candidates_metrics.json": {
       "status": "already_complete",
       "had_meta": true
@@ -17,6 +21,27 @@
       "had_meta": true
     },
     "finalization_report.json": {
+      "status": "patched",
+      "had_meta": false,
+      "added": [
+        "capital",
+        "clean_rules",
+        "cost_model",
+        "data_fingerprint",
+        "end",
+        "eval_start",
+        "execution",
+        "generated_at",
+        "lot",
+        "numpy_seed",
+        "random_seed",
+        "rebalance_threshold",
+        "schema_version",
+        "script",
+        "warmup_start"
+      ]
+    },
+    "portfolio_weighting_report.json": {
       "status": "already_complete",
       "had_meta": true
     },
@@ -56,11 +81,23 @@
       "status": "already_complete",
       "had_meta": true
     },
+    "target_ladder.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
     "unified_11_strategies.json": {
       "status": "already_complete",
       "had_meta": true
     },
     "unified_benchmark.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "vol_target_report.json": {
+      "status": "already_complete",
+      "had_meta": true
+    },
+    "walk_forward_bootstrap_report.json": {
       "status": "already_complete",
       "had_meta": true
     }
