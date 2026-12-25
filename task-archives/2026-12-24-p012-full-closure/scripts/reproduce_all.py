@@ -21,8 +21,9 @@ from config import make_meta, data_fingerprint
 
 BT = Path(__file__).parent
 CORE = ["test_p0_fixes.py", "unified_benchmark.py", "unified_11_strategies.py",
-        "risk_and_target_analysis.py", "bias_analysis.py",
-        "survivorship_stress.py", "metadata_and_reproduce.py"]
+        "risk_and_target_analysis.py", "walk_forward_bootstrap.py",
+        "vol_target.py", "portfolio_weighting.py", "execution_sensitivity.py",
+        "bias_analysis.py", "survivorship_stress.py", "metadata_and_reproduce.py"]
 FULL_EXTRA = ["run_backtests.py", "aggressive.py", "stock_aggressive.py",
               "screen_and_backtest.py", "robustness.py", "stock_robustness.py",
               "screened_robustness.py", "screened_etf_robustness.py",
