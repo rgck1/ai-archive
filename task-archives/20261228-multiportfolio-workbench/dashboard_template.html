@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>投资工作台 · 多平台组合接入看板</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--muted:#667085;--line:#e4e7ec;--up:#d92d20;--down:#039855;--accent:#1d4ed8;--warn:#b54708;--warnbg:#fffaeb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 18px 60px}
+h1{font-size:24px;margin:0 0 6px}h2{font-size:17px;margin:0 0 12px}h3{font-size:15px;margin:0 0 8px}
+.sub{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:14px}
+.tldr{border-left:4px solid var(--accent)}
+.tldr ul{margin:8px 0 0;padding-left:20px}.tldr li{margin:4px 0}
+.badge{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;border:1px solid var(--line);background:#f2f4f7;color:var(--muted);vertical-align:middle}
+.badge.ok{background:#ecfdf3;color:#027a48;border-color:#abefc6}.badge.warn{background:var(--warnbg);color:var(--warn);border-color:#fedf89}
+.up{color:var(--up);font-weight:600}.down{color:var(--down);font-weight:600}.flat{color:var(--muted)}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 18px}
+nav button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 14px;border-radius:8px;cursor:pointer;font-size:13px}
+nav button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+section{display:none}section.on{display:block}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:#f8fafc;color:var(--muted);font-weight:600;white-space:nowrap}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px}
+.pcard{border:1px solid var(--line);border-radius:9px;padding:14px 16px;background:#fff}
+.pcard .nm{font-size:16px;font-weight:700}.pcard .meta{color:var(--muted);font-size:12px;margin:3px 0 10px}
+.kv{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+.kv div{background:#f8fafc;border-radius:6px;padding:6px 8px}.kv small{display:block;color:var(--muted);font-size:11px}.kv b{font-size:14px;font-variant-numeric:tabular-nums}
+.src{color:var(--muted);font-size:11px;margin-top:8px;border-top:1px dashed var(--line);padding-top:7px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chip{font:12px/1.4 ui-monospace,Consolas,monospace;background:#f2f4f7;border:1px solid var(--line);border-radius:5px;padding:2px 7px}
+pre{background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto;font-size:12px}
+.note{background:var(--warnbg);border:1px solid #fedf89;color:#93370d;border-radius:8px;padding:10px 12px;font-size:13px;margin:10px 0}
+details{margin-top:10px}summary{cursor:pointer;color:var(--accent);font-size:13px;font-weight:600}
+.mini{font-size:12px;color:var(--muted)}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>投资工作台 · 多平台公开组合接入</h1>
+<div class="sub">生成时间 <span id="genAt"></span> · 数据来源与时点见各模块脚注 · 红涨绿跌（A股惯例）</div>
+
+<div class="card tldr">
+<h2>先说结论</h2>
+<ul>
+<li><b>天天基金「投顾组合」已实测自动接入</b>：3 只持牌投顾组合通过零鉴权公开接口取得真实业绩与基金级持仓，净值日期 <b id="asofTop"></b>；可继续扩展 tgCode。</li>
+<li><b>天天基金「个人实盘」与「ETF组合宝」没有可用公开接口</b>：已实测天天基金旧分享接口 302 跳转首页、官方停止公开组合搜索；ETF组合宝仅 App 端、无网页与开放 API。两者按「用户授权快照导入」接入，<b>不伪造自动同步</b>。</li>
+<li><b>ETF组合宝多为量化策略/模拟组合，不是真实实盘账户</b>；接入后明确标注「模拟策略」，与天天基金个人实盘、持牌投顾严格区分。</li>
+<li>现有雪球 <b id="xqCount"></b> 个 ZH 组合只读合并，不改动原引擎与 Cookie 机制。</li>
+</ul>
+</div>
+
+<nav>
+<button class="on" data-t="overview">天天基金·投顾组合</button>
+<button data-t="xueqiu">雪球组合跟踪池</button>
+<button data-t="import">ETF组合宝 / 个人实盘导入</button>
+<button data-t="others">其他平台盘点</button>
+<button data-t="deploy">接入投资工作台</button>
+</nav>
+
+<section id="s-overview" class="on">
+<div class="card">
+<h2>天天基金投顾组合 · 区间收益对比 <span class="badge ok">公开接口自动采集</span></h2>
+<div id="chart" style="width:100%;height:320px"></div>
+<div class="src" id="srcChart"></div>
+</div>
+<div class="grid" id="advisorCards"></div>
+</section>
+
+<section id="s-xueqiu">
+<div class="card">
+<h2>雪球组合跟踪池 <span class="badge">沿用工作台现有配置</span></h2>
+<div class="note">本页仅展示组合代码与分组（来自工作台 <code>pool_config_local.json</code>）。净值曲线、持仓与收益仍由工作台原有雪球引擎+Cookie 刷新获得；此处不填任何未经刷新的数字。</div>
+<div id="xqGroups"></div>
+<div class="src">来源：投资工作台本地池配置 <code>D:/我的工作台/投资工作台_full/src/pool_config_local.json</code>（读取于 <span id="xqReadAt"></span>）；组合性质：雪球模拟组合。</div>
+</div>
+</section>
+
+<section id="s-import">
+<div class="card">
+<h2>ETF组合宝 / 天天基金个人实盘 · 结构化导入 <span class="badge warn">需用户提供真实快照</span></h2>
+<p>这两个平台的组合内容只在 App 内展示，无官方开放 API。工作台提供统一导入格式：你在 App 里看到具体组合后，把持仓/收益数据整理成下方 JSON，即可与雪球组合同屏展示，并保留来源、数据日期与性质标签。</p>
+<pre id="tmpl"></pre>
+<div class="note">导入不编造数据：<code>data_asof</code>（数据实际日期）与 <code>source_url</code> 必填；缺字段留空并在页面标注「未采集」。</div>
+<h3>本地校验预览（不上传、不落盘）</h3>
+<input type="file" id="fileIn" accept=".json">
+<div id="importPreview"></div>
+<h3>写入工作台导入库</h3>
+<pre>python multi_platform_portfolios.py --import-json 你的快照.json --fetch</pre>
+<p class="mini">写入 <code>imported_portfolios.json</code>，刷新看板即可与自动采集的投顾组合合并展示。</p>
+</div>
+</section>
+
+<section id="s-others">
+<div class="card">
+<h2>其他有「公开可看组合」的软件 / 平台（2026 年底口径）</h2>
+<table>
+<thead><tr><th>平台</th><th>组合形态</th><th>公开可看</th><th>真实实盘?</th><th>2026 监管/现状</th><th>接入可行性</th></tr></thead>
+<tbody id="otherRows"></tbody>
+</table>
+<div class="src">资料来源：天天基金帮助中心 question_1675/1677/1679、中国证券报·中证金牛座（2026-01/02）、21世纪经济报道（2025-08-20）、蚂蚁财富开放文档《铁盘友数据开通指南》、雪球经纪帮助中心、应用宝/App Store 商店页、imoyao/fundmate PR #1359 接口调研。媒体与社区资料为非一手来源，具体入口以 App 当日页面为准。</div>
+</div>
+</section>
+
+<section id="s-deploy">
+<div class="card">
+<h2>如何并入投资工作台（不改动现有生产逻辑）</h2>
+<ol>
+<li>把 <code>multi_platform_portfolios.py</code>、<code>external_portfolios.json</code>、<code>多平台组合看板.html</code>、<code>imported_portfolios.json</code>（如有）放到部署机 <code>/opt/invest-workbench/ext/portfolios/</code>。</li>
+<li>以只读服务运行（绑定 127.0.0.1，不对外暴露）：<br><pre>python3 /opt/invest-workbench/ext/portfolios/multi_platform_portfolios.py --serve --port 8792</pre></li>
+<li>在工作台导航里参照现有「信息雷达」iframe 模式新增一个「多平台组合」入口，指向 <code>http://127.0.0.1:8792/</code>；移动端同源挂载。接口 <code>GET /api/portfolios</code> 可直接供工作台聚合层调用（<code>merge_with_xueqiu()</code> 已提供合并函数）。</li>
+<li>定时采集：每日收盘后执行 <code>python3 multi_platform_portfolios.py --fetch</code>；接口自带 ≥2s 节流、2/4/8s 退避与 stale 标记。</li>
+</ol>
+<div class="note">本轮只完成本地产出与实测验证，<b>未修改生产机 /opt/invest-workbench 的 index.html、sw.js、server.py</b>（线上当前为 v121）。上线需你确认后执行。</div>
+</div>
+</section>
+
+<div class="card mini" style="margin-top:20px">
+<b>免责声明</b>：以上内容基于公开数据和量化分析，仅供参考，不构成投资建议。市场有风险，投资需谨慎。任何投资决策应结合个人风险承受能力、资金状况和投资目标独立判断，必要时咨询持牌专业机构。过往表现不预示未来收益。
+</div>
+</div>
+
+<script>
+const SNAP = __SNAPSHOT_JSON__;
+const POOL = __POOL_JSON__;
+const XQ_READ_AT = "__XQ_READ_AT__";
+
+function pct(v){ if(v===null||v===undefined||isNaN(v)) return '<span class="flat">—</span>';
+  const s=(v>0?'+':'')+Number(v).toFixed(2)+'%';
+  return '<span class="'+(v>0?'up':(v<0?'down':'flat'))+'">'+s+'</span>'; }
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+document.getElementById('genAt').textContent = SNAP.generated_at;
+document.getElementById('asofTop').textContent = (SNAP.auto[0] && SNAP.auto[0].data_asof) || '未知';
+document.getElementById('xqCount').textContent = POOL.total;
+document.getElementById('xqReadAt').textContent = XQ_READ_AT;
+
+const autos = SNAP.auto || [];
+document.getElementById('srcChart').textContent = '来源：天天基金公开投顾接口 uni-fundts.1234567.com.cn / dataapi.1234567.com.cn；净值日期 ' +
+  autos.map(x=>x.code+' '+x.data_asof).join('，') + '；采集时间 ' + SNAP.generated_at + '。区间单位为 %，非单位净值。';
+
+if(typeof echarts !== 'undefined' && autos.length){
+  const names = autos.map(x=>x.name);
+  const periods = [['1m','近1月'],['3m','近3月'],['ytd','今年以来'],['1y','近1年'],['all','成立以来']];
+  echarts.init(document.getElementById('chart')).setOption({
+    tooltip:{trigger:'axis',valueFormatter:v=>(v==null?'—':v+'%')},
+    legend:{data:names,top:0},
+    grid:{left:48,right:24,top:40,bottom:30},
+    xAxis:{type:'category',data:periods.map(p=>p[1])},
+    yAxis:{type:'value',name:'收益率(%)',axisLabel:{formatter:'{value}%'}},
+    series:names.map((nm,i)=>({name:nm,type:'bar',
+      data:periods.map(p=>autos[i].rets[p[0]]),
+      itemStyle:{color:['#1d4ed8','#7c3aed','#0e7490'][i%3]}}))
+  });
+}
+
+function renderCards(){
+  const box=document.getElementById('advisorCards');
+  box.innerHTML = autos.map(x=>{
+    const holds=(x.holdings||[]).slice(0,12).map(h=>'<tr><td>'+esc(h.code)+'</td><td>'+esc(h.name)+'</td><td class="num">'+Number(h.ratio).toFixed(2)+'%</td><td>'+esc(h.op||'—')+'</td></tr>').join('');
+    return '<div class="pcard">'+
+      '<div class="nm">'+esc(x.name)+' <span class="badge ok">已实测</span></div>'+
+      '<div class="meta">'+esc(x.code)+' · '+esc(x.manager||'管理人未披露')+' · '+esc(x.kind)+' · 风险等级 '+esc(x.risk_level||'—')+'</div>'+
+      '<div class="kv">'+
+        '<div><small>近1月</small><b>'+pct(x.rets['1m'])+'</b></div>'+
+        '<div><small>近1年</small><b>'+pct(x.rets['1y'])+'</b></div>'+
+        '<div><small>成立以来</small><b>'+pct(x.rets['all'])+'</b></div>'+
+        '<div><small>最大回撤</small><b>'+(x.max_drawdown==null?'—':Number(x.max_drawdown).toFixed(2)+'%')+'</b></div>'+
+      '</div>'+
+      '<div class="mini">运作 '+esc(x.run_days||'—')+' 天 · 夏普 '+(x.sharpe==null?'—':x.sharpe)+' · 调仓历史 '+esc(x.adjust_count==null?'—':x.adjust_count)+' 次 · 最近调仓 '+esc(x.holdings_asof||'—')+'</div>'+
+      (x.strategy_desc?'<div class="mini" style="margin-top:6px">策略：'+esc(x.strategy_desc.slice(0,110))+(x.strategy_desc.length>110?'…':'')+'</div>':'')+
+      '<details><summary>查看基金级持仓（共 '+(x.holdings||[]).length+' 只）</summary><table><thead><tr><th>代码</th><th>基金</th><th class="num">占比</th><th>操作</th></tr></thead><tbody>'+holds+'</tbody></table></details>'+
+      '<div class="src">来源：'+esc(x.source_label)+' · 净值日期 '+esc(x.data_asof||'未知')+' · 采集 '+esc(x.response_at)+' · '+esc(x.authenticity)+(x.stale?' · <span class="up">STALE: '+esc(x.stale_reason)+'</span>':'')+'</div>'+
+    '</div>';
+  }).join('');
+}
+renderCards();
+
+function renderXueqiu(){
+  const labels={core:'核心池',watch:'观察池',other_watch:'其他观察池'};
+  document.getElementById('xqGroups').innerHTML = Object.keys(labels).map(k=>{
+    const arr=POOL[k]||[];
+    return '<h3>'+labels[k]+'（'+arr.length+'）</h3><div class="chips">'+arr.map(c=>'<span class="chip">'+esc(c)+'</span>').join('')+'</div>';
+  }).join('');
+}
+renderXueqiu();
+
+const TMPL = {
+  source: "etfzhb",
+  code: "用户提供的策略ID",
+  name: "策略名称",
+  manager: "主理人",
+  data_asof: "2026-12-25",
+  source_url: "App内分享链接或截图出处",
+  nav: 1.2345,
+  rets: {"1m": 2.1, "3m": 5.3, "1y": 12.8},
+  max_drawdown: 8.5,
+  holdings: [{"code":"510300","name":"沪深300ETF","ratio":40.0,"op":"新增","type":"ETF"}],
+  nav_points: [{"date":"2026-12-24","value":1.2200},{"date":"2026-12-25","value":1.2345}]
+};
+document.getElementById('tmpl').textContent = JSON.stringify(TMPL,null,2);
+
+document.getElementById('fileIn').addEventListener('change', ev=>{
+  const f=ev.target.files[0]; if(!f) return;
+  const r=new FileReader();
+  r.onload=()=>{
+    try{
+      const d=JSON.parse(r.result);
+      const arr=Array.isArray(d)?d:[d];
+      const bad=arr.filter(x=>!x.data_asof || !['etfzhb','ttjj_personal'].includes(x.source));
+      document.getElementById('importPreview').innerHTML = bad.length
+        ? '<div class="note">校验失败：每条需有 data_asof 且 source 为 etfzhb 或 ttjj_personal</div>'
+        : '<div class="note" style="background:#ecfdf3;border-color:#abefc6;color:#027a48">校验通过：'+arr.length+' 条组合，'+
+          arr.map(x=>esc(x.source)+'/'+esc(x.code)+'（'+esc(x.data_asof)+'）').join('、')+'。本地预览不会写入文件。</div>';
+    }catch(e){ document.getElementById('importPreview').innerHTML='<div class="note">JSON 解析失败：'+esc(e.message)+'</div>'; }
+  };
+  r.readAsText(f,'utf-8');
+});
+
+const OTHERS = [
+  ['蚂蚁财富 / 支付宝理财','个人基金实盘（盘友圈、大V/基金经理实盘）','是（总持仓公开，明细仅粉丝可见）','是，账户直连','2026-01 实盘榜下架，展示保留；仅支付宝 App 可看','无公开 API；可手工导入'],
+  ['京东金融','基金实盘牛人榜 / 个人实盘','曾可看榜单','是','2026-01 实盘榜下架，个人页以 App 当日为准','无公开 API'],
+  ['且慢（盈米基金）','持牌投顾组合（周周同行、长赢计划等）','是（持仓/收益/发车全公开）','持牌投顾真实资金','正常运行','MCP 需专用 key；可手工导入'],
+  ['雪球基金（原蛋卷）','大V基金组合 / 投顾策略','是','投顾策略','正常运行','暂无公开接口'],
+  ['平安证券 App','个股实盘详情页（收益曲线、调仓、持仓）','是','是，券商账户','正常运行','需登录/开户，无公开 API'],
+  ['同花顺投资账本','个人多账户记账 / 组合周报','以自用为主','用户自录','正常运行；基金实时估值/重仓涨幅 2026-01-30 起暂不开放','非公开实盘社区'],
+  ['ETF组合宝','ETF量化策略、模拟组合、十大关注行业','App 内可见','否，主要是策略回测/模拟','正常运行（5.8.0，2026-12-17）','无网页/无开放 API，需导入'],
+  ['天天基金个人实盘','本人真实基金组合（App 内公开）','仅作者主页/文章内入口','是，账户直连','官方已停公开组合搜索；旧 H5 接口实测 302','无公开 API，需导入']
+];
+document.getElementById('otherRows').innerHTML = OTHERS.map(r=>'<tr>'+r.map((c,i)=>'<td>'+(i===2?(c.startsWith('是')?'<span class="up">'+esc(c)+'</span>':esc(c)):esc(c))+'</td>').join('')+'</tr>').join('');
+
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));
+  document.querySelectorAll('section').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); document.getElementById('s-'+b.dataset.t).classList.add('on');
+}));
+</script>
+</body>
+</html>
