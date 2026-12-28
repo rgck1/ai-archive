@@ -1,0 +1,21 @@
+{
+  "task": "P1-4 扩展 5 分钟线长度至 1~2 年",
+  "status": "blocked_by_free_source_limits",
+  "checked_at": "2026-12-28 01:10",
+  "current_data": {
+    "minute_5m": "200 只，2026-09-28 ~ 2026-12-25，中位 59 个交易日（最长 2832 根）",
+    "minute_1m": "120 只，各 1023 根（约 4 个交易日，新浪硬上限）",
+    "minute_15m": "200 只，各 1023 根",
+    "minute_30m": "20 只，各 1023 根"
+  },
+  "probes": [
+    {"source": "baostock", "result": "login 失败 10001011 黑名单用户，无法使用"},
+    {"source": "pytdx / 通达信协议（本地 104 台 + CNEquity 核实 50 台）", "result": "154 台主机全部连通但无行情返回，0/154 有效"},
+    {"source": "eastmoney push2his (stock_zh_a_hist_min_em)", "result": "Push2RateLimitError，IP 持续限流（多次间隔重试均未恢复）"},
+    {"source": "sina getKLineData", "result": "datalen=1970 为硬上限，1970/5000/10000/25000 实测仅 1970 根可用（约 40 交易日）"},
+    {"source": "tencent mkline m5", "result": "单次 320 根，带日期参数返回 0 根"},
+    {"source": "GitHub CNEquity / mootdx / a-stock-data / 同花顺 Financial-API", "result": "CNEquity(1261★) 与 mootdx(2483★) 的分钟线底层均依赖上述同一批免费源，无独立更高速通道"}
+  ],
+  "conclusion": "在当前网络与免费源约束下，无法把 5 分钟线扩展到 1~2 年；需付费分钟源（Tushare Pro / 聚宽 / 同花顺 iFinD）或等待东财 push2his 限流解除后重试",
+  "unchanged": "既有 minute_5m 数据与 S01/S01B/S02/S03 统一口径结果保持不变"
+}
