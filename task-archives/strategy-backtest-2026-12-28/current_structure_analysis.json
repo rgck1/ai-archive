@@ -1,0 +1,20 @@
+{
+  "output/": {
+    "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\output",
+    "target": "data/processed/",
+    "files": 6018,
+    "size_mb": 1832.03
+  },
+  "multi_source_backup/": {
+    "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\multi_source_backup",
+    "target": "data/backup/",
+    "files": 6,
+    "size_mb": 0.1
+  },
+  "douyin_new/": {
+    "path": "D:\\新建文件夹\\2026-12-18-21-58-36\\douyin_new",
+    "target": "data/raw/douyin/",
+    "files": 34,
+    "size_mb": 8.99
+  }
+}
