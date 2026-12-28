@@ -1,0 +1,10 @@
+{
+  "target_period": "2007-2018",
+  "total": 3192,
+  "success": 0,
+  "skip": 0,
+  "fail": 3192,
+  "elapsed_time": 103.44505500793457,
+  "concurrent_workers": 10,
+  "timestamp": "2026-12-26T22:13:00.937959"
+}
