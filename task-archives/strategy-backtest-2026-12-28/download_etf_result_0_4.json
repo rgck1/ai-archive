@@ -1,0 +1,17 @@
+{
+  "kind": "etf",
+  "shard": "0/4",
+  "run_time": "2026-12-26 09:45:10",
+  "total": 439,
+  "stats": {
+    "ok": 2,
+    "skip": 437,
+    "empty": 0,
+    "fail": 0
+  },
+  "total_rows": 12,
+  "elapsed_sec": 92.9,
+  "fail_codes": [],
+  "start_date": "2007-01-01",
+  "end_date": "2026-12-26"
+}
