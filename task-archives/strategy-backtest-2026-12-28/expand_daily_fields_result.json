@@ -1,0 +1,13 @@
+{
+  "ok": 34,
+  "skip": 3530,
+  "fail": 0,
+  "target": 3564,
+  "amount_rows_filled": 131074,
+  "elapsed_sec": 136.8,
+  "still_empty": [
+    "tradestatus",
+    "isST"
+  ],
+  "note": "免费源无完整逐日历史 ST 与停牌标记；停牌日可由交易日与持仓日历比对推断"
+}
