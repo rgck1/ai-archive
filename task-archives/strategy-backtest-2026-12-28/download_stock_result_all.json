@@ -1,0 +1,17 @@
+{
+  "kind": "stock",
+  "shard": "all",
+  "run_time": "2026-12-26 09:38:55",
+  "total": 1,
+  "stats": {
+    "ok": 1,
+    "skip": 0,
+    "empty": 0,
+    "fail": 0
+  },
+  "total_rows": 5191,
+  "elapsed_sec": 2.6,
+  "fail_codes": [],
+  "start_date": "2007-01-01",
+  "end_date": "2026-12-26"
+}
