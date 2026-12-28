@@ -1,0 +1,1252 @@
+[
+  {
+    "original": {
+      "code": "158000",
+      "name": "港股金融",
+      "first_date": "2026-08-26",
+      "last_date": "2026-12-25",
+      "days": 121,
+      "rows": 82
+    },
+    "best_alternative": {
+      "code": "513600",
+      "name": "恒生指数ETF南方",
+      "main_type": "跨境ETF",
+      "sub_type": "港股",
+      "match_score": 1.266544117647059,
+      "history_days": 4351,
+      "first_date": "2015-01-26",
+      "last_date": "2026-12-25",
+      "rows": 2896,
+      "continuity_score": 0.6654411764705883,
+      "type_confidence": 1.3
+    },
+    "alternatives_count": 858,
+    "match_score": 1.266544117647059
+  },
+  {
+    "original": {
+      "code": "158001",
+      "name": "价值嘉实",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158003",
+      "name": "港医嘉实",
+      "first_date": "2026-08-19",
+      "last_date": "2026-12-25",
+      "days": 128,
+      "rows": 87
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158005",
+      "name": "机械博时",
+      "first_date": "2026-08-24",
+      "last_date": "2026-12-25",
+      "days": 123,
+      "rows": 84
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158006",
+      "name": "化工博时",
+      "first_date": "2026-08-07",
+      "last_date": "2026-12-25",
+      "days": 140,
+      "rows": 95
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158008",
+      "name": "能源电池",
+      "first_date": "2026-08-28",
+      "last_date": "2026-12-25",
+      "days": 119,
+      "rows": 80
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158009",
+      "name": "航天南方",
+      "first_date": "2026-08-06",
+      "last_date": "2026-12-25",
+      "days": 141,
+      "rows": 96
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158010",
+      "name": "医疗嘉实",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.766579529459079,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.766579529459079
+  },
+  {
+    "original": {
+      "code": "158011",
+      "name": "国泰创软",
+      "first_date": "2026-09-04",
+      "last_date": "2026-12-25",
+      "days": 112,
+      "rows": 75
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158012",
+      "name": "云计算CS",
+      "first_date": "2026-08-20",
+      "last_date": "2026-12-25",
+      "days": 127,
+      "rows": 86
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158013",
+      "name": "航天E",
+      "first_date": "2026-09-07",
+      "last_date": "2026-12-25",
+      "days": 109,
+      "rows": 74
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158017",
+      "name": "化工E",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158019",
+      "name": "电池MW",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158022",
+      "name": "创综ETF",
+      "first_date": "2026-09-18",
+      "last_date": "2026-12-25",
+      "days": 98,
+      "rows": 65
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158023",
+      "name": "红利WJ",
+      "first_date": "2026-09-07",
+      "last_date": "2026-12-25",
+      "days": 109,
+      "rows": 74
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158025",
+      "name": "创成长PH",
+      "first_date": "2026-09-28",
+      "last_date": "2026-12-25",
+      "days": 88,
+      "rows": 60
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158026",
+      "name": "国证成长",
+      "first_date": "2026-09-23",
+      "last_date": "2026-12-25",
+      "days": 93,
+      "rows": 62
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158027",
+      "name": "工互联网",
+      "first_date": "2026-09-02",
+      "last_date": "2026-12-25",
+      "days": 114,
+      "rows": 77
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158028",
+      "name": "稀金招商",
+      "first_date": "2026-09-11",
+      "last_date": "2026-12-25",
+      "days": 105,
+      "rows": 70
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158030",
+      "name": "航天基金",
+      "first_date": "2026-10-09",
+      "last_date": "2026-12-25",
+      "days": 77,
+      "rows": 56
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158031",
+      "name": "创智能易",
+      "first_date": "2026-09-22",
+      "last_date": "2026-12-25",
+      "days": 94,
+      "rows": 63
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158032",
+      "name": "景顺化工",
+      "first_date": "2026-09-14",
+      "last_date": "2026-12-25",
+      "days": 102,
+      "rows": 69
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158036",
+      "name": "卫星指基",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-25",
+      "days": 63,
+      "rows": 46
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158037",
+      "name": "机器人BS",
+      "first_date": "2026-10-15",
+      "last_date": "2026-12-25",
+      "days": 71,
+      "rows": 52
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158038",
+      "name": "粮食富国",
+      "first_date": "2026-09-16",
+      "last_date": "2026-12-25",
+      "days": 100,
+      "rows": 67
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158039",
+      "name": "港低波GF",
+      "first_date": "2026-09-29",
+      "last_date": "2026-12-25",
+      "days": 87,
+      "rows": 59
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158040",
+      "name": "GLAAI",
+      "first_date": "2026-10-14",
+      "last_date": "2026-12-25",
+      "days": 72,
+      "rows": 53
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158041",
+      "name": "算力基金",
+      "first_date": "2026-09-17",
+      "last_date": "2026-12-25",
+      "days": 99,
+      "rows": 66
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158042",
+      "name": "恒科富国",
+      "first_date": "2026-09-24",
+      "last_date": "2026-12-25",
+      "days": 92,
+      "rows": 61
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158043",
+      "name": "价值南方",
+      "first_date": "2026-10-15",
+      "last_date": "2026-12-25",
+      "days": 71,
+      "rows": 52
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158046",
+      "name": "卫星南方",
+      "first_date": "2026-10-12",
+      "last_date": "2026-12-25",
+      "days": 74,
+      "rows": 55
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158047",
+      "name": "粮食MW",
+      "first_date": "2026-10-15",
+      "last_date": "2026-12-25",
+      "days": 71,
+      "rows": 52
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158049",
+      "name": "算力GF",
+      "first_date": "2026-09-22",
+      "last_date": "2026-12-25",
+      "days": 94,
+      "rows": 63
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158050",
+      "name": "创算力易",
+      "first_date": "2026-09-18",
+      "last_date": "2026-12-25",
+      "days": 98,
+      "rows": 65
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158051",
+      "name": "GLA金科",
+      "first_date": "2026-10-19",
+      "last_date": "2026-12-25",
+      "days": 67,
+      "rows": 50
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158052",
+      "name": "景顺金科",
+      "first_date": "2026-10-16",
+      "last_date": "2026-12-25",
+      "days": 70,
+      "rows": 51
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158053",
+      "name": "创算力DC",
+      "first_date": "2026-09-23",
+      "last_date": "2026-12-25",
+      "days": 93,
+      "rows": 62
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158055",
+      "name": "创算力",
+      "first_date": "2026-10-16",
+      "last_date": "2026-12-25",
+      "days": 70,
+      "rows": 51
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158056",
+      "name": "算力嘉实",
+      "first_date": "2026-09-24",
+      "last_date": "2026-12-25",
+      "days": 92,
+      "rows": 61
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158057",
+      "name": "算力ETF",
+      "first_date": "2026-09-23",
+      "last_date": "2026-12-25",
+      "days": 93,
+      "rows": 62
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158058",
+      "name": "创业金科",
+      "first_date": "2026-10-14",
+      "last_date": "2026-12-25",
+      "days": 72,
+      "rows": 53
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158059",
+      "name": "创业算力",
+      "first_date": "2026-09-30",
+      "last_date": "2026-12-25",
+      "days": 86,
+      "rows": 58
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158060",
+      "name": "金科长城",
+      "first_date": "2026-12-16",
+      "last_date": "2026-12-25",
+      "days": 9,
+      "rows": 8
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158061",
+      "name": "创算力TH",
+      "first_date": "2026-09-16",
+      "last_date": "2026-12-25",
+      "days": 100,
+      "rows": 67
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158062",
+      "name": "创金科E",
+      "first_date": "2026-10-19",
+      "last_date": "2026-12-25",
+      "days": 67,
+      "rows": 50
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158063",
+      "name": "创算力CS",
+      "first_date": "2026-09-24",
+      "last_date": "2026-12-25",
+      "days": 92,
+      "rows": 61
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158065",
+      "name": "粮食招商",
+      "first_date": "2026-11-02",
+      "last_date": "2026-12-25",
+      "days": 53,
+      "rows": 40
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158066",
+      "name": "大数据Q",
+      "first_date": "2026-10-22",
+      "last_date": "2026-12-25",
+      "days": 64,
+      "rows": 47
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158067",
+      "name": "创金科WJ",
+      "first_date": "2026-10-19",
+      "last_date": "2026-12-25",
+      "days": 67,
+      "rows": 50
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  },
+  {
+    "original": {
+      "code": "158072",
+      "name": "创软件CS",
+      "first_date": "2026-10-20",
+      "last_date": "2026-12-25",
+      "days": 66,
+      "rows": 49
+    },
+    "best_alternative": {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "main_type": "跨境ETF",
+      "sub_type": "其他",
+      "match_score": 0.9665795294590792,
+      "history_days": 4972,
+      "first_date": "2013-05-15",
+      "last_date": "2026-12-25",
+      "rows": 3311,
+      "continuity_score": 0.6657952945907903,
+      "type_confidence": 1.0
+    },
+    "alternatives_count": 858,
+    "match_score": 0.9665795294590792
+  }
+]
