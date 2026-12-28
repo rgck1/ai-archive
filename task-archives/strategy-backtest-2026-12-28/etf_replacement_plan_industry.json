@@ -1,0 +1,8405 @@
+[
+  {
+    "original": {
+      "code": "158000",
+      "name": "港股金融ETF",
+      "first_date": "2026-08-26",
+      "last_date": "2026-12-25",
+      "days": 121,
+      "rows": 82
+    },
+    "alternatives": [
+      {
+        "code": "512880",
+        "name": "ETF 512880",
+        "first_date": "2016-08-08",
+        "last_date": "2026-12-25",
+        "days": 3791,
+        "rows": 2522
+      }
+    ],
+    "industry_keywords": [
+      "金融",
+      "银行",
+      "保险",
+      "跨境"
+    ],
+    "match_score": 2.2
+  },
+  {
+    "original": {
+      "code": "158001",
+      "name": "价值嘉实ETF",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "alternatives": [
+      {
+        "code": "515390",
+        "name": "ETF 515390",
+        "first_date": "2020-01-10",
+        "last_date": "2026-12-25",
+        "days": 2541,
+        "rows": 1687
+      }
+    ],
+    "industry_keywords": [
+      "红利",
+      "价值"
+    ],
+    "match_score": 1.3088493150684932
+  },
+  {
+    "original": {
+      "code": "158005",
+      "name": "机械博时ETF",
+      "first_date": "2026-08-24",
+      "last_date": "2026-12-25",
+      "days": 123,
+      "rows": 84
+    },
+    "alternatives": [
+      {
+        "code": "512640",
+        "name": "ETF 512640",
+        "first_date": "2014-07-25",
+        "last_date": "2026-12-25",
+        "days": 4536,
+        "rows": 2757
+      }
+    ],
+    "industry_keywords": [
+      "材料",
+      "机械",
+      "制造"
+    ],
+    "match_score": 1.8000000000000003
+  },
+  {
+    "original": {
+      "code": "158006",
+      "name": "化工博时ETF",
+      "first_date": "2026-08-07",
+      "last_date": "2026-12-25",
+      "days": 140,
+      "rows": 95
+    },
+    "alternatives": [
+      {
+        "code": "512640",
+        "name": "ETF 512640",
+        "first_date": "2014-07-25",
+        "last_date": "2026-12-25",
+        "days": 4536,
+        "rows": 2757
+      }
+    ],
+    "industry_keywords": [
+      "材料",
+      "化工"
+    ],
+    "match_score": 1.4000000000000001
+  },
+  {
+    "original": {
+      "code": "158008",
+      "name": "能源电池ETF",
+      "first_date": "2026-08-28",
+      "last_date": "2026-12-25",
+      "days": 119,
+      "rows": 80
+    },
+    "alternatives": [
+      {
+        "code": "515050",
+        "name": "ETF 515050",
+        "first_date": "2019-10-16",
+        "last_date": "2026-12-25",
+        "days": 2627,
+        "rows": 1748
+      }
+    ],
+    "industry_keywords": [
+      "能源",
+      "电力",
+      "煤炭",
+      "石油",
+      "天然气",
+      "新能源",
+      "电池"
+    ],
+    "match_score": 3.3159178082191785
+  },
+  {
+    "original": {
+      "code": "158009",
+      "name": "航天南方ETF",
+      "first_date": "2026-08-06",
+      "last_date": "2026-12-25",
+      "days": 141,
+      "rows": 96
+    },
+    "alternatives": [
+      {
+        "code": "515630",
+        "name": "ETF 515630",
+        "first_date": "2020-04-03",
+        "last_date": "2026-12-25",
+        "days": 2457,
+        "rows": 1633
+      }
+    ],
+    "industry_keywords": [
+      "军工"
+    ],
+    "match_score": 0.901945205479452
+  },
+  {
+    "original": {
+      "code": "158010",
+      "name": "医疗嘉实ETF",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "alternatives": [
+      {
+        "code": "512660",
+        "name": "ETF 512660",
+        "first_date": "2016-08-08",
+        "last_date": "2026-12-25",
+        "days": 3791,
+        "rows": 2522
+      }
+    ],
+    "industry_keywords": [
+      "医疗",
+      "医药",
+      "生物",
+      "生物科技",
+      "制药"
+    ],
+    "match_score": 2.6
+  },
+  {
+    "original": {
+      "code": "158012",
+      "name": "云计算CS ETF",
+      "first_date": "2026-08-20",
+      "last_date": "2026-12-25",
+      "days": 127,
+      "rows": 86
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "云计算",
+      "大数据"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158013",
+      "name": "航天E ETF",
+      "first_date": "2026-09-07",
+      "last_date": "2026-12-25",
+      "days": 109,
+      "rows": 74
+    },
+    "alternatives": [
+      {
+        "code": "515630",
+        "name": "ETF 515630",
+        "first_date": "2020-04-03",
+        "last_date": "2026-12-25",
+        "days": 2457,
+        "rows": 1633
+      }
+    ],
+    "industry_keywords": [
+      "军工"
+    ],
+    "match_score": 0.901945205479452
+  },
+  {
+    "original": {
+      "code": "158017",
+      "name": "化工E ETF",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "alternatives": [
+      {
+        "code": "512640",
+        "name": "ETF 512640",
+        "first_date": "2014-07-25",
+        "last_date": "2026-12-25",
+        "days": 4536,
+        "rows": 2757
+      }
+    ],
+    "industry_keywords": [
+      "材料",
+      "化工"
+    ],
+    "match_score": 1.4000000000000001
+  },
+  {
+    "original": {
+      "code": "158019",
+      "name": "电池MW ETF",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "alternatives": [
+      {
+        "code": "515050",
+        "name": "ETF 515050",
+        "first_date": "2019-10-16",
+        "last_date": "2026-12-25",
+        "days": 2627,
+        "rows": 1748
+      }
+    ],
+    "industry_keywords": [
+      "能源",
+      "新能源",
+      "电池"
+    ],
+    "match_score": 1.7159178082191784
+  },
+  {
+    "original": {
+      "code": "158023",
+      "name": "红利WJ ETF",
+      "first_date": "2026-09-07",
+      "last_date": "2026-12-25",
+      "days": 109,
+      "rows": 74
+    },
+    "alternatives": [
+      {
+        "code": "515390",
+        "name": "ETF 515390",
+        "first_date": "2020-01-10",
+        "last_date": "2026-12-25",
+        "days": 2541,
+        "rows": 1687
+      }
+    ],
+    "industry_keywords": [
+      "红利",
+      "价值"
+    ],
+    "match_score": 1.3088493150684932
+  },
+  {
+    "original": {
+      "code": "158025",
+      "name": "创成长PH ETF",
+      "first_date": "2026-09-28",
+      "last_date": "2026-12-25",
+      "days": 88,
+      "rows": 60
+    },
+    "alternatives": [
+      {
+        "code": "515450",
+        "name": "ETF 515450",
+        "first_date": "2020-02-26",
+        "last_date": "2026-12-25",
+        "days": 2494,
+        "rows": 1660
+      }
+    ],
+    "industry_keywords": [
+      "成长",
+      "创业板"
+    ],
+    "match_score": 1.304986301369863
+  },
+  {
+    "original": {
+      "code": "158026",
+      "name": "国证成长ETF",
+      "first_date": "2026-09-23",
+      "last_date": "2026-12-25",
+      "days": 93,
+      "rows": 62
+    },
+    "alternatives": [
+      {
+        "code": "515450",
+        "name": "ETF 515450",
+        "first_date": "2020-02-26",
+        "last_date": "2026-12-25",
+        "days": 2494,
+        "rows": 1660
+      }
+    ],
+    "industry_keywords": [
+      "成长",
+      "创业板"
+    ],
+    "match_score": 1.304986301369863
+  },
+  {
+    "original": {
+      "code": "158027",
+      "name": "工互联网ETF",
+      "first_date": "2026-09-02",
+      "last_date": "2026-12-25",
+      "days": 114,
+      "rows": 77
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "软件",
+      "互联网"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158030",
+      "name": "航天基金ETF",
+      "first_date": "2026-10-09",
+      "last_date": "2026-12-25",
+      "days": 77,
+      "rows": 56
+    },
+    "alternatives": [
+      {
+        "code": "515630",
+        "name": "ETF 515630",
+        "first_date": "2020-04-03",
+        "last_date": "2026-12-25",
+        "days": 2457,
+        "rows": 1633
+      }
+    ],
+    "industry_keywords": [
+      "军工"
+    ],
+    "match_score": 0.901945205479452
+  },
+  {
+    "original": {
+      "code": "158032",
+      "name": "景顺化工ETF",
+      "first_date": "2026-09-14",
+      "last_date": "2026-12-25",
+      "days": 102,
+      "rows": 69
+    },
+    "alternatives": [
+      {
+        "code": "512640",
+        "name": "ETF 512640",
+        "first_date": "2014-07-25",
+        "last_date": "2026-12-25",
+        "days": 4536,
+        "rows": 2757
+      }
+    ],
+    "industry_keywords": [
+      "材料",
+      "化工"
+    ],
+    "match_score": 1.4000000000000001
+  },
+  {
+    "original": {
+      "code": "158038",
+      "name": "粮食富国ETF",
+      "first_date": "2026-09-16",
+      "last_date": "2026-12-25",
+      "days": 100,
+      "rows": 67
+    },
+    "alternatives": [
+      {
+        "code": "515050",
+        "name": "ETF 515050",
+        "first_date": "2019-10-16",
+        "last_date": "2026-12-25",
+        "days": 2627,
+        "rows": 1748
+      }
+    ],
+    "industry_keywords": [
+      "农业",
+      "粮食",
+      "农林牧渔",
+      "种植"
+    ],
+    "match_score": 2.1159178082191783
+  },
+  {
+    "original": {
+      "code": "158040",
+      "name": "GLAAI ETF",
+      "first_date": "2026-10-14",
+      "last_date": "2026-12-25",
+      "days": 72,
+      "rows": 53
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "AI",
+      "人工智能",
+      "算力"
+    ],
+    "match_score": 2.1056438356164384
+  },
+  {
+    "original": {
+      "code": "158041",
+      "name": "算力基金ETF",
+      "first_date": "2026-09-17",
+      "last_date": "2026-12-25",
+      "days": 99,
+      "rows": 66
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "AI",
+      "算力"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158043",
+      "name": "价值南方ETF",
+      "first_date": "2026-10-15",
+      "last_date": "2026-12-25",
+      "days": 71,
+      "rows": 52
+    },
+    "alternatives": [
+      {
+        "code": "515390",
+        "name": "ETF 515390",
+        "first_date": "2020-01-10",
+        "last_date": "2026-12-25",
+        "days": 2541,
+        "rows": 1687
+      }
+    ],
+    "industry_keywords": [
+      "红利",
+      "价值"
+    ],
+    "match_score": 1.3088493150684932
+  },
+  {
+    "original": {
+      "code": "158047",
+      "name": "粮食MW ETF",
+      "first_date": "2026-10-15",
+      "last_date": "2026-12-25",
+      "days": 71,
+      "rows": 52
+    },
+    "alternatives": [
+      {
+        "code": "515050",
+        "name": "ETF 515050",
+        "first_date": "2019-10-16",
+        "last_date": "2026-12-25",
+        "days": 2627,
+        "rows": 1748
+      }
+    ],
+    "industry_keywords": [
+      "农业",
+      "粮食",
+      "农林牧渔",
+      "种植"
+    ],
+    "match_score": 2.1159178082191783
+  },
+  {
+    "original": {
+      "code": "158049",
+      "name": "算力GF ETF",
+      "first_date": "2026-09-22",
+      "last_date": "2026-12-25",
+      "days": 94,
+      "rows": 63
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "AI",
+      "算力"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158050",
+      "name": "创算力易ETF",
+      "first_date": "2026-09-18",
+      "last_date": "2026-12-25",
+      "days": 98,
+      "rows": 65
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "AI",
+      "算力"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158053",
+      "name": "创算力DC ETF",
+      "first_date": "2026-09-23",
+      "last_date": "2026-12-25",
+      "days": 93,
+      "rows": 62
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "AI",
+      "算力"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158055",
+      "name": "创算力ETF",
+      "first_date": "2026-10-16",
+      "last_date": "2026-12-25",
+      "days": 70,
+      "rows": 51
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "AI",
+      "算力"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158056",
+      "name": "算力嘉实ETF",
+      "first_date": "2026-09-24",
+      "last_date": "2026-12-25",
+      "days": 92,
+      "rows": 61
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "AI",
+      "算力"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158057",
+      "name": "算力ETF",
+      "first_date": "2026-09-23",
+      "last_date": "2026-12-25",
+      "days": 93,
+      "rows": 62
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "AI",
+      "算力"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158059",
+      "name": "创业算力ETF",
+      "first_date": "2026-09-30",
+      "last_date": "2026-12-25",
+      "days": 86,
+      "rows": 58
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "AI",
+      "算力"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158061",
+      "name": "创算力TH ETF",
+      "first_date": "2026-09-16",
+      "last_date": "2026-12-25",
+      "days": 100,
+      "rows": 67
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "AI",
+      "算力"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158063",
+      "name": "创算力CS ETF",
+      "first_date": "2026-09-24",
+      "last_date": "2026-12-25",
+      "days": 92,
+      "rows": 61
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "AI",
+      "算力"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158065",
+      "name": "粮食招商ETF",
+      "first_date": "2026-11-02",
+      "last_date": "2026-12-25",
+      "days": 53,
+      "rows": 40
+    },
+    "alternatives": [
+      {
+        "code": "515050",
+        "name": "ETF 515050",
+        "first_date": "2019-10-16",
+        "last_date": "2026-12-25",
+        "days": 2627,
+        "rows": 1748
+      }
+    ],
+    "industry_keywords": [
+      "农业",
+      "粮食",
+      "农林牧渔",
+      "种植"
+    ],
+    "match_score": 2.1159178082191783
+  },
+  {
+    "original": {
+      "code": "158066",
+      "name": "大数据Q ETF",
+      "first_date": "2026-10-22",
+      "last_date": "2026-12-25",
+      "days": 64,
+      "rows": 47
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "云计算",
+      "大数据"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158072",
+      "name": "创软件CS ETF",
+      "first_date": "2026-10-20",
+      "last_date": "2026-12-25",
+      "days": 66,
+      "rows": 49
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "industry_keywords": [
+      "科技",
+      "软件",
+      "互联网"
+    ],
+    "match_score": 1.7056438356164385
+  },
+  {
+    "original": {
+      "code": "158076",
+      "name": "行业主题ETF 158076",
+      "first_date": "2026-11-06",
+      "last_date": "2026-12-25",
+      "days": 49,
+      "rows": 36
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158078",
+      "name": "行业主题ETF 158078",
+      "first_date": "2026-10-28",
+      "last_date": "2026-12-25",
+      "days": 58,
+      "rows": 43
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158079",
+      "name": "行业主题ETF 158079",
+      "first_date": "2026-11-02",
+      "last_date": "2026-12-25",
+      "days": 53,
+      "rows": 40
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158081",
+      "name": "行业主题ETF 158081",
+      "first_date": "2026-11-05",
+      "last_date": "2026-12-25",
+      "days": 50,
+      "rows": 37
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158082",
+      "name": "行业主题ETF 158082",
+      "first_date": "2026-10-29",
+      "last_date": "2026-12-25",
+      "days": 57,
+      "rows": 42
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158088",
+      "name": "行业主题ETF 158088",
+      "first_date": "2026-11-26",
+      "last_date": "2026-12-25",
+      "days": 29,
+      "rows": 22
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158091",
+      "name": "行业主题ETF 158091",
+      "first_date": "2026-12-17",
+      "last_date": "2026-12-25",
+      "days": 8,
+      "rows": 7
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158110",
+      "name": "行业主题ETF 158110",
+      "first_date": "2026-12-17",
+      "last_date": "2026-12-25",
+      "days": 8,
+      "rows": 7
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158900",
+      "name": "行业主题ETF 158900",
+      "first_date": "2026-11-23",
+      "last_date": "2026-12-25",
+      "days": 32,
+      "rows": 25
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158901",
+      "name": "行业主题ETF 158901",
+      "first_date": "2026-11-23",
+      "last_date": "2026-12-25",
+      "days": 32,
+      "rows": 25
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158902",
+      "name": "行业主题ETF 158902",
+      "first_date": "2026-11-23",
+      "last_date": "2026-12-25",
+      "days": 32,
+      "rows": 25
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158903",
+      "name": "行业主题ETF 158903",
+      "first_date": "2026-11-23",
+      "last_date": "2026-12-25",
+      "days": 32,
+      "rows": 25
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158905",
+      "name": "行业主题ETF 158905",
+      "first_date": "2026-11-23",
+      "last_date": "2026-12-25",
+      "days": 32,
+      "rows": 25
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158906",
+      "name": "行业主题ETF 158906",
+      "first_date": "2026-11-23",
+      "last_date": "2026-12-25",
+      "days": 32,
+      "rows": 25
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158907",
+      "name": "行业主题ETF 158907",
+      "first_date": "2026-11-23",
+      "last_date": "2026-12-25",
+      "days": 32,
+      "rows": 25
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158908",
+      "name": "行业主题ETF 158908",
+      "first_date": "2026-11-23",
+      "last_date": "2026-12-25",
+      "days": 32,
+      "rows": 25
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "158909",
+      "name": "行业主题ETF 158909",
+      "first_date": "2026-11-23",
+      "last_date": "2026-12-25",
+      "days": 32,
+      "rows": 25
+    },
+    "alternatives": [
+      {
+        "code": "515710",
+        "name": "ETF 515710",
+        "first_date": "2021-01-07",
+        "last_date": "2026-12-25",
+        "days": 2178,
+        "rows": 1447
+      }
+    ],
+    "industry_keywords": [
+      "行业",
+      "板块",
+      "主题"
+    ],
+    "match_score": 1.6790136986301372
+  },
+  {
+    "original": {
+      "code": "159007",
+      "name": "跨境ETF 159007",
+      "first_date": "2026-04-17",
+      "last_date": "2026-12-25",
+      "days": 252,
+      "rows": 171
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159008",
+      "name": "跨境ETF 159008",
+      "first_date": "2026-04-28",
+      "last_date": "2026-12-25",
+      "days": 241,
+      "rows": 164
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159009",
+      "name": "跨境ETF 159009",
+      "first_date": "2026-04-14",
+      "last_date": "2026-12-25",
+      "days": 255,
+      "rows": 174
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159010",
+      "name": "跨境ETF 159010",
+      "first_date": "2026-05-13",
+      "last_date": "2026-12-25",
+      "days": 226,
+      "rows": 156
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159011",
+      "name": "跨境ETF 159011",
+      "first_date": "2026-06-16",
+      "last_date": "2026-12-25",
+      "days": 192,
+      "rows": 132
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159012",
+      "name": "跨境ETF 159012",
+      "first_date": "2026-05-20",
+      "last_date": "2026-12-25",
+      "days": 219,
+      "rows": 151
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159013",
+      "name": "跨境ETF 159013",
+      "first_date": "2026-04-28",
+      "last_date": "2026-12-25",
+      "days": 241,
+      "rows": 164
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159015",
+      "name": "跨境ETF 159015",
+      "first_date": "2026-05-08",
+      "last_date": "2026-12-25",
+      "days": 231,
+      "rows": 159
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159016",
+      "name": "跨境ETF 159016",
+      "first_date": "2026-05-14",
+      "last_date": "2026-12-25",
+      "days": 225,
+      "rows": 155
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159017",
+      "name": "跨境ETF 159017",
+      "first_date": "2026-05-08",
+      "last_date": "2026-12-25",
+      "days": 231,
+      "rows": 159
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159018",
+      "name": "跨境ETF 159018",
+      "first_date": "2026-04-27",
+      "last_date": "2026-12-25",
+      "days": 242,
+      "rows": 165
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159019",
+      "name": "跨境ETF 159019",
+      "first_date": "2026-04-23",
+      "last_date": "2026-12-25",
+      "days": 246,
+      "rows": 167
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159020",
+      "name": "跨境ETF 159020",
+      "first_date": "2026-04-27",
+      "last_date": "2026-12-25",
+      "days": 242,
+      "rows": 165
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159021",
+      "name": "跨境ETF 159021",
+      "first_date": "2026-05-15",
+      "last_date": "2026-12-25",
+      "days": 224,
+      "rows": 154
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159022",
+      "name": "跨境ETF 159022",
+      "first_date": "2026-04-24",
+      "last_date": "2026-12-25",
+      "days": 245,
+      "rows": 166
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159023",
+      "name": "跨境ETF 159023",
+      "first_date": "2026-06-15",
+      "last_date": "2026-12-25",
+      "days": 193,
+      "rows": 133
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159025",
+      "name": "跨境ETF 159025",
+      "first_date": "2026-09-14",
+      "last_date": "2026-12-25",
+      "days": 102,
+      "rows": 69
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159026",
+      "name": "跨境ETF 159026",
+      "first_date": "2026-04-24",
+      "last_date": "2026-12-25",
+      "days": 245,
+      "rows": 166
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159027",
+      "name": "跨境ETF 159027",
+      "first_date": "2026-05-15",
+      "last_date": "2026-12-25",
+      "days": 224,
+      "rows": 154
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159028",
+      "name": "跨境ETF 159028",
+      "first_date": "2026-05-14",
+      "last_date": "2026-12-25",
+      "days": 225,
+      "rows": 155
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159029",
+      "name": "跨境ETF 159029",
+      "first_date": "2026-05-21",
+      "last_date": "2026-12-25",
+      "days": 218,
+      "rows": 150
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159030",
+      "name": "跨境ETF 159030",
+      "first_date": "2026-05-12",
+      "last_date": "2026-12-25",
+      "days": 227,
+      "rows": 157
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159031",
+      "name": "跨境ETF 159031",
+      "first_date": "2026-06-01",
+      "last_date": "2026-12-25",
+      "days": 207,
+      "rows": 143
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159032",
+      "name": "跨境ETF 159032",
+      "first_date": "2026-05-13",
+      "last_date": "2026-12-25",
+      "days": 226,
+      "rows": 156
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159033",
+      "name": "跨境ETF 159033",
+      "first_date": "2026-06-05",
+      "last_date": "2026-12-25",
+      "days": 203,
+      "rows": 139
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159035",
+      "name": "跨境ETF 159035",
+      "first_date": "2026-05-15",
+      "last_date": "2026-12-25",
+      "days": 224,
+      "rows": 154
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159036",
+      "name": "跨境ETF 159036",
+      "first_date": "2026-06-11",
+      "last_date": "2026-12-25",
+      "days": 197,
+      "rows": 135
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159037",
+      "name": "跨境ETF 159037",
+      "first_date": "2026-06-11",
+      "last_date": "2026-12-25",
+      "days": 197,
+      "rows": 135
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159038",
+      "name": "跨境ETF 159038",
+      "first_date": "2026-05-21",
+      "last_date": "2026-12-25",
+      "days": 218,
+      "rows": 150
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159039",
+      "name": "跨境ETF 159039",
+      "first_date": "2026-06-18",
+      "last_date": "2026-12-25",
+      "days": 190,
+      "rows": 130
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159040",
+      "name": "跨境ETF 159040",
+      "first_date": "2026-06-26",
+      "last_date": "2026-12-25",
+      "days": 182,
+      "rows": 125
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159041",
+      "name": "跨境ETF 159041",
+      "first_date": "2026-06-10",
+      "last_date": "2026-12-25",
+      "days": 198,
+      "rows": 136
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159042",
+      "name": "跨境ETF 159042",
+      "first_date": "2026-06-09",
+      "last_date": "2026-12-25",
+      "days": 199,
+      "rows": 137
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159043",
+      "name": "跨境ETF 159043",
+      "first_date": "2026-08-24",
+      "last_date": "2026-12-25",
+      "days": 123,
+      "rows": 84
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159045",
+      "name": "跨境ETF 159045",
+      "first_date": "2026-06-24",
+      "last_date": "2026-12-25",
+      "days": 184,
+      "rows": 127
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159046",
+      "name": "跨境ETF 159046",
+      "first_date": "2026-06-11",
+      "last_date": "2026-12-25",
+      "days": 197,
+      "rows": 135
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159047",
+      "name": "跨境ETF 159047",
+      "first_date": "2026-10-21",
+      "last_date": "2026-12-25",
+      "days": 65,
+      "rows": 48
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159048",
+      "name": "跨境ETF 159048",
+      "first_date": "2026-06-10",
+      "last_date": "2026-12-25",
+      "days": 198,
+      "rows": 136
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159049",
+      "name": "跨境ETF 159049",
+      "first_date": "2026-07-08",
+      "last_date": "2026-12-25",
+      "days": 170,
+      "rows": 117
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159050",
+      "name": "跨境ETF 159050",
+      "first_date": "2026-06-09",
+      "last_date": "2026-12-25",
+      "days": 199,
+      "rows": 137
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159051",
+      "name": "跨境ETF 159051",
+      "first_date": "2026-06-09",
+      "last_date": "2026-12-25",
+      "days": 199,
+      "rows": 137
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159052",
+      "name": "跨境ETF 159052",
+      "first_date": "2026-06-11",
+      "last_date": "2026-12-25",
+      "days": 197,
+      "rows": 135
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159053",
+      "name": "跨境ETF 159053",
+      "first_date": "2026-06-09",
+      "last_date": "2026-12-25",
+      "days": 199,
+      "rows": 137
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159055",
+      "name": "跨境ETF 159055",
+      "first_date": "2026-06-09",
+      "last_date": "2026-12-25",
+      "days": 199,
+      "rows": 137
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159056",
+      "name": "跨境ETF 159056",
+      "first_date": "2026-06-09",
+      "last_date": "2026-12-25",
+      "days": 199,
+      "rows": 137
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159057",
+      "name": "跨境ETF 159057",
+      "first_date": "2026-06-15",
+      "last_date": "2026-12-25",
+      "days": 193,
+      "rows": 133
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159058",
+      "name": "跨境ETF 159058",
+      "first_date": "2026-08-13",
+      "last_date": "2026-12-25",
+      "days": 134,
+      "rows": 91
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159059",
+      "name": "跨境ETF 159059",
+      "first_date": "2026-07-20",
+      "last_date": "2026-12-25",
+      "days": 158,
+      "rows": 109
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159060",
+      "name": "跨境ETF 159060",
+      "first_date": "2026-06-10",
+      "last_date": "2026-12-25",
+      "days": 198,
+      "rows": 136
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159061",
+      "name": "跨境ETF 159061",
+      "first_date": "2026-06-24",
+      "last_date": "2026-12-25",
+      "days": 184,
+      "rows": 127
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159062",
+      "name": "跨境ETF 159062",
+      "first_date": "2026-06-18",
+      "last_date": "2026-12-25",
+      "days": 190,
+      "rows": 130
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159063",
+      "name": "跨境ETF 159063",
+      "first_date": "2026-06-15",
+      "last_date": "2026-12-25",
+      "days": 193,
+      "rows": 133
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159065",
+      "name": "跨境ETF 159065",
+      "first_date": "2026-06-26",
+      "last_date": "2026-12-25",
+      "days": 182,
+      "rows": 125
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159066",
+      "name": "跨境ETF 159066",
+      "first_date": "2026-07-06",
+      "last_date": "2026-12-25",
+      "days": 172,
+      "rows": 119
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159067",
+      "name": "跨境ETF 159067",
+      "first_date": "2026-07-13",
+      "last_date": "2026-12-25",
+      "days": 165,
+      "rows": 114
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159068",
+      "name": "跨境ETF 159068",
+      "first_date": "2026-07-08",
+      "last_date": "2026-12-25",
+      "days": 170,
+      "rows": 117
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159069",
+      "name": "跨境ETF 159069",
+      "first_date": "2026-07-21",
+      "last_date": "2026-12-25",
+      "days": 157,
+      "rows": 108
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159070",
+      "name": "跨境ETF 159070",
+      "first_date": "2026-06-26",
+      "last_date": "2026-12-25",
+      "days": 182,
+      "rows": 125
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159071",
+      "name": "跨境ETF 159071",
+      "first_date": "2026-06-18",
+      "last_date": "2026-12-25",
+      "days": 190,
+      "rows": 130
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159072",
+      "name": "跨境ETF 159072",
+      "first_date": "2026-07-17",
+      "last_date": "2026-12-25",
+      "days": 161,
+      "rows": 110
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159073",
+      "name": "跨境ETF 159073",
+      "first_date": "2026-08-20",
+      "last_date": "2026-12-25",
+      "days": 127,
+      "rows": 86
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159075",
+      "name": "跨境ETF 159075",
+      "first_date": "2026-07-17",
+      "last_date": "2026-12-25",
+      "days": 161,
+      "rows": 110
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159076",
+      "name": "跨境ETF 159076",
+      "first_date": "2026-07-08",
+      "last_date": "2026-12-25",
+      "days": 170,
+      "rows": 117
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159077",
+      "name": "跨境ETF 159077",
+      "first_date": "2026-08-12",
+      "last_date": "2026-12-25",
+      "days": 135,
+      "rows": 92
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159078",
+      "name": "跨境ETF 159078",
+      "first_date": "2026-07-08",
+      "last_date": "2026-12-25",
+      "days": 170,
+      "rows": 117
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159079",
+      "name": "跨境ETF 159079",
+      "first_date": "2026-08-03",
+      "last_date": "2026-12-25",
+      "days": 144,
+      "rows": 99
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159082",
+      "name": "跨境ETF 159082",
+      "first_date": "2026-08-21",
+      "last_date": "2026-12-25",
+      "days": 126,
+      "rows": 85
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159083",
+      "name": "跨境ETF 159083",
+      "first_date": "2026-08-13",
+      "last_date": "2026-12-25",
+      "days": 134,
+      "rows": 91
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159085",
+      "name": "跨境ETF 159085",
+      "first_date": "2026-07-20",
+      "last_date": "2026-12-25",
+      "days": 158,
+      "rows": 109
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159086",
+      "name": "跨境ETF 159086",
+      "first_date": "2026-07-30",
+      "last_date": "2026-12-25",
+      "days": 148,
+      "rows": 101
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159087",
+      "name": "跨境ETF 159087",
+      "first_date": "2026-08-03",
+      "last_date": "2026-12-25",
+      "days": 144,
+      "rows": 99
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159089",
+      "name": "跨境ETF 159089",
+      "first_date": "2026-10-21",
+      "last_date": "2026-12-25",
+      "days": 65,
+      "rows": 48
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159091",
+      "name": "跨境ETF 159091",
+      "first_date": "2026-07-16",
+      "last_date": "2026-12-25",
+      "days": 162,
+      "rows": 111
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159093",
+      "name": "跨境ETF 159093",
+      "first_date": "2026-07-30",
+      "last_date": "2026-12-25",
+      "days": 148,
+      "rows": 101
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159095",
+      "name": "跨境ETF 159095",
+      "first_date": "2026-08-18",
+      "last_date": "2026-12-25",
+      "days": 129,
+      "rows": 88
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159096",
+      "name": "跨境ETF 159096",
+      "first_date": "2026-08-28",
+      "last_date": "2026-12-25",
+      "days": 119,
+      "rows": 80
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159098",
+      "name": "跨境ETF 159098",
+      "first_date": "2026-08-14",
+      "last_date": "2026-12-25",
+      "days": 133,
+      "rows": 90
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159099",
+      "name": "跨境ETF 159099",
+      "first_date": "2026-07-30",
+      "last_date": "2026-12-25",
+      "days": 148,
+      "rows": 101
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159100",
+      "name": "跨境ETF 159100",
+      "first_date": "2025-11-13",
+      "last_date": "2026-12-25",
+      "days": 407,
+      "rows": 273
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159101",
+      "name": "跨境ETF 159101",
+      "first_date": "2025-09-03",
+      "last_date": "2026-12-25",
+      "days": 478,
+      "rows": 318
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159102",
+      "name": "跨境ETF 159102",
+      "first_date": "2025-09-16",
+      "last_date": "2026-12-25",
+      "days": 465,
+      "rows": 309
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159103",
+      "name": "跨境ETF 159103",
+      "first_date": "2025-09-10",
+      "last_date": "2026-12-25",
+      "days": 471,
+      "rows": 313
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159105",
+      "name": "跨境ETF 159105",
+      "first_date": "2025-11-03",
+      "last_date": "2026-12-25",
+      "days": 417,
+      "rows": 281
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159106",
+      "name": "跨境ETF 159106",
+      "first_date": "2025-10-22",
+      "last_date": "2026-12-25",
+      "days": 429,
+      "rows": 289
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159107",
+      "name": "跨境ETF 159107",
+      "first_date": "2025-09-22",
+      "last_date": "2026-12-25",
+      "days": 459,
+      "rows": 305
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159108",
+      "name": "跨境ETF 159108",
+      "first_date": "2025-11-24",
+      "last_date": "2026-12-25",
+      "days": 396,
+      "rows": 266
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159109",
+      "name": "跨境ETF 159109",
+      "first_date": "2025-10-10",
+      "last_date": "2026-12-25",
+      "days": 441,
+      "rows": 297
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159110",
+      "name": "跨境ETF 159110",
+      "first_date": "2025-09-24",
+      "last_date": "2026-12-25",
+      "days": 457,
+      "rows": 303
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159111",
+      "name": "跨境ETF 159111",
+      "first_date": "2025-09-24",
+      "last_date": "2026-12-25",
+      "days": 457,
+      "rows": 303
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159112",
+      "name": "跨境ETF 159112",
+      "first_date": "2025-09-24",
+      "last_date": "2026-12-25",
+      "days": 457,
+      "rows": 303
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159113",
+      "name": "跨境ETF 159113",
+      "first_date": "2025-09-24",
+      "last_date": "2026-12-25",
+      "days": 457,
+      "rows": 303
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159115",
+      "name": "跨境ETF 159115",
+      "first_date": "2025-09-24",
+      "last_date": "2026-12-25",
+      "days": 457,
+      "rows": 303
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159116",
+      "name": "跨境ETF 159116",
+      "first_date": "2025-09-24",
+      "last_date": "2026-12-25",
+      "days": 457,
+      "rows": 303
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159117",
+      "name": "跨境ETF 159117",
+      "first_date": "2025-10-17",
+      "last_date": "2026-12-25",
+      "days": 434,
+      "rows": 292
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159118",
+      "name": "跨境ETF 159118",
+      "first_date": "2025-11-27",
+      "last_date": "2026-12-25",
+      "days": 393,
+      "rows": 263
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159119",
+      "name": "跨境ETF 159119",
+      "first_date": "2025-11-13",
+      "last_date": "2026-12-25",
+      "days": 407,
+      "rows": 273
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159120",
+      "name": "跨境ETF 159120",
+      "first_date": "2025-11-13",
+      "last_date": "2026-12-25",
+      "days": 407,
+      "rows": 273
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159121",
+      "name": "跨境ETF 159121",
+      "first_date": "2025-11-24",
+      "last_date": "2026-12-25",
+      "days": 396,
+      "rows": 266
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159122",
+      "name": "跨境ETF 159122",
+      "first_date": "2025-11-03",
+      "last_date": "2026-12-25",
+      "days": 417,
+      "rows": 281
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159123",
+      "name": "跨境ETF 159123",
+      "first_date": "2025-11-27",
+      "last_date": "2026-12-25",
+      "days": 393,
+      "rows": 263
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159125",
+      "name": "跨境ETF 159125",
+      "first_date": "2025-11-06",
+      "last_date": "2026-12-25",
+      "days": 414,
+      "rows": 278
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159126",
+      "name": "跨境ETF 159126",
+      "first_date": "2025-11-03",
+      "last_date": "2026-12-25",
+      "days": 417,
+      "rows": 281
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159127",
+      "name": "跨境ETF 159127",
+      "first_date": "2025-11-20",
+      "last_date": "2026-12-25",
+      "days": 400,
+      "rows": 268
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159128",
+      "name": "跨境ETF 159128",
+      "first_date": "2025-11-13",
+      "last_date": "2026-12-25",
+      "days": 407,
+      "rows": 273
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159129",
+      "name": "跨境ETF 159129",
+      "first_date": "2025-11-14",
+      "last_date": "2026-12-25",
+      "days": 406,
+      "rows": 272
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159130",
+      "name": "跨境ETF 159130",
+      "first_date": "2025-11-27",
+      "last_date": "2026-12-25",
+      "days": 393,
+      "rows": 263
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159131",
+      "name": "跨境ETF 159131",
+      "first_date": "2025-11-13",
+      "last_date": "2026-12-25",
+      "days": 407,
+      "rows": 273
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159132",
+      "name": "跨境ETF 159132",
+      "first_date": "2026-01-08",
+      "last_date": "2026-12-25",
+      "days": 351,
+      "rows": 235
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159133",
+      "name": "跨境ETF 159133",
+      "first_date": "2025-11-25",
+      "last_date": "2026-12-25",
+      "days": 395,
+      "rows": 265
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159135",
+      "name": "跨境ETF 159135",
+      "first_date": "2026-02-11",
+      "last_date": "2026-12-25",
+      "days": 317,
+      "rows": 211
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159136",
+      "name": "跨境ETF 159136",
+      "first_date": "2025-12-25",
+      "last_date": "2026-12-25",
+      "days": 365,
+      "rows": 243
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159137",
+      "name": "跨境ETF 159137",
+      "first_date": "2026-01-12",
+      "last_date": "2026-12-25",
+      "days": 347,
+      "rows": 233
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159138",
+      "name": "跨境ETF 159138",
+      "first_date": "2026-01-13",
+      "last_date": "2026-12-25",
+      "days": 346,
+      "rows": 232
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159139",
+      "name": "跨境ETF 159139",
+      "first_date": "2025-12-19",
+      "last_date": "2026-12-25",
+      "days": 371,
+      "rows": 247
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159140",
+      "name": "跨境ETF 159140",
+      "first_date": "2025-12-18",
+      "last_date": "2026-12-25",
+      "days": 372,
+      "rows": 248
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159141",
+      "name": "跨境ETF 159141",
+      "first_date": "2025-12-11",
+      "last_date": "2026-12-25",
+      "days": 379,
+      "rows": 253
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159142",
+      "name": "跨境ETF 159142",
+      "first_date": "2025-12-12",
+      "last_date": "2026-12-25",
+      "days": 378,
+      "rows": 252
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159143",
+      "name": "跨境ETF 159143",
+      "first_date": "2026-01-12",
+      "last_date": "2026-12-25",
+      "days": 347,
+      "rows": 233
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159145",
+      "name": "跨境ETF 159145",
+      "first_date": "2026-01-19",
+      "last_date": "2026-12-25",
+      "days": 340,
+      "rows": 228
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159146",
+      "name": "跨境ETF 159146",
+      "first_date": "2026-01-20",
+      "last_date": "2026-12-25",
+      "days": 339,
+      "rows": 227
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159147",
+      "name": "跨境ETF 159147",
+      "first_date": "2026-01-23",
+      "last_date": "2026-12-25",
+      "days": 336,
+      "rows": 224
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159148",
+      "name": "跨境ETF 159148",
+      "first_date": "2026-02-11",
+      "last_date": "2026-12-25",
+      "days": 317,
+      "rows": 211
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159149",
+      "name": "跨境ETF 159149",
+      "first_date": "2026-01-20",
+      "last_date": "2026-12-25",
+      "days": 339,
+      "rows": 227
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159151",
+      "name": "跨境ETF 159151",
+      "first_date": "2026-01-14",
+      "last_date": "2026-12-25",
+      "days": 345,
+      "rows": 231
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159152",
+      "name": "跨境ETF 159152",
+      "first_date": "2026-02-03",
+      "last_date": "2026-12-25",
+      "days": 325,
+      "rows": 217
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159153",
+      "name": "跨境ETF 159153",
+      "first_date": "2026-02-09",
+      "last_date": "2026-12-25",
+      "days": 319,
+      "rows": 213
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159155",
+      "name": "跨境ETF 159155",
+      "first_date": "2026-01-21",
+      "last_date": "2026-12-25",
+      "days": 338,
+      "rows": 226
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159156",
+      "name": "跨境ETF 159156",
+      "first_date": "2026-02-12",
+      "last_date": "2026-12-25",
+      "days": 316,
+      "rows": 210
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159157",
+      "name": "跨境ETF 159157",
+      "first_date": "2026-02-06",
+      "last_date": "2026-12-25",
+      "days": 322,
+      "rows": 214
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159158",
+      "name": "跨境ETF 159158",
+      "first_date": "2026-01-27",
+      "last_date": "2026-12-25",
+      "days": 332,
+      "rows": 222
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159159",
+      "name": "跨境ETF 159159",
+      "first_date": "2026-02-12",
+      "last_date": "2026-12-25",
+      "days": 316,
+      "rows": 210
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159160",
+      "name": "跨境ETF 159160",
+      "first_date": "2026-03-27",
+      "last_date": "2026-12-25",
+      "days": 273,
+      "rows": 185
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159161",
+      "name": "跨境ETF 159161",
+      "first_date": "2026-07-07",
+      "last_date": "2026-12-25",
+      "days": 171,
+      "rows": 118
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159162",
+      "name": "跨境ETF 159162",
+      "first_date": "2026-01-29",
+      "last_date": "2026-12-25",
+      "days": 330,
+      "rows": 220
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159163",
+      "name": "跨境ETF 159163",
+      "first_date": "2026-02-09",
+      "last_date": "2026-12-25",
+      "days": 319,
+      "rows": 213
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159165",
+      "name": "跨境ETF 159165",
+      "first_date": "2026-02-12",
+      "last_date": "2026-12-25",
+      "days": 316,
+      "rows": 210
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159166",
+      "name": "跨境ETF 159166",
+      "first_date": "2026-03-18",
+      "last_date": "2026-12-25",
+      "days": 282,
+      "rows": 192
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159167",
+      "name": "跨境ETF 159167",
+      "first_date": "2026-02-12",
+      "last_date": "2026-12-25",
+      "days": 316,
+      "rows": 210
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159168",
+      "name": "跨境ETF 159168",
+      "first_date": "2026-02-12",
+      "last_date": "2026-12-25",
+      "days": 316,
+      "rows": 210
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159169",
+      "name": "跨境ETF 159169",
+      "first_date": "2026-03-04",
+      "last_date": "2026-12-25",
+      "days": 296,
+      "rows": 202
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159170",
+      "name": "跨境ETF 159170",
+      "first_date": "2026-03-19",
+      "last_date": "2026-12-25",
+      "days": 281,
+      "rows": 191
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159171",
+      "name": "跨境ETF 159171",
+      "first_date": "2026-03-05",
+      "last_date": "2026-12-25",
+      "days": 295,
+      "rows": 201
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159172",
+      "name": "跨境ETF 159172",
+      "first_date": "2026-03-20",
+      "last_date": "2026-12-25",
+      "days": 280,
+      "rows": 190
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159173",
+      "name": "跨境ETF 159173",
+      "first_date": "2026-04-02",
+      "last_date": "2026-12-25",
+      "days": 267,
+      "rows": 181
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159175",
+      "name": "跨境ETF 159175",
+      "first_date": "2026-03-05",
+      "last_date": "2026-12-25",
+      "days": 295,
+      "rows": 201
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159176",
+      "name": "跨境ETF 159176",
+      "first_date": "2026-04-03",
+      "last_date": "2026-12-25",
+      "days": 266,
+      "rows": 180
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159177",
+      "name": "跨境ETF 159177",
+      "first_date": "2026-04-02",
+      "last_date": "2026-12-25",
+      "days": 267,
+      "rows": 181
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159178",
+      "name": "跨境ETF 159178",
+      "first_date": "2026-04-28",
+      "last_date": "2026-12-25",
+      "days": 241,
+      "rows": 164
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159179",
+      "name": "跨境ETF 159179",
+      "first_date": "2026-04-03",
+      "last_date": "2026-12-25",
+      "days": 266,
+      "rows": 180
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159180",
+      "name": "跨境ETF 159180",
+      "first_date": "2026-04-03",
+      "last_date": "2026-12-25",
+      "days": 266,
+      "rows": 180
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159181",
+      "name": "跨境ETF 159181",
+      "first_date": "2026-03-19",
+      "last_date": "2026-12-25",
+      "days": 281,
+      "rows": 191
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159182",
+      "name": "跨境ETF 159182",
+      "first_date": "2026-05-08",
+      "last_date": "2026-12-25",
+      "days": 231,
+      "rows": 159
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159183",
+      "name": "跨境ETF 159183",
+      "first_date": "2026-03-24",
+      "last_date": "2026-12-25",
+      "days": 276,
+      "rows": 188
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159185",
+      "name": "跨境ETF 159185",
+      "first_date": "2026-04-24",
+      "last_date": "2026-12-25",
+      "days": 245,
+      "rows": 166
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159186",
+      "name": "跨境ETF 159186",
+      "first_date": "2026-04-20",
+      "last_date": "2026-12-25",
+      "days": 249,
+      "rows": 170
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159187",
+      "name": "跨境ETF 159187",
+      "first_date": "2026-04-01",
+      "last_date": "2026-12-25",
+      "days": 268,
+      "rows": 182
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159188",
+      "name": "跨境ETF 159188",
+      "first_date": "2026-04-10",
+      "last_date": "2026-12-25",
+      "days": 259,
+      "rows": 176
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159189",
+      "name": "跨境ETF 159189",
+      "first_date": "2026-03-19",
+      "last_date": "2026-12-25",
+      "days": 281,
+      "rows": 191
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159190",
+      "name": "跨境ETF 159190",
+      "first_date": "2026-03-30",
+      "last_date": "2026-12-25",
+      "days": 270,
+      "rows": 184
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159191",
+      "name": "跨境ETF 159191",
+      "first_date": "2026-03-26",
+      "last_date": "2026-12-25",
+      "days": 274,
+      "rows": 186
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159192",
+      "name": "跨境ETF 159192",
+      "first_date": "2026-04-30",
+      "last_date": "2026-12-25",
+      "days": 239,
+      "rows": 161
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159193",
+      "name": "跨境ETF 159193",
+      "first_date": "2026-05-06",
+      "last_date": "2026-12-25",
+      "days": 233,
+      "rows": 161
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159195",
+      "name": "跨境ETF 159195",
+      "first_date": "2026-04-02",
+      "last_date": "2026-12-25",
+      "days": 267,
+      "rows": 181
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159196",
+      "name": "跨境ETF 159196",
+      "first_date": "2026-04-02",
+      "last_date": "2026-12-25",
+      "days": 267,
+      "rows": 181
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159197",
+      "name": "跨境ETF 159197",
+      "first_date": "2026-04-02",
+      "last_date": "2026-12-25",
+      "days": 267,
+      "rows": 181
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159198",
+      "name": "跨境ETF 159198",
+      "first_date": "2026-04-03",
+      "last_date": "2026-12-25",
+      "days": 266,
+      "rows": 180
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159199",
+      "name": "跨境ETF 159199",
+      "first_date": "2026-04-09",
+      "last_date": "2026-12-25",
+      "days": 260,
+      "rows": 177
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159200",
+      "name": "跨境ETF 159200",
+      "first_date": "2025-07-17",
+      "last_date": "2026-12-25",
+      "days": 526,
+      "rows": 352
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159201",
+      "name": "跨境ETF 159201",
+      "first_date": "2025-02-27",
+      "last_date": "2026-12-25",
+      "days": 666,
+      "rows": 447
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159202",
+      "name": "跨境ETF 159202",
+      "first_date": "2025-04-16",
+      "last_date": "2026-12-25",
+      "days": 618,
+      "rows": 414
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159203",
+      "name": "跨境ETF 159203",
+      "first_date": "2025-06-30",
+      "last_date": "2026-12-25",
+      "days": 543,
+      "rows": 364
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159205",
+      "name": "跨境ETF 159205",
+      "first_date": "2025-06-12",
+      "last_date": "2026-12-25",
+      "days": 561,
+      "rows": 377
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159206",
+      "name": "跨境ETF 159206",
+      "first_date": "2025-03-14",
+      "last_date": "2026-12-25",
+      "days": 651,
+      "rows": 436
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159207",
+      "name": "跨境ETF 159207",
+      "first_date": "2025-04-09",
+      "last_date": "2026-12-25",
+      "days": 625,
+      "rows": 419
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159208",
+      "name": "跨境ETF 159208",
+      "first_date": "2025-05-12",
+      "last_date": "2026-12-25",
+      "days": 592,
+      "rows": 399
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159209",
+      "name": "跨境ETF 159209",
+      "first_date": "2025-03-25",
+      "last_date": "2026-12-25",
+      "days": 640,
+      "rows": 429
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159210",
+      "name": "跨境ETF 159210",
+      "first_date": "2025-06-04",
+      "last_date": "2026-12-25",
+      "days": 569,
+      "rows": 382
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159211",
+      "name": "跨境ETF 159211",
+      "first_date": "2025-04-14",
+      "last_date": "2026-12-25",
+      "days": 620,
+      "rows": 415
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159212",
+      "name": "跨境ETF 159212",
+      "first_date": "2025-04-09",
+      "last_date": "2026-12-25",
+      "days": 625,
+      "rows": 419
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159213",
+      "name": "跨境ETF 159213",
+      "first_date": "2025-04-30",
+      "last_date": "2026-12-25",
+      "days": 604,
+      "rows": 404
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159215",
+      "name": "跨境ETF 159215",
+      "first_date": "2025-04-07",
+      "last_date": "2026-12-25",
+      "days": 627,
+      "rows": 421
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159216",
+      "name": "跨境ETF 159216",
+      "first_date": "2025-04-11",
+      "last_date": "2026-12-25",
+      "days": 623,
+      "rows": 416
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159217",
+      "name": "跨境ETF 159217",
+      "first_date": "2025-04-03",
+      "last_date": "2026-12-25",
+      "days": 631,
+      "rows": 422
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159218",
+      "name": "跨境ETF 159218",
+      "first_date": "2025-05-22",
+      "last_date": "2026-12-25",
+      "days": 582,
+      "rows": 391
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159219",
+      "name": "跨境ETF 159219",
+      "first_date": "2025-05-13",
+      "last_date": "2026-12-25",
+      "days": 591,
+      "rows": 398
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159220",
+      "name": "跨境ETF 159220",
+      "first_date": "2025-05-12",
+      "last_date": "2026-12-25",
+      "days": 592,
+      "rows": 399
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159221",
+      "name": "跨境ETF 159221",
+      "first_date": "2025-05-13",
+      "last_date": "2026-12-25",
+      "days": 591,
+      "rows": 398
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159222",
+      "name": "跨境ETF 159222",
+      "first_date": "2025-04-17",
+      "last_date": "2026-12-25",
+      "days": 617,
+      "rows": 413
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159223",
+      "name": "跨境ETF 159223",
+      "first_date": "2025-07-03",
+      "last_date": "2026-12-25",
+      "days": 540,
+      "rows": 362
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159225",
+      "name": "跨境ETF 159225",
+      "first_date": "2025-04-17",
+      "last_date": "2026-12-25",
+      "days": 617,
+      "rows": 413
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159226",
+      "name": "跨境ETF 159226",
+      "first_date": "2025-05-29",
+      "last_date": "2026-12-25",
+      "days": 575,
+      "rows": 386
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159227",
+      "name": "跨境ETF 159227",
+      "first_date": "2025-05-16",
+      "last_date": "2026-12-25",
+      "days": 588,
+      "rows": 395
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159228",
+      "name": "跨境ETF 159228",
+      "first_date": "2025-06-18",
+      "last_date": "2026-12-25",
+      "days": 555,
+      "rows": 373
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159229",
+      "name": "跨境ETF 159229",
+      "first_date": "2025-05-15",
+      "last_date": "2026-12-25",
+      "days": 589,
+      "rows": 395
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159230",
+      "name": "跨境ETF 159230",
+      "first_date": "2025-05-30",
+      "last_date": "2026-12-25",
+      "days": 574,
+      "rows": 385
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159231",
+      "name": "跨境ETF 159231",
+      "first_date": "2025-04-29",
+      "last_date": "2026-12-25",
+      "days": 605,
+      "rows": 405
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159232",
+      "name": "跨境ETF 159232",
+      "first_date": "2025-04-30",
+      "last_date": "2026-12-25",
+      "days": 604,
+      "rows": 404
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159233",
+      "name": "跨境ETF 159233",
+      "first_date": "2025-06-04",
+      "last_date": "2026-12-25",
+      "days": 569,
+      "rows": 383
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159235",
+      "name": "跨境ETF 159235",
+      "first_date": "2025-04-30",
+      "last_date": "2026-12-25",
+      "days": 604,
+      "rows": 404
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159236",
+      "name": "跨境ETF 159236",
+      "first_date": "2025-05-16",
+      "last_date": "2026-12-25",
+      "days": 588,
+      "rows": 395
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159237",
+      "name": "跨境ETF 159237",
+      "first_date": "2025-07-07",
+      "last_date": "2026-12-25",
+      "days": 536,
+      "rows": 360
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159238",
+      "name": "跨境ETF 159238",
+      "first_date": "2025-06-09",
+      "last_date": "2026-12-25",
+      "days": 564,
+      "rows": 380
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159239",
+      "name": "跨境ETF 159239",
+      "first_date": "2025-05-28",
+      "last_date": "2026-12-25",
+      "days": 576,
+      "rows": 387
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159240",
+      "name": "跨境ETF 159240",
+      "first_date": "2025-06-17",
+      "last_date": "2026-12-25",
+      "days": 556,
+      "rows": 373
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159241",
+      "name": "跨境ETF 159241",
+      "first_date": "2025-05-29",
+      "last_date": "2026-12-25",
+      "days": 575,
+      "rows": 386
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159242",
+      "name": "跨境ETF 159242",
+      "first_date": "2025-07-24",
+      "last_date": "2026-12-25",
+      "days": 519,
+      "rows": 347
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159243",
+      "name": "跨境ETF 159243",
+      "first_date": "2026-01-05",
+      "last_date": "2026-12-25",
+      "days": 354,
+      "rows": 238
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159245",
+      "name": "跨境ETF 159245",
+      "first_date": "2025-06-19",
+      "last_date": "2026-12-25",
+      "days": 554,
+      "rows": 372
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159246",
+      "name": "跨境ETF 159246",
+      "first_date": "2025-07-10",
+      "last_date": "2026-12-25",
+      "days": 533,
+      "rows": 357
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159247",
+      "name": "跨境ETF 159247",
+      "first_date": "2026-02-02",
+      "last_date": "2026-12-25",
+      "days": 326,
+      "rows": 218
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159248",
+      "name": "跨境ETF 159248",
+      "first_date": "2025-07-24",
+      "last_date": "2026-12-25",
+      "days": 519,
+      "rows": 347
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159249",
+      "name": "跨境ETF 159249",
+      "first_date": "2025-07-02",
+      "last_date": "2026-12-25",
+      "days": 541,
+      "rows": 363
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159251",
+      "name": "跨境ETF 159251",
+      "first_date": "2025-07-24",
+      "last_date": "2026-12-25",
+      "days": 519,
+      "rows": 347
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159253",
+      "name": "跨境ETF 159253",
+      "first_date": "2025-12-08",
+      "last_date": "2026-12-25",
+      "days": 382,
+      "rows": 256
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159255",
+      "name": "跨境ETF 159255",
+      "first_date": "2025-08-04",
+      "last_date": "2026-12-25",
+      "days": 508,
+      "rows": 340
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159256",
+      "name": "跨境ETF 159256",
+      "first_date": "2025-08-04",
+      "last_date": "2026-12-25",
+      "days": 508,
+      "rows": 340
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159257",
+      "name": "跨境ETF 159257",
+      "first_date": "2025-07-28",
+      "last_date": "2026-12-25",
+      "days": 515,
+      "rows": 345
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159258",
+      "name": "跨境ETF 159258",
+      "first_date": "2025-08-01",
+      "last_date": "2026-12-25",
+      "days": 511,
+      "rows": 341
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159259",
+      "name": "跨境ETF 159259",
+      "first_date": "2025-08-28",
+      "last_date": "2026-12-25",
+      "days": 484,
+      "rows": 322
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159260",
+      "name": "跨境ETF 159260",
+      "first_date": "2025-11-04",
+      "last_date": "2026-12-25",
+      "days": 416,
+      "rows": 280
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159261",
+      "name": "跨境ETF 159261",
+      "first_date": "2025-07-07",
+      "last_date": "2026-12-25",
+      "days": 536,
+      "rows": 360
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159262",
+      "name": "跨境ETF 159262",
+      "first_date": "2025-07-07",
+      "last_date": "2026-12-25",
+      "days": 536,
+      "rows": 360
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159263",
+      "name": "跨境ETF 159263",
+      "first_date": "2025-07-08",
+      "last_date": "2026-12-25",
+      "days": 535,
+      "rows": 359
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159265",
+      "name": "跨境ETF 159265",
+      "first_date": "2025-07-02",
+      "last_date": "2026-12-25",
+      "days": 541,
+      "rows": 363
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159266",
+      "name": "跨境ETF 159266",
+      "first_date": "2025-08-01",
+      "last_date": "2026-12-25",
+      "days": 511,
+      "rows": 341
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159267",
+      "name": "跨境ETF 159267",
+      "first_date": "2025-08-01",
+      "last_date": "2026-12-25",
+      "days": 511,
+      "rows": 341
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159268",
+      "name": "跨境ETF 159268",
+      "first_date": "2025-07-21",
+      "last_date": "2026-12-25",
+      "days": 522,
+      "rows": 350
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159269",
+      "name": "跨境ETF 159269",
+      "first_date": "2025-07-10",
+      "last_date": "2026-12-25",
+      "days": 533,
+      "rows": 357
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159270",
+      "name": "跨境ETF 159270",
+      "first_date": "2025-07-24",
+      "last_date": "2026-12-25",
+      "days": 519,
+      "rows": 347
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159271",
+      "name": "跨境ETF 159271",
+      "first_date": "2025-08-11",
+      "last_date": "2026-12-25",
+      "days": 501,
+      "rows": 335
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159272",
+      "name": "跨境ETF 159272",
+      "first_date": "2025-09-19",
+      "last_date": "2026-12-25",
+      "days": 462,
+      "rows": 306
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159273",
+      "name": "跨境ETF 159273",
+      "first_date": "2025-08-06",
+      "last_date": "2026-12-25",
+      "days": 506,
+      "rows": 338
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159275",
+      "name": "跨境ETF 159275",
+      "first_date": "2025-09-29",
+      "last_date": "2026-12-25",
+      "days": 452,
+      "rows": 300
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159276",
+      "name": "跨境ETF 159276",
+      "first_date": "2025-07-28",
+      "last_date": "2026-12-25",
+      "days": 515,
+      "rows": 345
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159277",
+      "name": "跨境ETF 159277",
+      "first_date": "2025-08-14",
+      "last_date": "2026-12-25",
+      "days": 498,
+      "rows": 332
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159278",
+      "name": "跨境ETF 159278",
+      "first_date": "2025-08-12",
+      "last_date": "2026-12-25",
+      "days": 500,
+      "rows": 334
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159279",
+      "name": "跨境ETF 159279",
+      "first_date": "2025-09-29",
+      "last_date": "2026-12-25",
+      "days": 452,
+      "rows": 300
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159280",
+      "name": "跨境ETF 159280",
+      "first_date": "2025-08-18",
+      "last_date": "2026-12-25",
+      "days": 494,
+      "rows": 330
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159281",
+      "name": "跨境ETF 159281",
+      "first_date": "2025-09-02",
+      "last_date": "2026-12-25",
+      "days": 479,
+      "rows": 319
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159283",
+      "name": "跨境ETF 159283",
+      "first_date": "2025-08-21",
+      "last_date": "2026-12-25",
+      "days": 491,
+      "rows": 327
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159285",
+      "name": "跨境ETF 159285",
+      "first_date": "2025-10-20",
+      "last_date": "2026-12-25",
+      "days": 431,
+      "rows": 291
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159286",
+      "name": "跨境ETF 159286",
+      "first_date": "2025-09-02",
+      "last_date": "2026-12-25",
+      "days": 479,
+      "rows": 319
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159287",
+      "name": "跨境ETF 159287",
+      "first_date": "2025-08-27",
+      "last_date": "2026-12-25",
+      "days": 485,
+      "rows": 323
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159288",
+      "name": "跨境ETF 159288",
+      "first_date": "2025-09-26",
+      "last_date": "2026-12-25",
+      "days": 455,
+      "rows": 301
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159289",
+      "name": "跨境ETF 159289",
+      "first_date": "2025-09-15",
+      "last_date": "2026-12-25",
+      "days": 466,
+      "rows": 310
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159290",
+      "name": "跨境ETF 159290",
+      "first_date": "2025-09-17",
+      "last_date": "2026-12-25",
+      "days": 464,
+      "rows": 308
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159291",
+      "name": "跨境ETF 159291",
+      "first_date": "2025-09-01",
+      "last_date": "2026-12-25",
+      "days": 480,
+      "rows": 319
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159292",
+      "name": "跨境ETF 159292",
+      "first_date": "2025-09-02",
+      "last_date": "2026-12-25",
+      "days": 479,
+      "rows": 319
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159293",
+      "name": "跨境ETF 159293",
+      "first_date": "2026-01-13",
+      "last_date": "2026-12-25",
+      "days": 346,
+      "rows": 232
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159295",
+      "name": "跨境ETF 159295",
+      "first_date": "2025-11-04",
+      "last_date": "2026-12-25",
+      "days": 416,
+      "rows": 280
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159296",
+      "name": "跨境ETF 159296",
+      "first_date": "2025-09-04",
+      "last_date": "2026-12-25",
+      "days": 477,
+      "rows": 317
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159297",
+      "name": "跨境ETF 159297",
+      "first_date": "2025-09-22",
+      "last_date": "2026-12-25",
+      "days": 459,
+      "rows": 305
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159298",
+      "name": "跨境ETF 159298",
+      "first_date": "2025-09-08",
+      "last_date": "2026-12-25",
+      "days": 473,
+      "rows": 315
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159299",
+      "name": "跨境ETF 159299",
+      "first_date": "2025-09-11",
+      "last_date": "2026-12-25",
+      "days": 470,
+      "rows": 312
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159311",
+      "name": "跨境ETF 159311",
+      "first_date": "2025-07-15",
+      "last_date": "2026-12-25",
+      "days": 528,
+      "rows": 354
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159316",
+      "name": "跨境ETF 159316",
+      "first_date": "2025-03-26",
+      "last_date": "2026-12-25",
+      "days": 639,
+      "rows": 428
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159323",
+      "name": "跨境ETF 159323",
+      "first_date": "2025-01-08",
+      "last_date": "2026-12-25",
+      "days": 716,
+      "rows": 477
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159336",
+      "name": "跨境ETF 159336",
+      "first_date": "2025-02-12",
+      "last_date": "2026-12-25",
+      "days": 681,
+      "rows": 458
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159365",
+      "name": "跨境ETF 159365",
+      "first_date": "2025-06-30",
+      "last_date": "2026-12-25",
+      "days": 543,
+      "rows": 365
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159366",
+      "name": "跨境ETF 159366",
+      "first_date": "2025-04-14",
+      "last_date": "2026-12-25",
+      "days": 620,
+      "rows": 416
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159367",
+      "name": "跨境ETF 159367",
+      "first_date": "2025-02-14",
+      "last_date": "2026-12-25",
+      "days": 679,
+      "rows": 455
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159368",
+      "name": "跨境ETF 159368",
+      "first_date": "2025-03-24",
+      "last_date": "2026-12-25",
+      "days": 641,
+      "rows": 430
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159369",
+      "name": "跨境ETF 159369",
+      "first_date": "2025-08-21",
+      "last_date": "2026-12-25",
+      "days": 491,
+      "rows": 327
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159370",
+      "name": "跨境ETF 159370",
+      "first_date": "2025-01-20",
+      "last_date": "2026-12-25",
+      "days": 704,
+      "rows": 469
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159371",
+      "name": "跨境ETF 159371",
+      "first_date": "2025-02-12",
+      "last_date": "2026-12-25",
+      "days": 681,
+      "rows": 458
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159372",
+      "name": "跨境ETF 159372",
+      "first_date": "2025-06-09",
+      "last_date": "2026-12-25",
+      "days": 564,
+      "rows": 380
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159373",
+      "name": "跨境ETF 159373",
+      "first_date": "2025-02-10",
+      "last_date": "2026-12-25",
+      "days": 683,
+      "rows": 460
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159375",
+      "name": "跨境ETF 159375",
+      "first_date": "2025-01-10",
+      "last_date": "2026-12-25",
+      "days": 714,
+      "rows": 475
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159376",
+      "name": "跨境ETF 159376",
+      "first_date": "2025-01-13",
+      "last_date": "2026-12-25",
+      "days": 711,
+      "rows": 474
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159377",
+      "name": "跨境ETF 159377",
+      "first_date": "2025-04-15",
+      "last_date": "2026-12-25",
+      "days": 619,
+      "rows": 414
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159378",
+      "name": "跨境ETF 159378",
+      "first_date": "2025-01-10",
+      "last_date": "2026-12-25",
+      "days": 714,
+      "rows": 475
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159379",
+      "name": "跨境ETF 159379",
+      "first_date": "2025-01-23",
+      "last_date": "2026-12-25",
+      "days": 701,
+      "rows": 466
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159380",
+      "name": "跨境ETF 159380",
+      "first_date": "2025-01-08",
+      "last_date": "2026-12-25",
+      "days": 716,
+      "rows": 477
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159381",
+      "name": "跨境ETF 159381",
+      "first_date": "2025-03-24",
+      "last_date": "2026-12-25",
+      "days": 641,
+      "rows": 430
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159382",
+      "name": "跨境ETF 159382",
+      "first_date": "2025-05-09",
+      "last_date": "2026-12-25",
+      "days": 595,
+      "rows": 400
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159383",
+      "name": "跨境ETF 159383",
+      "first_date": "2025-02-14",
+      "last_date": "2026-12-25",
+      "days": 679,
+      "rows": 456
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159385",
+      "name": "跨境ETF 159385",
+      "first_date": "2025-05-30",
+      "last_date": "2026-12-25",
+      "days": 574,
+      "rows": 385
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159386",
+      "name": "跨境ETF 159386",
+      "first_date": "2025-02-11",
+      "last_date": "2026-12-25",
+      "days": 682,
+      "rows": 459
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159387",
+      "name": "跨境ETF 159387",
+      "first_date": "2025-06-10",
+      "last_date": "2026-12-25",
+      "days": 563,
+      "rows": 379
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159388",
+      "name": "跨境ETF 159388",
+      "first_date": "2025-04-07",
+      "last_date": "2026-12-25",
+      "days": 627,
+      "rows": 421
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159389",
+      "name": "跨境ETF 159389",
+      "first_date": "2025-05-30",
+      "last_date": "2026-12-25",
+      "days": 574,
+      "rows": 385
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159390",
+      "name": "跨境ETF 159390",
+      "first_date": "2025-04-09",
+      "last_date": "2026-12-25",
+      "days": 625,
+      "rows": 419
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159391",
+      "name": "跨境ETF 159391",
+      "first_date": "2025-04-21",
+      "last_date": "2026-12-25",
+      "days": 613,
+      "rows": 410
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159392",
+      "name": "跨境ETF 159392",
+      "first_date": "2025-05-14",
+      "last_date": "2026-12-25",
+      "days": 590,
+      "rows": 397
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159393",
+      "name": "跨境ETF 159393",
+      "first_date": "2025-03-10",
+      "last_date": "2026-12-25",
+      "days": 655,
+      "rows": 440
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159395",
+      "name": "跨境ETF 159395",
+      "first_date": "2025-01-27",
+      "last_date": "2026-12-25",
+      "days": 697,
+      "rows": 464
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159396",
+      "name": "跨境ETF 159396",
+      "first_date": "2025-02-06",
+      "last_date": "2026-12-25",
+      "days": 687,
+      "rows": 462
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159397",
+      "name": "跨境ETF 159397",
+      "first_date": "2025-02-07",
+      "last_date": "2026-12-25",
+      "days": 686,
+      "rows": 461
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159398",
+      "name": "跨境ETF 159398",
+      "first_date": "2025-02-06",
+      "last_date": "2026-12-25",
+      "days": 687,
+      "rows": 462
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159399",
+      "name": "跨境ETF 159399",
+      "first_date": "2025-02-27",
+      "last_date": "2026-12-25",
+      "days": 666,
+      "rows": 447
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159400",
+      "name": "跨境ETF 159400",
+      "first_date": "2025-07-17",
+      "last_date": "2026-12-25",
+      "days": 526,
+      "rows": 352
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159500",
+      "name": "跨境ETF 159500",
+      "first_date": "2025-08-29",
+      "last_date": "2026-12-25",
+      "days": 483,
+      "rows": 321
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159550",
+      "name": "跨境ETF 159550",
+      "first_date": "2025-06-27",
+      "last_date": "2026-12-25",
+      "days": 546,
+      "rows": 366
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159600",
+      "name": "跨境ETF 159600",
+      "first_date": "2025-07-17",
+      "last_date": "2026-12-25",
+      "days": 526,
+      "rows": 352
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  },
+  {
+    "original": {
+      "code": "159700",
+      "name": "跨境ETF 159700",
+      "first_date": "2025-07-17",
+      "last_date": "2026-12-25",
+      "days": 526,
+      "rows": 352
+    },
+    "alternatives": [
+      {
+        "code": "515550",
+        "name": "ETF 515550",
+        "first_date": "2019-12-25",
+        "last_date": "2026-12-25",
+        "days": 2557,
+        "rows": 1683
+      }
+    ],
+    "industry_keywords": [
+      "跨境"
+    ],
+    "match_score": 0.9101643835616439
+  }
+]
