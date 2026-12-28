@@ -1,0 +1,11 @@
+{
+  "data_type": "stock",
+  "target_period": "2007-2018",
+  "total": 100,
+  "success": 0,
+  "skip": 100,
+  "empty": 0,
+  "fail": 0,
+  "elapsed_time": 0.27591609954833984,
+  "timestamp": "2026-12-26T09:55:02.990186"
+}
