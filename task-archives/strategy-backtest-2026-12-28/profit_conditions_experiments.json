@@ -1,0 +1,2040 @@
+{
+ "generated_at": "2026-12-28 09:45:08",
+ "base_cost": {
+  "COMM_RATE": 0.00025,
+  "MIN_COMM": 5.0,
+  "SLIP": 0.0005,
+  "STAMP": 0.001
+ },
+ "cost_levels": [
+  0.0,
+  0.5,
+  1.0,
+  2.0
+ ],
+ "elapsed": 2306.9,
+ "cost_sweep": {
+  "Q01": {
+   "base_ann": -0.2662,
+   "name": "黑周四空仓",
+   "cost_100pct": {
+    "ann": -0.2662,
+    "is_ann": -0.3071,
+    "oos_ann": -0.219,
+    "mdd": -0.843,
+    "sharpe": -0.844,
+    "trades": 295
+   },
+   "cost_0pct": {
+    "ann": -0.2662,
+    "is_ann": -0.3071,
+    "oos_ann": -0.219,
+    "mdd": -0.843,
+    "sharpe": -0.844,
+    "trades": 295
+   },
+   "cost_50pct": {
+    "ann": -0.2662,
+    "is_ann": -0.3071,
+    "oos_ann": -0.219,
+    "mdd": -0.843,
+    "sharpe": -0.844,
+    "trades": 295
+   },
+   "cost_200pct": {
+    "ann": -0.2662,
+    "is_ann": -0.3071,
+    "oos_ann": -0.219,
+    "mdd": -0.843,
+    "sharpe": -0.844,
+    "trades": 295
+   }
+  },
+  "Q02": {
+   "base_ann": -0.1962,
+   "name": "只持周二",
+   "cost_100pct": {
+    "ann": -0.1962,
+    "is_ann": -0.155,
+    "oos_ann": -0.2279,
+    "mdd": -0.7397,
+    "sharpe": -1.361,
+    "trades": 292
+   },
+   "cost_0pct": {
+    "ann": -0.1962,
+    "is_ann": -0.155,
+    "oos_ann": -0.2279,
+    "mdd": -0.7397,
+    "sharpe": -1.361,
+    "trades": 292
+   },
+   "cost_50pct": {
+    "ann": -0.1962,
+    "is_ann": -0.155,
+    "oos_ann": -0.2279,
+    "mdd": -0.7397,
+    "sharpe": -1.361,
+    "trades": 292
+   },
+   "cost_200pct": {
+    "ann": -0.1962,
+    "is_ann": -0.155,
+    "oos_ann": -0.2279,
+    "mdd": -0.7397,
+    "sharpe": -1.361,
+    "trades": 292
+   }
+  },
+  "Q03": {
+   "base_ann": -0.0228,
+   "name": "国庆先抑后扬",
+   "cost_100pct": {
+    "ann": -0.0228,
+    "is_ann": -0.0266,
+    "oos_ann": -0.0189,
+    "mdd": -0.2306,
+    "sharpe": -0.185,
+    "trades": 6
+   },
+   "cost_0pct": {
+    "ann": -0.0228,
+    "is_ann": -0.0266,
+    "oos_ann": -0.0189,
+    "mdd": -0.2306,
+    "sharpe": -0.185,
+    "trades": 6
+   },
+   "cost_50pct": {
+    "ann": -0.0228,
+    "is_ann": -0.0266,
+    "oos_ann": -0.0189,
+    "mdd": -0.2306,
+    "sharpe": -0.185,
+    "trades": 6
+   },
+   "cost_200pct": {
+    "ann": -0.0228,
+    "is_ann": -0.0266,
+    "oos_ann": -0.0189,
+    "mdd": -0.2306,
+    "sharpe": -0.185,
+    "trades": 6
+   }
+  },
+  "Q04": {
+   "base_ann": -0.5153,
+   "name": "魔性汉字热词因子",
+   "cost_100pct": {
+    "ann": -0.5153,
+    "is_ann": -0.7358,
+    "oos_ann": -0.107,
+    "mdd": -0.9847,
+    "sharpe": -2.431,
+    "trades": 357
+   },
+   "cost_0pct": {
+    "ann": -0.5014,
+    "is_ann": -0.7295,
+    "oos_ann": -0.0769,
+    "mdd": -0.9822,
+    "sharpe": -2.016,
+    "trades": 411
+   },
+   "cost_50pct": {
+    "ann": -0.5068,
+    "is_ann": -0.7335,
+    "oos_ann": -0.0833,
+    "mdd": -0.9831,
+    "sharpe": -2.362,
+    "trades": 375
+   },
+   "cost_200pct": {
+    "ann": -0.5262,
+    "is_ann": -0.7439,
+    "oos_ann": -0.1197,
+    "mdd": -0.9865,
+    "sharpe": -2.638,
+    "trades": 355
+   }
+  },
+  "Q05": {
+   "base_ann": -0.074,
+   "name": "吉利代码尾号8",
+   "cost_100pct": {
+    "ann": -0.074,
+    "is_ann": -0.2217,
+    "oos_ann": 0.1088,
+    "mdd": -0.566,
+    "sharpe": -0.265,
+    "trades": 207
+   },
+   "cost_0pct": {
+    "ann": -0.0693,
+    "is_ann": -0.2134,
+    "oos_ann": 0.1078,
+    "mdd": -0.5528,
+    "sharpe": -0.246,
+    "trades": 207
+   },
+   "cost_50pct": {
+    "ann": -0.0726,
+    "is_ann": -0.2174,
+    "oos_ann": 0.1058,
+    "mdd": -0.5582,
+    "sharpe": -0.26,
+    "trades": 207
+   },
+   "cost_200pct": {
+    "ann": -0.0837,
+    "is_ann": -0.2333,
+    "oos_ann": 0.1018,
+    "mdd": -0.5787,
+    "sharpe": -0.32,
+    "trades": 205
+   }
+  },
+  "Q06": {
+   "base_ann": -0.2004,
+   "name": "回避尾号4",
+   "cost_100pct": {
+    "ann": -0.2004,
+    "is_ann": -0.2576,
+    "oos_ann": -0.1394,
+    "mdd": -0.7578,
+    "sharpe": -1.064,
+    "trades": 230
+   },
+   "cost_0pct": {
+    "ann": -0.1925,
+    "is_ann": -0.2486,
+    "oos_ann": -0.1332,
+    "mdd": -0.7472,
+    "sharpe": -1.015,
+    "trades": 235
+   },
+   "cost_50pct": {
+    "ann": -0.2004,
+    "is_ann": -0.2533,
+    "oos_ann": -0.1447,
+    "mdd": -0.7536,
+    "sharpe": -1.065,
+    "trades": 232
+   },
+   "cost_200pct": {
+    "ann": -0.2258,
+    "is_ann": -0.275,
+    "oos_ann": -0.1736,
+    "mdd": -0.7924,
+    "sharpe": -1.271,
+    "trades": 216
+   }
+  },
+  "Q07": {
+   "base_ann": -0.4679,
+   "name": "高开>2%隔夜T+1",
+   "cost_100pct": {
+    "ann": -0.4679,
+    "is_ann": -0.6243,
+    "oos_ann": -0.2454,
+    "mdd": -0.9762,
+    "sharpe": -3.094,
+    "trades": 4730
+   },
+   "cost_0pct": {
+    "ann": -0.2789,
+    "is_ann": -0.1639,
+    "oos_ann": -0.3823,
+    "mdd": -0.9218,
+    "sharpe": -0.909,
+    "trades": 11022
+   },
+   "cost_50pct": {
+    "ann": -0.4169,
+    "is_ann": -0.5004,
+    "oos_ann": -0.3206,
+    "mdd": -0.9677,
+    "sharpe": -2.185,
+    "trades": 6992
+   },
+   "cost_200pct": {
+    "ann": -0.4907,
+    "is_ann": -0.7073,
+    "oos_ann": -0.1106,
+    "mdd": -0.9807,
+    "sharpe": -4.143,
+    "trades": 2792
+   }
+  },
+  "Q08": {
+   "base_ann": -0.4634,
+   "name": "一夜持股法·日线版",
+   "cost_100pct": {
+    "ann": -0.4634,
+    "is_ann": -0.6424,
+    "oos_ann": -0.1927,
+    "mdd": -0.9731,
+    "sharpe": -6.393,
+    "trades": 3408
+   },
+   "cost_0pct": {
+    "ann": -0.3026,
+    "is_ann": -0.3842,
+    "oos_ann": -0.2066,
+    "mdd": -0.8783,
+    "sharpe": -2.218,
+    "trades": 9013
+   },
+   "cost_50pct": {
+    "ann": -0.4153,
+    "is_ann": -0.5638,
+    "oos_ann": -0.2146,
+    "mdd": -0.956,
+    "sharpe": -4.643,
+    "trades": 5077
+   },
+   "cost_200pct": {
+    "ann": -0.5057,
+    "is_ann": -0.7065,
+    "oos_ann": -0.1647,
+    "mdd": -0.9831,
+    "sharpe": -7.627,
+    "trades": 2023
+   }
+  },
+  "Q09": {
+   "base_ann": -0.4914,
+   "name": "首板次日追",
+   "cost_100pct": {
+    "ann": -0.4914,
+    "is_ann": -0.7053,
+    "oos_ann": -0.119,
+    "mdd": -0.9799,
+    "sharpe": -3.643,
+    "trades": 3087
+   },
+   "cost_0pct": {
+    "ann": -0.4137,
+    "is_ann": -0.5865,
+    "oos_ann": -0.1666,
+    "mdd": -0.9606,
+    "sharpe": -2.214,
+    "trades": 5726
+   },
+   "cost_50pct": {
+    "ann": -0.4724,
+    "is_ann": -0.6648,
+    "oos_ann": -0.1672,
+    "mdd": -0.9768,
+    "sharpe": -3.083,
+    "trades": 4024
+   },
+   "cost_200pct": {
+    "ann": -0.5133,
+    "is_ann": -0.7308,
+    "oos_ann": -0.1164,
+    "mdd": -0.9844,
+    "sharpe": -4.587,
+    "trades": 2104
+   }
+  },
+  "Q10": {
+   "base_ann": -0.5325,
+   "name": "跌停次日抄底",
+   "cost_100pct": {
+    "ann": -0.5325,
+    "is_ann": -0.6914,
+    "oos_ann": -0.2898,
+    "mdd": -0.9874,
+    "sharpe": -2.433,
+    "trades": 574
+   },
+   "cost_0pct": {
+    "ann": -0.5204,
+    "is_ann": -0.67,
+    "oos_ann": -0.3011,
+    "mdd": -0.9855,
+    "sharpe": -2.335,
+    "trades": 685
+   },
+   "cost_50pct": {
+    "ann": -0.5248,
+    "is_ann": -0.6722,
+    "oos_ann": -0.3095,
+    "mdd": -0.9862,
+    "sharpe": -2.41,
+    "trades": 665
+   },
+   "cost_200pct": {
+    "ann": -0.5742,
+    "is_ann": -0.7057,
+    "oos_ann": -0.3825,
+    "mdd": -0.9927,
+    "sharpe": -2.832,
+    "trades": 492
+   }
+  },
+  "Q11": {
+   "base_ann": -0.495,
+   "name": "急跌5日V字反抽",
+   "cost_100pct": {
+    "ann": -0.495,
+    "is_ann": -0.6243,
+    "oos_ann": -0.3198,
+    "mdd": -0.9804,
+    "sharpe": -2.632,
+    "trades": 382
+   },
+   "cost_0pct": {
+    "ann": -0.4614,
+    "is_ann": -0.5918,
+    "oos_ann": -0.2887,
+    "mdd": -0.9715,
+    "sharpe": -2.267,
+    "trades": 463
+   },
+   "cost_50pct": {
+    "ann": -0.4858,
+    "is_ann": -0.5918,
+    "oos_ann": -0.352,
+    "mdd": -0.9782,
+    "sharpe": -2.412,
+    "trades": 445
+   },
+   "cost_200pct": {
+    "ann": -0.5088,
+    "is_ann": -0.6234,
+    "oos_ann": -0.3583,
+    "mdd": -0.9833,
+    "sharpe": -2.833,
+    "trades": 374
+   }
+  },
+  "Q12": {
+   "base_ann": -0.5396,
+   "name": "缩量超跌反弹",
+   "cost_100pct": {
+    "ann": -0.5396,
+    "is_ann": -0.7663,
+    "oos_ann": -0.0886,
+    "mdd": -0.9884,
+    "sharpe": -2.798,
+    "trades": 491
+   },
+   "cost_0pct": {
+    "ann": -0.5248,
+    "is_ann": -0.7537,
+    "oos_ann": -0.0791,
+    "mdd": -0.9861,
+    "sharpe": -2.603,
+    "trades": 615
+   },
+   "cost_50pct": {
+    "ann": -0.5325,
+    "is_ann": -0.7592,
+    "oos_ann": -0.0881,
+    "mdd": -0.9874,
+    "sharpe": -2.619,
+    "trades": 614
+   },
+   "cost_200pct": {
+    "ann": -0.5439,
+    "is_ann": -0.7661,
+    "oos_ann": -0.1065,
+    "mdd": -0.989,
+    "sharpe": -2.932,
+    "trades": 455
+   }
+  },
+  "T01": {
+   "base_ann": -0.2647,
+   "name": "双均线金叉(MA10/20)+MA60过滤",
+   "cost_100pct": {
+    "ann": -0.2647,
+    "is_ann": -0.2872,
+    "oos_ann": -0.2404,
+    "mdd": -0.8726,
+    "sharpe": -1.072,
+    "trades": 955
+   },
+   "cost_0pct": {
+    "ann": -0.2035,
+    "is_ann": -0.1836,
+    "oos_ann": -0.2256,
+    "mdd": -0.8113,
+    "sharpe": -0.726,
+    "trades": 960
+   },
+   "cost_50pct": {
+    "ann": -0.2518,
+    "is_ann": -0.2568,
+    "oos_ann": -0.2459,
+    "mdd": -0.8638,
+    "sharpe": -0.963,
+    "trades": 956
+   },
+   "cost_200pct": {
+    "ann": -0.3126,
+    "is_ann": -0.3391,
+    "oos_ann": -0.2877,
+    "mdd": -0.9001,
+    "sharpe": -1.395,
+    "trades": 952
+   }
+  },
+  "T02": {
+   "base_ann": -0.2967,
+   "name": "均线多头排列(5>10>20>60)",
+   "cost_100pct": {
+    "ann": -0.2967,
+    "is_ann": -0.3201,
+    "oos_ann": -0.2691,
+    "mdd": -0.903,
+    "sharpe": -0.907,
+    "trades": 578
+   },
+   "cost_0pct": {
+    "ann": -0.2687,
+    "is_ann": -0.2996,
+    "oos_ann": -0.233,
+    "mdd": -0.8864,
+    "sharpe": -0.726,
+    "trades": 601
+   },
+   "cost_50pct": {
+    "ann": -0.2724,
+    "is_ann": -0.3154,
+    "oos_ann": -0.2229,
+    "mdd": -0.8871,
+    "sharpe": -0.765,
+    "trades": 592
+   },
+   "cost_200pct": {
+    "ann": -0.3145,
+    "is_ann": -0.3305,
+    "oos_ann": -0.2952,
+    "mdd": -0.914,
+    "sharpe": -1.03,
+    "trades": 562
+   }
+  },
+  "T03": {
+   "base_ann": -0.0114,
+   "name": "沪深300站上250日均线择时",
+   "cost_100pct": {
+    "ann": -0.0114,
+    "is_ann": -0.0767,
+    "oos_ann": 0.059,
+    "mdd": -0.3231,
+    "sharpe": -0.012,
+    "trades": 25
+   },
+   "cost_0pct": {
+    "ann": -0.0005,
+    "is_ann": -0.067,
+    "oos_ann": 0.0713,
+    "mdd": -0.2921,
+    "sharpe": 0.067,
+    "trades": 25
+   },
+   "cost_50pct": {
+    "ann": -0.0061,
+    "is_ann": -0.0719,
+    "oos_ann": 0.0649,
+    "mdd": -0.3073,
+    "sharpe": 0.027,
+    "trades": 25
+   },
+   "cost_200pct": {
+    "ann": -0.0368,
+    "is_ann": -0.0874,
+    "oos_ann": 0.0169,
+    "mdd": -0.4079,
+    "sharpe": -0.211,
+    "trades": 25
+   }
+  },
+  "B01": {
+   "base_ann": -0.437,
+   "name": "唐奇安20日通道突破(海龟系统1)",
+   "cost_100pct": {
+    "ann": -0.437,
+    "is_ann": -0.598,
+    "oos_ann": -0.2097,
+    "mdd": -0.9656,
+    "sharpe": -2.178,
+    "trades": 2413
+   },
+   "cost_0pct": {
+    "ann": -0.3939,
+    "is_ann": -0.4575,
+    "oos_ann": -0.3195,
+    "mdd": -0.9455,
+    "sharpe": -1.493,
+    "trades": 3673
+   },
+   "cost_50pct": {
+    "ann": -0.4162,
+    "is_ann": -0.5069,
+    "oos_ann": -0.3063,
+    "mdd": -0.9547,
+    "sharpe": -1.756,
+    "trades": 3216
+   },
+   "cost_200pct": {
+    "ann": -0.4861,
+    "is_ann": -0.6724,
+    "oos_ann": -0.1912,
+    "mdd": -0.9782,
+    "sharpe": -2.869,
+    "trades": 1779
+   }
+  },
+  "B02": {
+   "base_ann": -0.4352,
+   "name": "唐奇安55日通道突破(海龟系统2)",
+   "cost_100pct": {
+    "ann": -0.4352,
+    "is_ann": -0.5957,
+    "oos_ann": -0.2091,
+    "mdd": -0.9638,
+    "sharpe": -2.161,
+    "trades": 2449
+   },
+   "cost_0pct": {
+    "ann": -0.3894,
+    "is_ann": -0.4563,
+    "oos_ann": -0.3112,
+    "mdd": -0.9435,
+    "sharpe": -1.453,
+    "trades": 3691
+   },
+   "cost_50pct": {
+    "ann": -0.4159,
+    "is_ann": -0.5255,
+    "oos_ann": -0.2794,
+    "mdd": -0.9546,
+    "sharpe": -1.827,
+    "trades": 3047
+   },
+   "cost_200pct": {
+    "ann": -0.4774,
+    "is_ann": -0.6716,
+    "oos_ann": -0.1659,
+    "mdd": -0.9761,
+    "sharpe": -2.819,
+    "trades": 1752
+   }
+  },
+  "B03": {
+   "base_ann": -0.4918,
+   "name": "放量突破20日新高(量比2倍)",
+   "cost_100pct": {
+    "ann": -0.4918,
+    "is_ann": -0.7245,
+    "oos_ann": -0.0586,
+    "mdd": -0.9821,
+    "sharpe": -2.665,
+    "trades": 995
+   },
+   "cost_0pct": {
+    "ann": -0.4785,
+    "is_ann": -0.7149,
+    "oos_ann": -0.0423,
+    "mdd": -0.9797,
+    "sharpe": -2.319,
+    "trades": 1239
+   },
+   "cost_50pct": {
+    "ann": -0.4836,
+    "is_ann": -0.7247,
+    "oos_ann": -0.027,
+    "mdd": -0.9806,
+    "sharpe": -2.444,
+    "trades": 1160
+   },
+   "cost_200pct": {
+    "ann": -0.4941,
+    "is_ann": -0.7333,
+    "oos_ann": -0.036,
+    "mdd": -0.9823,
+    "sharpe": -2.845,
+    "trades": 867
+   }
+  },
+  "B04": {
+   "base_ann": -0.2026,
+   "name": "抖音2560战法·基础突破版",
+   "cost_100pct": {
+    "ann": -0.2026,
+    "is_ann": -0.1712,
+    "oos_ann": -0.2338,
+    "mdd": -0.7732,
+    "sharpe": -0.885,
+    "trades": 1416
+   },
+   "cost_0pct": {
+    "ann": -0.1166,
+    "is_ann": -0.0796,
+    "oos_ann": -0.1538,
+    "mdd": -0.6376,
+    "sharpe": -0.415,
+    "trades": 1416
+   },
+   "cost_50pct": {
+    "ann": -0.1694,
+    "is_ann": -0.1211,
+    "oos_ann": -0.2161,
+    "mdd": -0.7263,
+    "sharpe": -0.672,
+    "trades": 1415
+   },
+   "cost_200pct": {
+    "ann": -0.3551,
+    "is_ann": -0.283,
+    "oos_ann": -0.4203,
+    "mdd": -0.9267,
+    "sharpe": -1.877,
+    "trades": 1413
+   }
+  },
+  "B05": {
+   "base_ann": -0.4972,
+   "name": "抖音2560战法·回踩缩量版",
+   "cost_100pct": {
+    "ann": -0.4972,
+    "is_ann": -0.746,
+    "oos_ann": 0.0,
+    "mdd": -0.982,
+    "sharpe": -2.467,
+    "trades": 453
+   },
+   "cost_0pct": {
+    "ann": -0.4977,
+    "is_ann": -0.7465,
+    "oos_ann": 0.0,
+    "mdd": -0.9824,
+    "sharpe": -2.181,
+    "trades": 503
+   },
+   "cost_50pct": {
+    "ann": -0.4956,
+    "is_ann": -0.7444,
+    "oos_ann": 0.0,
+    "mdd": -0.9818,
+    "sharpe": -2.211,
+    "trades": 470
+   },
+   "cost_200pct": {
+    "ann": -0.4936,
+    "is_ann": -0.7384,
+    "oos_ann": -0.015,
+    "mdd": -0.9809,
+    "sharpe": -2.465,
+    "trades": 405
+   }
+  },
+  "M01": {
+   "note": "0次触发，无成本敏感性",
+   "base_ann": 0.0,
+   "cost_0pct": {
+    "ann": 0.0,
+    "trades": 0,
+    "is_ann": 0.0,
+    "oos_ann": 0.0
+   },
+   "cost_50pct": {
+    "ann": 0.0,
+    "trades": 0,
+    "is_ann": 0.0,
+    "oos_ann": 0.0
+   },
+   "cost_100pct": {
+    "ann": 0.0,
+    "trades": 0,
+    "is_ann": 0.0,
+    "oos_ann": 0.0
+   },
+   "cost_200pct": {
+    "ann": 0.0,
+    "trades": 0,
+    "is_ann": 0.0,
+    "oos_ann": 0.0
+   }
+  },
+  "M02": {
+   "base_ann": -0.4957,
+   "name": "布林带下轨+RSI超卖回归",
+   "cost_100pct": {
+    "ann": -0.4957,
+    "is_ann": -0.7431,
+    "oos_ann": -0.0052,
+    "mdd": -0.9807,
+    "sharpe": -2.33,
+    "trades": 193
+   },
+   "cost_0pct": {
+    "ann": -0.4974,
+    "is_ann": -0.7401,
+    "oos_ann": -0.0235,
+    "mdd": -0.9813,
+    "sharpe": -2.172,
+    "trades": 194
+   },
+   "cost_50pct": {
+    "ann": -0.4982,
+    "is_ann": -0.7378,
+    "oos_ann": -0.0354,
+    "mdd": -0.9814,
+    "sharpe": -2.302,
+    "trades": 211
+   },
+   "cost_200pct": {
+    "ann": -0.4986,
+    "is_ann": -0.7474,
+    "oos_ann": 0.0,
+    "mdd": -0.9811,
+    "sharpe": -2.311,
+    "trades": 174
+   }
+  },
+  "M03": {
+   "base_ann": -0.0936,
+   "name": "20日跌幅前20%短期反转",
+   "cost_100pct": {
+    "ann": -0.0936,
+    "is_ann": 0.0502,
+    "oos_ann": -0.2172,
+    "mdd": -0.6571,
+    "sharpe": -0.176,
+    "trades": 699
+   },
+   "cost_0pct": {
+    "ann": -0.058,
+    "is_ann": 0.0936,
+    "oos_ann": -0.1883,
+    "mdd": -0.6159,
+    "sharpe": -0.044,
+    "trades": 703
+   },
+   "cost_50pct": {
+    "ann": -0.0733,
+    "is_ann": 0.0754,
+    "oos_ann": -0.2011,
+    "mdd": -0.6373,
+    "sharpe": -0.102,
+    "trades": 701
+   },
+   "cost_200pct": {
+    "ann": -0.1322,
+    "is_ann": 0.0118,
+    "oos_ann": -0.2555,
+    "mdd": -0.7116,
+    "sharpe": -0.322,
+    "trades": 696
+   }
+  },
+  "M04": {
+   "base_ann": -0.5012,
+   "name": "20日负乖离率回归(BIAS<-10%)",
+   "cost_100pct": {
+    "ann": -0.5012,
+    "is_ann": -0.75,
+    "oos_ann": 0.0,
+    "mdd": -0.9817,
+    "sharpe": -2.1,
+    "trades": 81
+   },
+   "cost_0pct": {
+    "ann": -0.5038,
+    "is_ann": -0.7441,
+    "oos_ann": -0.0335,
+    "mdd": -0.9822,
+    "sharpe": -1.849,
+    "trades": 77
+   },
+   "cost_50pct": {
+    "ann": -0.5002,
+    "is_ann": -0.749,
+    "oos_ann": 0.0,
+    "mdd": -0.9815,
+    "sharpe": -2.039,
+    "trades": 88
+   },
+   "cost_200pct": {
+    "ann": -0.5032,
+    "is_ann": -0.752,
+    "oos_ann": 0.0,
+    "mdd": -0.9822,
+    "sharpe": -2.13,
+    "trades": 79
+   }
+  },
+  "D01": {
+   "base_ann": -0.2612,
+   "name": "20日横截面动量前10",
+   "cost_100pct": {
+    "ann": -0.2612,
+    "is_ann": -0.3593,
+    "oos_ann": -0.1442,
+    "mdd": -0.8485,
+    "sharpe": -0.714,
+    "trades": 585
+   },
+   "cost_0pct": {
+    "ann": -0.2303,
+    "is_ann": -0.3342,
+    "oos_ann": -0.1066,
+    "mdd": -0.8299,
+    "sharpe": -0.56,
+    "trades": 602
+   },
+   "cost_50pct": {
+    "ann": -0.2335,
+    "is_ann": -0.3501,
+    "oos_ann": -0.092,
+    "mdd": -0.8312,
+    "sharpe": -0.58,
+    "trades": 594
+   },
+   "cost_200pct": {
+    "ann": -0.3003,
+    "is_ann": -0.3898,
+    "oos_ann": -0.1941,
+    "mdd": -0.8865,
+    "sharpe": -0.926,
+    "trades": 549
+   }
+  },
+  "D02": {
+   "base_ann": -0.2022,
+   "name": "中期动量(120日剔除近20日)",
+   "cost_100pct": {
+    "ann": -0.2022,
+    "is_ann": -0.2463,
+    "oos_ann": -0.1496,
+    "mdd": -0.8366,
+    "sharpe": -0.651,
+    "trades": 474
+   },
+   "cost_0pct": {
+    "ann": -0.1896,
+    "is_ann": -0.2248,
+    "oos_ann": -0.1466,
+    "mdd": -0.8214,
+    "sharpe": -0.585,
+    "trades": 489
+   },
+   "cost_50pct": {
+    "ann": -0.1978,
+    "is_ann": -0.2328,
+    "oos_ann": -0.1558,
+    "mdd": -0.8329,
+    "sharpe": -0.634,
+    "trades": 480
+   },
+   "cost_200pct": {
+    "ann": -0.2082,
+    "is_ann": -0.2744,
+    "oos_ann": -0.1293,
+    "mdd": -0.8476,
+    "sharpe": -0.68,
+    "trades": 465
+   }
+  },
+  "D03": {
+   "base_ann": -0.1507,
+   "name": "风险调整动量(20日收益/波动)",
+   "cost_100pct": {
+    "ann": -0.1507,
+    "is_ann": -0.2189,
+    "oos_ann": -0.0758,
+    "mdd": -0.7048,
+    "sharpe": -0.353,
+    "trades": 650
+   },
+   "cost_0pct": {
+    "ann": -0.1324,
+    "is_ann": -0.1992,
+    "oos_ann": -0.0594,
+    "mdd": -0.6745,
+    "sharpe": -0.282,
+    "trades": 657
+   },
+   "cost_50pct": {
+    "ann": -0.1445,
+    "is_ann": -0.2061,
+    "oos_ann": -0.0776,
+    "mdd": -0.6957,
+    "sharpe": -0.331,
+    "trades": 651
+   },
+   "cost_200pct": {
+    "ann": -0.2262,
+    "is_ann": -0.2783,
+    "oos_ann": -0.1702,
+    "mdd": -0.8143,
+    "sharpe": -0.687,
+    "trades": 616
+   }
+  },
+  "D04": {
+   "base_ann": -0.0417,
+   "name": "大小盘二八轮动(20日动量+空仓)",
+   "cost_100pct": {
+    "ann": -0.0417,
+    "is_ann": -0.0832,
+    "oos_ann": 0.002,
+    "mdd": -0.412,
+    "sharpe": -0.061,
+    "trades": 134
+   },
+   "cost_0pct": {
+    "ann": 0.0159,
+    "is_ann": -0.037,
+    "oos_ann": 0.072,
+    "mdd": -0.3458,
+    "sharpe": 0.183,
+    "trades": 134
+   },
+   "cost_50pct": {
+    "ann": -0.0132,
+    "is_ann": -0.0604,
+    "oos_ann": 0.0367,
+    "mdd": -0.3784,
+    "sharpe": 0.061,
+    "trades": 134
+   },
+   "cost_200pct": {
+    "ann": -0.0715,
+    "is_ann": -0.1061,
+    "oos_ann": -0.0354,
+    "mdd": -0.4622,
+    "sharpe": -0.193,
+    "trades": 125
+   }
+  },
+  "A01": {
+   "base_ann": -0.4782,
+   "name": "配对价差回归(仅多低估腿)",
+   "cost_100pct": {
+    "ann": -0.4782,
+    "is_ann": -0.7265,
+    "oos_ann": 0.0,
+    "mdd": -0.9765,
+    "sharpe": -2.074,
+    "trades": 9
+   },
+   "cost_0pct": {
+    "ann": -0.4842,
+    "is_ann": -0.7327,
+    "oos_ann": 0.0,
+    "mdd": -0.9781,
+    "sharpe": -2.734,
+    "trades": 8
+   },
+   "cost_50pct": {
+    "ann": -0.4767,
+    "is_ann": -0.725,
+    "oos_ann": 0.0,
+    "mdd": -0.9762,
+    "sharpe": -2.737,
+    "trades": 9
+   },
+   "cost_200pct": {
+    "ann": -0.4779,
+    "is_ann": -0.7262,
+    "oos_ann": 0.0,
+    "mdd": -0.9764,
+    "sharpe": -2.719,
+    "trades": 8
+   }
+  },
+  "R01": {
+   "base_ann": -0.4295,
+   "name": "双均线+ATR波动率目标仓位",
+   "cost_100pct": {
+    "ann": -0.4295,
+    "is_ann": -0.583,
+    "oos_ann": -0.2176,
+    "mdd": -0.9604,
+    "sharpe": -2.046,
+    "trades": 2626
+   },
+   "cost_0pct": {
+    "ann": -0.3238,
+    "is_ann": -0.384,
+    "oos_ann": -0.2551,
+    "mdd": -0.8993,
+    "sharpe": -1.011,
+    "trades": 4452
+   },
+   "cost_50pct": {
+    "ann": -0.4013,
+    "is_ann": -0.5036,
+    "oos_ann": -0.2751,
+    "mdd": -0.9485,
+    "sharpe": -1.627,
+    "trades": 3391
+   },
+   "cost_200pct": {
+    "ann": -0.4766,
+    "is_ann": -0.6683,
+    "oos_ann": -0.1714,
+    "mdd": -0.9758,
+    "sharpe": -2.785,
+    "trades": 1828
+   }
+  },
+  "R02": {
+   "base_ann": -0.1688,
+   "name": "大盘过滤+8%移动止盈",
+   "cost_100pct": {
+    "ann": -0.1688,
+    "is_ann": -0.2841,
+    "oos_ann": -0.0255,
+    "mdd": -0.736,
+    "sharpe": -0.687,
+    "trades": 2986
+   },
+   "cost_0pct": {
+    "ann": 0.1519,
+    "is_ann": -0.1012,
+    "oos_ann": 0.4947,
+    "mdd": -0.499,
+    "sharpe": 0.661,
+    "trades": 3334
+   },
+   "cost_50pct": {
+    "ann": 0.0045,
+    "is_ann": -0.2041,
+    "oos_ann": 0.2829,
+    "mdd": -0.594,
+    "sharpe": 0.145,
+    "trades": 3258
+   },
+   "cost_200pct": {
+    "ann": -0.3599,
+    "is_ann": -0.455,
+    "oos_ann": -0.2422,
+    "mdd": -0.9256,
+    "sharpe": -2.349,
+    "trades": 1985
+   }
+  },
+  "R03": {
+   "base_ann": -0.0958,
+   "name": "半凯利动态仓位+20日动量",
+   "cost_100pct": {
+    "ann": -0.0958,
+    "is_ann": -0.1049,
+    "oos_ann": -0.0856,
+    "mdd": -0.4765,
+    "sharpe": -0.701,
+    "trades": 521
+   },
+   "cost_0pct": {
+    "ann": -0.0679,
+    "is_ann": -0.086,
+    "oos_ann": -0.0483,
+    "mdd": -0.3986,
+    "sharpe": -0.453,
+    "trades": 537
+   },
+   "cost_50pct": {
+    "ann": -0.0819,
+    "is_ann": -0.0928,
+    "oos_ann": -0.0698,
+    "mdd": -0.4257,
+    "sharpe": -0.589,
+    "trades": 531
+   },
+   "cost_200pct": {
+    "ann": -0.1038,
+    "is_ann": -0.1238,
+    "oos_ann": -0.0827,
+    "mdd": -0.4812,
+    "sharpe": -0.902,
+    "trades": 502
+   }
+  }
+ },
+ "condition_grid": [
+  {
+   "ann": -0.0099,
+   "is_ann": -0.1058,
+   "oos_ann": 0.0971,
+   "mdd": -0.3497,
+   "sharpe": -0.009,
+   "trades": 44,
+   "sid": "T03",
+   "variant": "MA60",
+   "desc": "510300站上60日均线择时",
+   "dim": "参数(均线窗口)"
+  },
+  {
+   "ann": -0.0437,
+   "is_ann": -0.1168,
+   "oos_ann": 0.036,
+   "mdd": -0.4058,
+   "sharpe": -0.275,
+   "trades": 38,
+   "sid": "T03",
+   "variant": "MA100",
+   "desc": "510300站上100日均线择时",
+   "dim": "参数(均线窗口)"
+  },
+  {
+   "ann": -0.0667,
+   "is_ann": -0.1046,
+   "oos_ann": -0.027,
+   "mdd": -0.4468,
+   "sharpe": -0.436,
+   "trades": 38,
+   "sid": "T03",
+   "variant": "MA150",
+   "desc": "510300站上150日均线择时",
+   "dim": "参数(均线窗口)"
+  },
+  {
+   "ann": 0.0041,
+   "is_ann": -0.0614,
+   "oos_ann": 0.0747,
+   "mdd": -0.2956,
+   "sharpe": 0.1,
+   "trades": 20,
+   "sid": "T03",
+   "variant": "MA200",
+   "desc": "510300站上200日均线择时",
+   "dim": "参数(均线窗口)"
+  },
+  {
+   "ann": -0.0114,
+   "is_ann": -0.0767,
+   "oos_ann": 0.059,
+   "mdd": -0.3231,
+   "sharpe": -0.012,
+   "trades": 25,
+   "sid": "T03",
+   "variant": "MA250",
+   "desc": "510300站上250日均线择时",
+   "dim": "参数(均线窗口)"
+  },
+  {
+   "ann": -0.0081,
+   "is_ann": -0.0911,
+   "oos_ann": 0.0832,
+   "mdd": -0.333,
+   "sharpe": 0.013,
+   "trades": 17,
+   "sid": "T03",
+   "variant": "MA300",
+   "desc": "510300站上300日均线择时",
+   "dim": "参数(均线窗口)"
+  },
+  {
+   "ann": 0.0792,
+   "is_ann": -0.0034,
+   "oos_ann": 0.1692,
+   "mdd": -0.3413,
+   "sharpe": 0.43,
+   "trades": 9,
+   "sid": "T03",
+   "variant": "ETF_159915",
+   "desc": "159915站上MA250择时",
+   "dim": "标的筛选(ETF)"
+  },
+  {
+   "ann": 0.0203,
+   "is_ann": -0.0229,
+   "oos_ann": 0.0656,
+   "mdd": -0.2874,
+   "sharpe": 0.206,
+   "trades": 19,
+   "sid": "T03",
+   "variant": "ETF_510500",
+   "desc": "510500站上MA250择时",
+   "dim": "标的筛选(ETF)"
+  },
+  {
+   "ann": -0.0531,
+   "is_ann": -0.1813,
+   "oos_ann": 0.0963,
+   "mdd": -0.4689,
+   "sharpe": -0.202,
+   "trades": 28,
+   "sid": "T03",
+   "variant": "ETF_512880",
+   "desc": "512880站上MA250择时",
+   "dim": "标的筛选(ETF)"
+  },
+  {
+   "ann": -0.1311,
+   "is_ann": -0.1728,
+   "oos_ann": -0.0803,
+   "mdd": -0.6421,
+   "sharpe": -0.531,
+   "trades": 265,
+   "sid": "D04",
+   "variant": "W5",
+   "desc": "大小盘5日动量+空仓",
+   "dim": "参数(动量窗口)"
+  },
+  {
+   "ann": -0.0244,
+   "is_ann": -0.0742,
+   "oos_ann": 0.0335,
+   "mdd": -0.3604,
+   "sharpe": 0.003,
+   "trades": 178,
+   "sid": "D04",
+   "variant": "W10",
+   "desc": "大小盘10日动量+空仓",
+   "dim": "参数(动量窗口)"
+  },
+  {
+   "ann": -0.0417,
+   "is_ann": -0.0832,
+   "oos_ann": 0.002,
+   "mdd": -0.412,
+   "sharpe": -0.061,
+   "trades": 134,
+   "sid": "D04",
+   "variant": "W20",
+   "desc": "大小盘20日动量+空仓",
+   "dim": "参数(动量窗口)"
+  },
+  {
+   "ann": 0.0074,
+   "is_ann": -0.1081,
+   "oos_ann": 0.1385,
+   "mdd": -0.3854,
+   "sharpe": 0.144,
+   "trades": 77,
+   "sid": "D04",
+   "variant": "W40",
+   "desc": "大小盘40日动量+空仓",
+   "dim": "参数(动量窗口)"
+  },
+  {
+   "ann": -0.0252,
+   "is_ann": -0.1366,
+   "oos_ann": 0.1012,
+   "mdd": -0.4694,
+   "sharpe": 0.003,
+   "trades": 75,
+   "sid": "D04",
+   "variant": "W60",
+   "desc": "大小盘60日动量+空仓",
+   "dim": "参数(动量窗口)"
+  },
+  {
+   "ann": -0.0101,
+   "is_ann": -0.0918,
+   "oos_ann": 0.0795,
+   "mdd": -0.4209,
+   "sharpe": 0.072,
+   "trades": 43,
+   "sid": "D04",
+   "variant": "W120",
+   "desc": "大小盘120日动量+空仓",
+   "dim": "参数(动量窗口)"
+  },
+  {
+   "ann": -0.0628,
+   "is_ann": -0.1538,
+   "oos_ann": 0.045,
+   "mdd": -0.551,
+   "sharpe": -0.094,
+   "trades": 152,
+   "sid": "D04",
+   "variant": "NO_CASH",
+   "desc": "20日动量大小盘轮动(不空仓)",
+   "dim": "参数(空仓开关)"
+  },
+  {
+   "ann": -0.2874,
+   "is_ann": -0.3192,
+   "oos_ann": -0.2534,
+   "mdd": -0.8576,
+   "sharpe": -1.195,
+   "trades": 1249,
+   "sid": "M03",
+   "variant": "W5_R10",
+   "desc": "5日跌幅反转/10日调仓",
+   "dim": "参数(窗口+调仓)"
+  },
+  {
+   "ann": -0.2099,
+   "is_ann": -0.1164,
+   "oos_ann": -0.2935,
+   "mdd": -0.7471,
+   "sharpe": -0.664,
+   "trades": 690,
+   "sid": "M03",
+   "variant": "W5_R20",
+   "desc": "5日跌幅反转/20日调仓",
+   "dim": "参数(窗口+调仓)"
+  },
+  {
+   "ann": -0.1335,
+   "is_ann": -0.0767,
+   "oos_ann": -0.1884,
+   "mdd": -0.6095,
+   "sharpe": -0.347,
+   "trades": 1381,
+   "sid": "M03",
+   "variant": "W10_R10",
+   "desc": "10日跌幅反转/10日调仓",
+   "dim": "参数(窗口+调仓)"
+  },
+  {
+   "ann": -0.0169,
+   "is_ann": 0.1677,
+   "oos_ann": -0.1749,
+   "mdd": -0.4633,
+   "sharpe": 0.098,
+   "trades": 705,
+   "sid": "M03",
+   "variant": "W10_R20",
+   "desc": "10日跌幅反转/20日调仓",
+   "dim": "参数(窗口+调仓)"
+  },
+  {
+   "ann": -0.0926,
+   "is_ann": -0.0281,
+   "oos_ann": -0.1521,
+   "mdd": -0.5654,
+   "sharpe": -0.166,
+   "trades": 1227,
+   "sid": "M03",
+   "variant": "W20_R10",
+   "desc": "20日跌幅反转/10日调仓",
+   "dim": "参数(窗口+调仓)"
+  },
+  {
+   "ann": -0.0936,
+   "is_ann": 0.0502,
+   "oos_ann": -0.2172,
+   "mdd": -0.6571,
+   "sharpe": -0.176,
+   "trades": 699,
+   "sid": "M03",
+   "variant": "W20_R20",
+   "desc": "20日跌幅反转/20日调仓",
+   "dim": "参数(窗口+调仓)"
+  },
+  {
+   "ann": 0.1707,
+   "is_ann": 0.201,
+   "oos_ann": 0.1454,
+   "mdd": -0.4112,
+   "sharpe": 0.654,
+   "trades": 1057,
+   "sid": "M03",
+   "variant": "W40_R10",
+   "desc": "40日跌幅反转/10日调仓",
+   "dim": "参数(窗口+调仓)"
+  },
+  {
+   "ann": 0.0617,
+   "is_ann": 0.2412,
+   "oos_ann": -0.0892,
+   "mdd": -0.4887,
+   "sharpe": 0.347,
+   "trades": 625,
+   "sid": "M03",
+   "variant": "W40_R20",
+   "desc": "40日跌幅反转/20日调仓",
+   "dim": "参数(窗口+调仓)"
+  },
+  {
+   "ann": 0.0238,
+   "is_ann": 0.0739,
+   "oos_ann": -0.0188,
+   "mdd": -0.42,
+   "sharpe": 0.23,
+   "trades": 958,
+   "sid": "M03",
+   "variant": "W60_R10",
+   "desc": "60日跌幅反转/10日调仓",
+   "dim": "参数(窗口+调仓)"
+  },
+  {
+   "ann": -0.0205,
+   "is_ann": 0.1429,
+   "oos_ann": -0.1566,
+   "mdd": -0.4503,
+   "sharpe": 0.084,
+   "trades": 571,
+   "sid": "M03",
+   "variant": "W60_R20",
+   "desc": "60日跌幅反转/20日调仓",
+   "dim": "参数(窗口+调仓)"
+  },
+  {
+   "ann": -0.094,
+   "is_ann": 0.043,
+   "oos_ann": -0.2124,
+   "mdd": -0.6501,
+   "sharpe": -0.178,
+   "trades": 699,
+   "sid": "M03",
+   "variant": "MIN_AMT_3e7",
+   "desc": "20日反转+成交额≥3千万",
+   "dim": "标的筛选(流动性)"
+  },
+  {
+   "ann": -0.1664,
+   "is_ann": -0.0541,
+   "oos_ann": -0.2626,
+   "mdd": -0.7339,
+   "sharpe": -0.477,
+   "trades": 681,
+   "sid": "M03",
+   "variant": "MIN_AMT_10e7",
+   "desc": "20日反转+成交额≥10千万",
+   "dim": "标的筛选(流动性)"
+  },
+  {
+   "ann": -0.1227,
+   "is_ann": -0.0621,
+   "oos_ann": -0.1737,
+   "mdd": -0.6132,
+   "sharpe": -0.322,
+   "trades": 664,
+   "sid": "M03",
+   "variant": "MIN_AMT_30e7",
+   "desc": "20日反转+成交额≥30千万",
+   "dim": "标的筛选(流动性)"
+  },
+  {
+   "ann": -0.0113,
+   "is_ann": -0.023,
+   "oos_ann": 0.0006,
+   "mdd": -0.1569,
+   "sharpe": -0.091,
+   "trades": 6,
+   "sid": "Q03",
+   "variant": "HOLD_3D",
+   "desc": "国庆窗口持有3个交易日",
+   "dim": "参数(持有天数)"
+  },
+  {
+   "ann": -0.0228,
+   "is_ann": -0.0266,
+   "oos_ann": -0.0189,
+   "mdd": -0.2306,
+   "sharpe": -0.185,
+   "trades": 6,
+   "sid": "Q03",
+   "variant": "HOLD_5D",
+   "desc": "国庆窗口持有5个交易日",
+   "dim": "参数(持有天数)"
+  },
+  {
+   "ann": -0.0176,
+   "is_ann": -0.0118,
+   "oos_ann": -0.0234,
+   "mdd": -0.2303,
+   "sharpe": -0.117,
+   "trades": 6,
+   "sid": "Q03",
+   "variant": "HOLD_7D",
+   "desc": "国庆窗口持有7个交易日",
+   "dim": "参数(持有天数)"
+  },
+  {
+   "ann": -0.0116,
+   "is_ann": -0.0242,
+   "oos_ann": 0.0013,
+   "mdd": -0.2119,
+   "sharpe": -0.05,
+   "trades": 6,
+   "sid": "Q03",
+   "variant": "HOLD_10D",
+   "desc": "国庆窗口持有10个交易日",
+   "dim": "参数(持有天数)"
+  },
+  {
+   "ann": -0.0299,
+   "is_ann": -0.0466,
+   "oos_ann": -0.0128,
+   "mdd": -0.2323,
+   "sharpe": -0.192,
+   "trades": 6,
+   "sid": "Q03",
+   "variant": "HOLD_15D",
+   "desc": "国庆窗口持有15个交易日",
+   "dim": "参数(持有天数)"
+  },
+  {
+   "ann": -0.0154,
+   "is_ann": -0.0089,
+   "oos_ann": -0.0218,
+   "mdd": -0.2358,
+   "sharpe": -0.099,
+   "trades": 6,
+   "sid": "Q03",
+   "variant": "BASKET_10",
+   "desc": "国庆窗口+Top10流动性篮子",
+   "dim": "标的筛选(篮子规模)"
+  },
+  {
+   "ann": -0.0228,
+   "is_ann": -0.0266,
+   "oos_ann": -0.0189,
+   "mdd": -0.2306,
+   "sharpe": -0.185,
+   "trades": 6,
+   "sid": "Q03",
+   "variant": "BASKET_20",
+   "desc": "国庆窗口+Top20流动性篮子",
+   "dim": "标的筛选(篮子规模)"
+  },
+  {
+   "ann": -0.0146,
+   "is_ann": -0.0273,
+   "oos_ann": -0.0017,
+   "mdd": -0.215,
+   "sharpe": -0.101,
+   "trades": 6,
+   "sid": "Q03",
+   "variant": "BASKET_40",
+   "desc": "国庆窗口+Top40流动性篮子",
+   "dim": "标的筛选(篮子规模)"
+  },
+  {
+   "ann": -0.0579,
+   "is_ann": -0.1521,
+   "oos_ann": 0.0485,
+   "mdd": -0.4986,
+   "sharpe": -0.144,
+   "trades": 289,
+   "sid": "Q05",
+   "variant": "MODE_ending8",
+   "desc": "代码尾号规则 ending8",
+   "dim": "参数(尾号)"
+  },
+  {
+   "ann": -0.1905,
+   "is_ann": -0.2544,
+   "oos_ann": -0.1214,
+   "mdd": -0.7319,
+   "sharpe": -0.896,
+   "trades": 282,
+   "sid": "Q06",
+   "variant": "MODE_ending6",
+   "desc": "代码尾号规则 ending6",
+   "dim": "参数(尾号)"
+  },
+  {
+   "ann": -0.1024,
+   "is_ann": -0.1133,
+   "oos_ann": -0.0957,
+   "mdd": -0.5821,
+   "sharpe": -0.382,
+   "trades": 231,
+   "sid": "Q06",
+   "variant": "MODE_ending9",
+   "desc": "代码尾号规则 ending9",
+   "dim": "参数(尾号)"
+  },
+  {
+   "ann": -0.1637,
+   "is_ann": -0.1918,
+   "oos_ann": -0.1292,
+   "mdd": -0.7144,
+   "sharpe": -0.526,
+   "trades": 309,
+   "sid": "Q06",
+   "variant": "MODE_ending0",
+   "desc": "代码尾号规则 ending0",
+   "dim": "参数(尾号)"
+  },
+  {
+   "ann": -0.161,
+   "is_ann": -0.1968,
+   "oos_ann": -0.1197,
+   "mdd": -0.658,
+   "sharpe": -0.606,
+   "trades": 358,
+   "sid": "Q06",
+   "variant": "MODE_not4",
+   "desc": "代码尾号规则 not4",
+   "dim": "参数(尾号)"
+  },
+  {
+   "ann": -0.0428,
+   "is_ann": -0.1437,
+   "oos_ann": 0.0719,
+   "mdd": -0.4768,
+   "sharpe": -0.071,
+   "trades": 522,
+   "sid": "Q05",
+   "variant": "REBAL_10D",
+   "desc": "尾号8+10日调仓",
+   "dim": "参数(调仓周期)"
+  },
+  {
+   "ann": -0.071,
+   "is_ann": -0.1345,
+   "oos_ann": -0.0013,
+   "mdd": -0.5583,
+   "sharpe": -0.18,
+   "trades": 111,
+   "sid": "Q05",
+   "variant": "REBAL_60D",
+   "desc": "尾号8+60日调仓",
+   "dim": "参数(调仓周期)"
+  },
+  {
+   "ann": -0.179,
+   "is_ann": -0.2923,
+   "oos_ann": -0.038,
+   "mdd": -0.7381,
+   "sharpe": -0.742,
+   "trades": 3144,
+   "sid": "R02",
+   "variant": "TRAIL_5",
+   "desc": "大盘MA20过滤+移动止盈0.05",
+   "dim": "参数(止盈)"
+  },
+  {
+   "ann": -0.1688,
+   "is_ann": -0.2841,
+   "oos_ann": -0.0255,
+   "mdd": -0.736,
+   "sharpe": -0.687,
+   "trades": 2986,
+   "sid": "R02",
+   "variant": "TRAIL_8",
+   "desc": "大盘MA20过滤+移动止盈0.08",
+   "dim": "参数(止盈)"
+  },
+  {
+   "ann": -0.1593,
+   "is_ann": -0.2807,
+   "oos_ann": -0.008,
+   "mdd": -0.7212,
+   "sharpe": -0.621,
+   "trades": 2860,
+   "sid": "R02",
+   "variant": "TRAIL_12",
+   "desc": "大盘MA20过滤+移动止盈0.12",
+   "dim": "参数(止盈)"
+  },
+  {
+   "ann": -0.1683,
+   "is_ann": -0.2757,
+   "oos_ann": -0.0361,
+   "mdd": -0.7381,
+   "sharpe": -0.68,
+   "trades": 2798,
+   "sid": "R02",
+   "variant": "TRAIL_20",
+   "desc": "大盘MA20过滤+移动止盈0.2",
+   "dim": "参数(止盈)"
+  },
+  {
+   "ann": 0.0146,
+   "is_ann": -0.1892,
+   "oos_ann": 0.2835,
+   "mdd": -0.5729,
+   "sharpe": 0.183,
+   "trades": 1556,
+   "sid": "R02",
+   "variant": "TRAIL_OFF",
+   "desc": "大盘MA20过滤+移动止盈None",
+   "dim": "参数(止盈)"
+  },
+  {
+   "ann": -0.1688,
+   "is_ann": -0.2841,
+   "oos_ann": -0.0255,
+   "mdd": -0.736,
+   "sharpe": -0.687,
+   "trades": 2986,
+   "sid": "R02",
+   "variant": "GATE_MA20",
+   "desc": "移动止盈8%+大盘MA20过滤",
+   "dim": "市场状态"
+  },
+  {
+   "ann": -0.3033,
+   "is_ann": -0.2943,
+   "oos_ann": -0.3123,
+   "mdd": -0.8801,
+   "sharpe": -1.569,
+   "trades": 2493,
+   "sid": "R02",
+   "variant": "GATE_MA60",
+   "desc": "移动止盈8%+大盘MA60过滤",
+   "dim": "市场状态"
+  },
+  {
+   "ann": -0.1933,
+   "is_ann": 0.0276,
+   "oos_ann": -0.3678,
+   "mdd": -0.8291,
+   "sharpe": -0.626,
+   "trades": 2992,
+   "sid": "R02",
+   "variant": "GATE_MA250",
+   "desc": "移动止盈8%+大盘MA250过滤",
+   "dim": "市场状态"
+  },
+  {
+   "ann": -0.4521,
+   "is_ann": -0.6075,
+   "oos_ann": -0.2333,
+   "mdd": -0.9711,
+   "sharpe": -2.249,
+   "trades": 2787,
+   "sid": "R02",
+   "variant": "GATE_OFF",
+   "desc": "移动止盈8%+大盘OFF过滤",
+   "dim": "市场状态"
+  },
+  {
+   "ann": -0.316,
+   "is_ann": -0.2631,
+   "oos_ann": -0.3648,
+   "mdd": -0.9039,
+   "sharpe": -1.588,
+   "trades": 2786,
+   "sid": "B04",
+   "variant": "HOLD_5D",
+   "desc": "2560基础突破持有5日",
+   "dim": "参数(持有天数)"
+  },
+  {
+   "ann": -0.1721,
+   "is_ann": -0.1634,
+   "oos_ann": -0.1783,
+   "mdd": -0.767,
+   "sharpe": -0.736,
+   "trades": 1419,
+   "sid": "B04",
+   "variant": "HOLD_10D",
+   "desc": "2560基础突破持有10日",
+   "dim": "参数(持有天数)"
+  },
+  {
+   "ann": -0.0908,
+   "is_ann": -0.0362,
+   "oos_ann": -0.1476,
+   "mdd": -0.5586,
+   "sharpe": -0.334,
+   "trades": 712,
+   "sid": "B04",
+   "variant": "HOLD_20D",
+   "desc": "2560基础突破持有20日",
+   "dim": "参数(持有天数)"
+  },
+  {
+   "ann": -0.1948,
+   "is_ann": -0.2029,
+   "oos_ann": -0.1867,
+   "mdd": -0.7638,
+   "sharpe": -0.867,
+   "trades": 1419,
+   "sid": "B04",
+   "variant": "MIN_AMT_5e7",
+   "desc": "2560基础突破+成交额≥5千万",
+   "dim": "标的筛选(流动性)"
+  },
+  {
+   "ann": -0.1273,
+   "is_ann": -0.0993,
+   "oos_ann": -0.1552,
+   "mdd": -0.6938,
+   "sharpe": -0.485,
+   "trades": 1415,
+   "sid": "B04",
+   "variant": "MIN_AMT_10e7",
+   "desc": "2560基础突破+成交额≥10千万",
+   "dim": "标的筛选(流动性)"
+  },
+  {
+   "ann": -0.3002,
+   "is_ann": -0.3092,
+   "oos_ann": -0.2914,
+   "mdd": -0.8853,
+   "sharpe": -1.501,
+   "trades": 1348,
+   "sid": "B04",
+   "variant": "MIN_AMT_30e7",
+   "desc": "2560基础突破+成交额≥30千万",
+   "dim": "标的筛选(流动性)"
+  },
+  {
+   "ann": 0.0029,
+   "is_ann": -0.0184,
+   "oos_ann": 0.019,
+   "mdd": -0.364,
+   "sharpe": 0.094,
+   "trades": 317,
+   "sid": "Q06",
+   "variant": "GATE_MA250",
+   "desc": "回避尾号4+沪深300>MA250才开新仓",
+   "dim": "市场状态"
+  },
+  {
+   "ann": -0.2789,
+   "is_ann": -0.1639,
+   "oos_ann": -0.3823,
+   "mdd": -0.9218,
+   "sharpe": -0.909,
+   "trades": 11022,
+   "sid": "Q07",
+   "variant": "ZERO_COST_GATE250",
+   "desc": "高开>2%隔夜T+1+零成本+MA250闸门",
+   "dim": "成本+市场状态"
+  },
+  {
+   "ann": -0.3026,
+   "is_ann": -0.3842,
+   "oos_ann": -0.2066,
+   "mdd": -0.8783,
+   "sharpe": -2.218,
+   "trades": 9013,
+   "sid": "Q08",
+   "variant": "ZERO_COST_GATE250",
+   "desc": "一夜持股法·日线版+零成本+MA250闸门",
+   "dim": "成本+市场状态"
+  },
+  {
+   "ann": -0.4137,
+   "is_ann": -0.5865,
+   "oos_ann": -0.1666,
+   "mdd": -0.9606,
+   "sharpe": -2.214,
+   "trades": 5726,
+   "sid": "Q09",
+   "variant": "ZERO_COST_GATE250",
+   "desc": "首板次日追+零成本+MA250闸门",
+   "dim": "成本+市场状态"
+  },
+  {
+   "ann": -0.3939,
+   "is_ann": -0.4575,
+   "oos_ann": -0.3195,
+   "mdd": -0.9455,
+   "sharpe": -1.493,
+   "trades": 3673,
+   "sid": "B01",
+   "variant": "ZERO_COST_GATE250",
+   "desc": "唐奇安20日通道突破(海龟系统1)+零成本+MA250闸门",
+   "dim": "成本+市场状态"
+  },
+  {
+   "ann": -0.3894,
+   "is_ann": -0.4563,
+   "oos_ann": -0.3112,
+   "mdd": -0.9435,
+   "sharpe": -1.453,
+   "trades": 3691,
+   "sid": "B02",
+   "variant": "ZERO_COST_GATE250",
+   "desc": "唐奇安55日通道突破(海龟系统2)+零成本+MA250闸门",
+   "dim": "成本+市场状态"
+  },
+  {
+   "ann": -0.3238,
+   "is_ann": -0.384,
+   "oos_ann": -0.2551,
+   "mdd": -0.8993,
+   "sharpe": -1.011,
+   "trades": 4452,
+   "sid": "R01",
+   "variant": "ZERO_COST_GATE250",
+   "desc": "双均线+ATR波动率目标仓位+零成本+MA250闸门",
+   "dim": "成本+市场状态"
+  },
+  {
+   "ann": -0.0598,
+   "is_ann": -0.0842,
+   "oos_ann": -0.0345,
+   "mdd": -0.3959,
+   "sharpe": -0.148,
+   "trades": 156,
+   "sid": "Q01",
+   "variant": "GATE_MA250",
+   "desc": "黑周四空仓+沪深300>MA250才持仓",
+   "dim": "市场状态"
+  },
+  {
+   "ann": -0.071,
+   "is_ann": 0.086,
+   "oos_ann": -0.2062,
+   "mdd": -0.5928,
+   "sharpe": -0.126,
+   "trades": 521,
+   "sid": "T02",
+   "variant": "GATE_MA250",
+   "desc": "均线多头排列+沪深300>MA250才持仓",
+   "dim": "市场状态"
+  },
+  {
+   "ann": -0.0261,
+   "is_ann": 0.0475,
+   "oos_ann": -0.0951,
+   "mdd": -0.47,
+   "sharpe": 0.042,
+   "trades": 523,
+   "sid": "D01",
+   "variant": "GATE_MA250",
+   "desc": "20日横截面动量前10+沪深300>MA250才持仓",
+   "dim": "市场状态"
+  },
+  {
+   "ann": -0.025,
+   "is_ann": 0.0433,
+   "oos_ann": -0.0892,
+   "mdd": -0.3879,
+   "sharpe": -0.013,
+   "trades": 460,
+   "sid": "D02",
+   "variant": "GATE_MA250",
+   "desc": "中期动量(120日剔除近20日)+沪深300>MA250才持仓",
+   "dim": "市场状态"
+  },
+  {
+   "ann": 0.0206,
+   "is_ann": 0.0665,
+   "oos_ann": -0.0237,
+   "mdd": -0.3856,
+   "sharpe": 0.206,
+   "trades": 525,
+   "sid": "D03",
+   "variant": "GATE_MA250",
+   "desc": "风险调整动量(20日收益/波动)+沪深300>MA250才持仓",
+   "dim": "市场状态"
+  },
+  {
+   "ann": 0.044,
+   "is_ann": 0.0782,
+   "oos_ann": 0.0106,
+   "mdd": -0.3435,
+   "sharpe": 0.315,
+   "trades": 541,
+   "sid": "M03",
+   "variant": "GATE_MA250",
+   "desc": "20日跌幅前20%反转+沪深300>MA250才持仓",
+   "dim": "市场状态"
+  },
+  {
+   "ann": -0.0419,
+   "is_ann": -0.0705,
+   "oos_ann": -0.0122,
+   "mdd": -0.3517,
+   "sharpe": -0.217,
+   "trades": 744,
+   "sid": "B04",
+   "variant": "GATE_MA250",
+   "desc": "2560基础突破+沪深300>MA250才开新仓",
+   "dim": "市场状态"
+  }
+ ]
+}
