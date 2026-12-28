@@ -1,0 +1,15 @@
+{
+  "kind": "stock",
+  "shard": "1/2",
+  "time": "2026-12-22 22:51:47",
+  "total": 1596,
+  "stats": {
+    "ok": 1067,
+    "skip": 529,
+    "empty": 0,
+    "fail": 0
+  },
+  "fail_codes": [],
+  "elapsed": 373.1,
+  "datalen": 1500
+}
