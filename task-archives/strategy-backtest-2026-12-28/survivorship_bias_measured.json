@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-12-28 00:51:13",
+  "sample": 177,
+  "delist_years": {
+    "2021": 19,
+    "2022": 35,
+    "2023": 34,
+    "2024": 46,
+    "2025": 24,
+    "2026": 19
+  },
+  "ret_stats": {
+    "pre60d": {
+      "n": 177,
+      "mean": -0.688,
+      "median": -0.7714,
+      "p25": -0.8571,
+      "p75": -0.6014
+    },
+    "pre120d": {
+      "n": 177,
+      "mean": -0.7145,
+      "median": -0.8098,
+      "p25": -0.8762,
+      "p75": -0.6906
+    },
+    "pre250d": {
+      "n": 177,
+      "mean": -0.7344,
+      "median": -0.8262,
+      "p25": -0.8931,
+      "p75": -0.7164
+    }
+  },
+  "annual_delist_rate_assumption": 0.02,
+  "measured_loss_proxy": 0.688,
+  "measured_annual_drag": 0.0138,
+  "strategy_adjustment": {
+    "S04": {
+      "base_ann_measured": 0.5446,
+      "measured_annual_drag": 0.0138,
+      "measured_ann": 0.5308,
+      "still_positive": true
+    },
+    "S05": {
+      "base_ann_measured": 0.498,
+      "measured_annual_drag": 0.0138,
+      "measured_ann": 0.4842,
+      "still_positive": true
+    }
+  },
+  "note": [
+    "退市股历史总市值在 stock_value_em 不可得，无法直接把退市股放回按市值排序的选股池做完整重跑",
+    "本表用已补齐的 2021+ 主板退市股真实前复权行情测算退市前跌幅，替换原假设跌幅",
+    "年化拖累 = 年均退市率 × 退市前 60 日平均跌幅；仅作量级校验，非精确组合净值重算"
+  ]
+}
