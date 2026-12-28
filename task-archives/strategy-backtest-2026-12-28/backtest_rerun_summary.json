@@ -1,0 +1,102 @@
+{
+  "started": "2026-12-26T23:46:03",
+  "updated": "2026-12-27T00:09:33",
+  "results": [
+    {
+      "label": "ETF替代回测",
+      "script": "etf_replacement_backtest.py",
+      "status": "ok",
+      "returncode": 0,
+      "elapsed": 1.5,
+      "log": "backtest_rerun_logs\\01_etf_replacement_backtest.log"
+    },
+    {
+      "label": "ETF完整回测",
+      "script": "complete_etf_backtest.py",
+      "status": "ok",
+      "returncode": 0,
+      "elapsed": 12.9,
+      "log": "backtest_rerun_logs\\02_complete_etf_backtest.log"
+    },
+    {
+      "label": "散户策略批量回测",
+      "script": "retail_bt/run_backtests.py",
+      "status": "ok",
+      "returncode": 0,
+      "elapsed": 29.8,
+      "log": "backtest_rerun_logs\\03_run_backtests.log"
+    },
+    {
+      "label": "先筛选后回测",
+      "script": "retail_bt/screen_and_backtest.py",
+      "status": "ok",
+      "returncode": 0,
+      "elapsed": 168.0,
+      "log": "backtest_rerun_logs\\04_screen_and_backtest.log"
+    },
+    {
+      "label": "大盘阶段分类回测",
+      "script": "regime_backtest.py",
+      "status": "ok",
+      "returncode": 0,
+      "elapsed": 183.7,
+      "log": "backtest_rerun_logs\\05_regime_backtest.log"
+    },
+    {
+      "label": "多指数阶段回测",
+      "script": "regime_multi_index_backtest.py",
+      "status": "ok",
+      "returncode": 0,
+      "elapsed": 162.4,
+      "log": "backtest_rerun_logs\\06_regime_multi_index_backtest.log"
+    },
+    {
+      "label": "游资战法风格回测",
+      "script": "hotmoney_style_backtest.py",
+      "status": "ok",
+      "returncode": 0,
+      "elapsed": 138.4,
+      "log": "backtest_rerun_logs\\07_hotmoney_style_backtest.log"
+    },
+    {
+      "label": "游资×经典组合回测",
+      "script": "hotmoney_x_classic_backtest.py",
+      "status": "ok",
+      "returncode": 0,
+      "elapsed": 239.9,
+      "log": "backtest_rerun_logs\\08_hotmoney_x_classic_backtest.log"
+    },
+    {
+      "label": "游资×经典第二阶段",
+      "script": "hotmoney_x_classic_stage2.py",
+      "status": "ok",
+      "returncode": 0,
+      "elapsed": 160.0,
+      "log": "backtest_rerun_logs\\09_hotmoney_x_classic_stage2.log"
+    },
+    {
+      "label": "游资×经典最终组合",
+      "script": "hotmoney_x_classic_final.py",
+      "status": "ok",
+      "returncode": 0,
+      "elapsed": 176.1,
+      "log": "backtest_rerun_logs\\10_hotmoney_x_classic_final.log"
+    },
+    {
+      "label": "波段操作页回测",
+      "script": "swing_page_backtest.py",
+      "status": "ok",
+      "returncode": 0,
+      "elapsed": 124.2,
+      "log": "backtest_rerun_logs\\11_swing_page_backtest.log"
+    },
+    {
+      "label": "五维择时完整分析",
+      "script": "output/wudim_data/run_analysis.py",
+      "status": "ok",
+      "returncode": 0,
+      "elapsed": 13.3,
+      "log": "backtest_rerun_logs\\12_run_analysis.log"
+    }
+  ]
+}
