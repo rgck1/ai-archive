@@ -1,0 +1,4023 @@
+{
+ "generated_at": "2026-12-28 09:45:11",
+ "experiment_generated_at": "2026-12-28 09:45:08",
+ "regime_definition": "由510300ETF净值派生：收盘>MA200且60日涨幅>+3%为bull；收盘<MA200且60日涨幅<-3%为bear；其余sideways",
+ "regime_days": {
+  "sideways": 729,
+  "bear": 431,
+  "bull": 289
+ },
+ "methodology": "第1层：1449日真实净值曲线分年度/样本内外/滚动120与250日/市场状态分段；第2层：同一引擎受控实验（成本倍率0/0.5/1/2、参数网格、大盘MA250闸门、标的筛选）。ex-ante条件可提前执行，ex-post区间仅作事后描述。",
+ "verdict_counts": {
+  "A": 7,
+  "B": 11,
+  "C": 14
+ },
+ "items": [
+  {
+   "id": "Q01",
+   "name": "黑周四空仓",
+   "cat": "日历异象",
+   "src": "quirky",
+   "verdict": "B",
+   "verdict_reason": "仅存在低成本前提、短周期窗口或少数年份的正收益，样本不足或依赖事后择时",
+   "base": {
+    "ann": -0.2662,
+    "total": -0.8313,
+    "mdd": -0.843,
+    "sharpe": -0.844,
+    "trades": 295,
+    "cost_drag_approx": 0.0738
+   },
+   "samples": {
+    "pos_years": [
+     "2025"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 275,
+    "roll120_n": 1329,
+    "roll250_pos": 187,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2025-12-19",
+     "end": "2026-06-24",
+     "ann": 1.1366,
+     "bench_ann": 0.1938
+    },
+    "best_roll250": {
+     "start": "2025-06-13",
+     "end": "2026-06-25",
+     "ann": 0.4396,
+     "bench_ann": 0.3424
+    },
+    "up_swings": [
+     {
+      "start": "2022-04-26",
+      "end": "2022-07-04",
+      "days": 46,
+      "ann": 1.4677,
+      "total": 0.175
+     },
+     {
+      "start": "2023-08-18",
+      "end": "2023-11-14",
+      "days": 57,
+      "ann": 0.6666,
+      "total": 0.1202
+     },
+     {
+      "start": "2025-04-08",
+      "end": "2026-05-25",
+      "days": 273,
+      "ann": 0.5452,
+      "total": 0.5995
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "2025年 +11.93%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.4098,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.5854,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.4176,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.2662,
+    "name": "黑周四空仓",
+    "cost_100pct": {
+     "ann": -0.2662,
+     "is_ann": -0.3071,
+     "oos_ann": -0.219,
+     "mdd": -0.843,
+     "sharpe": -0.844,
+     "trades": 295
+    },
+    "cost_0pct": {
+     "ann": -0.2662,
+     "is_ann": -0.3071,
+     "oos_ann": -0.219,
+     "mdd": -0.843,
+     "sharpe": -0.844,
+     "trades": 295
+    },
+    "cost_50pct": {
+     "ann": -0.2662,
+     "is_ann": -0.3071,
+     "oos_ann": -0.219,
+     "mdd": -0.843,
+     "sharpe": -0.844,
+     "trades": 295
+    },
+    "cost_200pct": {
+     "ann": -0.2662,
+     "is_ann": -0.3071,
+     "oos_ann": -0.219,
+     "mdd": -0.843,
+     "sharpe": -0.844,
+     "trades": 295
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -26.62%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅187/1199为正，正收益窗口占比低"
+   ],
+   "rule": "每周四空仓，周一/二/三/五持有等权流动性篮子；T日收盘决定次日是否持仓，T+1开盘调仓"
+  },
+  {
+   "id": "Q02",
+   "name": "只持周二",
+   "cat": "日历异象",
+   "src": "quirky",
+   "verdict": "B",
+   "verdict_reason": "仅存在低成本前提、短周期窗口或少数年份的正收益，样本不足或依赖事后择时",
+   "base": {
+    "ann": -0.1962,
+    "total": -0.7152,
+    "mdd": -0.7397,
+    "sharpe": -1.361,
+    "trades": 292,
+    "cost_drag_approx": 0.073
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 137,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2026-03-03",
+     "end": "2026-08-25",
+     "ann": 0.3632,
+     "bench_ann": -0.0276
+    },
+    "best_roll250": {
+     "start": "2021-12-08",
+     "end": "2022-12-19",
+     "ann": -0.0242,
+     "bench_ann": -0.2249
+    },
+    "up_swings": [
+     {
+      "start": "2025-01-02",
+      "end": "2025-03-11",
+      "days": 43,
+      "ann": 0.906,
+      "total": 0.1135
+     },
+     {
+      "start": "2026-03-18",
+      "end": "2026-08-04",
+      "days": 95,
+      "ann": 0.6701,
+      "total": 0.2108
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.5107,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.4571,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.3261,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.1962,
+    "name": "只持周二",
+    "cost_100pct": {
+     "ann": -0.1962,
+     "is_ann": -0.155,
+     "oos_ann": -0.2279,
+     "mdd": -0.7397,
+     "sharpe": -1.361,
+     "trades": 292
+    },
+    "cost_0pct": {
+     "ann": -0.1962,
+     "is_ann": -0.155,
+     "oos_ann": -0.2279,
+     "mdd": -0.7397,
+     "sharpe": -1.361,
+     "trades": 292
+    },
+    "cost_50pct": {
+     "ann": -0.1962,
+     "is_ann": -0.155,
+     "oos_ann": -0.2279,
+     "mdd": -0.7397,
+     "sharpe": -1.361,
+     "trades": 292
+    },
+    "cost_200pct": {
+     "ann": -0.1962,
+     "is_ann": -0.155,
+     "oos_ann": -0.2279,
+     "mdd": -0.7397,
+     "sharpe": -1.361,
+     "trades": 292
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -19.62%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅0/1199为正，正收益窗口占比低"
+   ],
+   "rule": "每周仅周二持有等权流动性篮子，其余空仓；T日收盘信号→T+1开盘执行"
+  },
+  {
+   "id": "Q03",
+   "name": "国庆先抑后扬",
+   "cat": "日历异象",
+   "src": "quirky",
+   "verdict": "B",
+   "verdict_reason": "全期仅6笔交易，样本量极小，无法认定为可复现正收益前提",
+   "base": {
+    "ann": -0.0228,
+    "total": -0.124,
+    "mdd": -0.2306,
+    "sharpe": -0.185,
+    "trades": 6,
+    "cost_drag_approx": 0.0015
+   },
+   "samples": {
+    "pos_years": [
+     "2023",
+     "2024"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 253,
+    "roll120_n": 1329,
+    "roll250_pos": 481,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2024-04-03",
+     "end": "2024-09-30",
+     "ann": 0.4367,
+     "bench_ann": 0.4706
+    },
+    "best_roll250": {
+     "start": "2023-09-15",
+     "end": "2024-09-30",
+     "ann": 0.2212,
+     "bench_ann": 0.148
+    },
+    "up_swings": [
+     {
+      "start": "2022-10-11",
+      "end": "2024-09-30",
+      "days": 482,
+      "ann": 0.1165,
+      "total": 0.234
+     },
+     {
+      "start": "2021-01-04",
+      "end": "2021-09-28",
+      "days": 180,
+      "ann": 0.0,
+      "total": 0.0
+     },
+     {
+      "start": "2021-10-14",
+      "end": "2022-09-28",
+      "days": 237,
+      "ann": 0.0,
+      "total": 0.0
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "2023年 +2.60%",
+    "2024年 +7.09%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": 0.0541,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.0452,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.0148,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.0228,
+    "name": "国庆先抑后扬",
+    "cost_100pct": {
+     "ann": -0.0228,
+     "is_ann": -0.0266,
+     "oos_ann": -0.0189,
+     "mdd": -0.2306,
+     "sharpe": -0.185,
+     "trades": 6
+    },
+    "cost_0pct": {
+     "ann": -0.0228,
+     "is_ann": -0.0266,
+     "oos_ann": -0.0189,
+     "mdd": -0.2306,
+     "sharpe": -0.185,
+     "trades": 6
+    },
+    "cost_50pct": {
+     "ann": -0.0228,
+     "is_ann": -0.0266,
+     "oos_ann": -0.0189,
+     "mdd": -0.2306,
+     "sharpe": -0.185,
+     "trades": 6
+    },
+    "cost_200pct": {
+     "ann": -0.0228,
+     "is_ann": -0.0266,
+     "oos_ann": -0.0189,
+     "mdd": -0.2306,
+     "sharpe": -0.185,
+     "trades": 6
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -2.28%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "仅6笔交易（每年1次），样本量极小，统计显著性不足"
+   ],
+   "rule": "国庆节前2个交易日收盘信号→T+1开盘买入，节后第5个交易日收盘信号→T+1开盘清仓"
+  },
+  {
+   "id": "Q04",
+   "name": "魔性汉字热词因子",
+   "cat": "名称玄学",
+   "src": "quirky",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.5153,
+    "total": -0.9845,
+    "mdd": -0.9847,
+    "sharpe": -2.431,
+    "trades": 357,
+    "cost_drag_approx": 0.0893
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 69,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2025-12-31",
+     "end": "2026-07-06",
+     "ann": 0.0127,
+     "bench_ann": 0.1153
+    },
+    "best_roll250": {
+     "start": "2025-06-24",
+     "end": "2026-07-06",
+     "ann": -0.0088,
+     "bench_ann": 0.2815
+    },
+    "up_swings": [
+     {
+      "start": "2022-05-17",
+      "end": "2022-08-23",
+      "days": 70,
+      "ann": 0.0,
+      "total": 0.0
+     },
+     {
+      "start": "2022-12-29",
+      "end": "2023-03-10",
+      "days": 46,
+      "ann": 0.0,
+      "total": 0.0
+     },
+     {
+      "start": "2024-11-28",
+      "end": "2025-02-26",
+      "days": 58,
+      "ann": 0.0,
+      "total": 0.0
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.2894,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.3484,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.7634,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.5153,
+    "name": "魔性汉字热词因子",
+    "cost_100pct": {
+     "ann": -0.5153,
+     "is_ann": -0.7358,
+     "oos_ann": -0.107,
+     "mdd": -0.9847,
+     "sharpe": -2.431,
+     "trades": 357
+    },
+    "cost_0pct": {
+     "ann": -0.5014,
+     "is_ann": -0.7295,
+     "oos_ann": -0.0769,
+     "mdd": -0.9822,
+     "sharpe": -2.016,
+     "trades": 411
+    },
+    "cost_50pct": {
+     "ann": -0.5068,
+     "is_ann": -0.7335,
+     "oos_ann": -0.0833,
+     "mdd": -0.9831,
+     "sharpe": -2.362,
+     "trades": 375
+    },
+    "cost_200pct": {
+     "ann": -0.5262,
+     "is_ann": -0.7439,
+     "oos_ann": -0.1197,
+     "mdd": -0.9865,
+     "sharpe": -2.638,
+     "trades": 355
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -50.14%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅0/1199为正，正收益窗口占比低"
+   ],
+   "rule": "取当日涨停股名称，剔除「股份/科技/控股」，两字词优先于单字词统计词频；买名称含最高频词且当日未涨停的个股，持有5日"
+  },
+  {
+   "id": "Q05",
+   "name": "吉利代码尾号8",
+   "cat": "代码玄学",
+   "src": "quirky",
+   "verdict": "A",
+   "verdict_reason": "标准成本下在长样本子区间取得正年化（时间区间条件，需标注事后性）",
+   "base": {
+    "ann": -0.074,
+    "total": -0.3571,
+    "mdd": -0.566,
+    "sharpe": -0.265,
+    "trades": 207,
+    "cost_drag_approx": 0.0517
+   },
+   "samples": {
+    "pos_years": [
+     "2024",
+     "2025"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 488,
+    "roll120_n": 1329,
+    "roll250_pos": 504,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2025-11-21",
+     "end": "2026-05-26",
+     "ann": 1.1421,
+     "bench_ann": 0.2676
+    },
+    "best_roll250": {
+     "start": "2025-06-10",
+     "end": "2026-06-22",
+     "ann": 0.9175,
+     "bench_ann": 0.3568
+    },
+    "up_swings": [
+     {
+      "start": "2022-04-25",
+      "end": "2022-07-05",
+      "days": 48,
+      "ann": 1.0008,
+      "total": 0.1381
+     },
+     {
+      "start": "2024-01-30",
+      "end": "2026-06-25",
+      "days": 578,
+      "ann": 0.4565,
+      "total": 1.3657
+     },
+     {
+      "start": "2022-10-31",
+      "end": "2023-02-01",
+      "days": 62,
+      "ann": 0.3789,
+      "total": 0.0809
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "样本外 2024-01-01~2026-12-24（722交易日）年化 +10.90%",
+    "2024年 +21.67%",
+    "2025年 +38.82%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": 0.438,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.0664,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.046,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.074,
+    "name": "吉利代码尾号8",
+    "cost_100pct": {
+     "ann": -0.074,
+     "is_ann": -0.2217,
+     "oos_ann": 0.1088,
+     "mdd": -0.566,
+     "sharpe": -0.265,
+     "trades": 207
+    },
+    "cost_0pct": {
+     "ann": -0.0693,
+     "is_ann": -0.2134,
+     "oos_ann": 0.1078,
+     "mdd": -0.5528,
+     "sharpe": -0.246,
+     "trades": 207
+    },
+    "cost_50pct": {
+     "ann": -0.0726,
+     "is_ann": -0.2174,
+     "oos_ann": 0.1058,
+     "mdd": -0.5582,
+     "sharpe": -0.26,
+     "trades": 207
+    },
+    "cost_200pct": {
+     "ann": -0.0837,
+     "is_ann": -0.2333,
+     "oos_ann": 0.1018,
+     "mdd": -0.5787,
+     "sharpe": -0.32,
+     "trades": 205
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -6.93%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "样本内为负、样本外为正，存在明显时段依赖，不能证明规则稳定有效"
+   ],
+   "rule": "每20个交易日从流动性合格池中选代码尾号为8的10只等权持有"
+  },
+  {
+   "id": "Q06",
+   "name": "回避尾号4",
+   "cat": "代码玄学",
+   "src": "quirky",
+   "verdict": "A",
+   "verdict_reason": "存在标准成本下可提前执行的正年化参数/筛选/状态条件",
+   "base": {
+    "ann": -0.2004,
+    "total": -0.7236,
+    "mdd": -0.7578,
+    "sharpe": -1.064,
+    "trades": 230,
+    "cost_drag_approx": 0.0575
+   },
+   "samples": {
+    "pos_years": [
+     "2025"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 250,
+    "roll120_n": 1329,
+    "roll250_pos": 171,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2025-07-16",
+     "end": "2026-01-12",
+     "ann": 0.4774,
+     "bench_ann": 0.5022
+    },
+    "best_roll250": {
+     "start": "2025-04-08",
+     "end": "2026-04-20",
+     "ann": 0.1534,
+     "bench_ann": 0.3572
+    },
+    "up_swings": [
+     {
+      "start": "2022-04-25",
+      "end": "2022-06-28",
+      "days": 43,
+      "ann": 2.223,
+      "total": 0.2154
+     },
+     {
+      "start": "2023-03-10",
+      "end": "2023-06-20",
+      "days": 69,
+      "ann": 1.4141,
+      "total": 0.2685
+     },
+     {
+      "start": "2021-04-12",
+      "end": "2021-07-07",
+      "days": 59,
+      "ann": 0.6869,
+      "total": 0.1279
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "2025年 +5.32%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.3868,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.4951,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.3415,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.2004,
+    "name": "回避尾号4",
+    "cost_100pct": {
+     "ann": -0.2004,
+     "is_ann": -0.2576,
+     "oos_ann": -0.1394,
+     "mdd": -0.7578,
+     "sharpe": -1.064,
+     "trades": 230
+    },
+    "cost_0pct": {
+     "ann": -0.1925,
+     "is_ann": -0.2486,
+     "oos_ann": -0.1332,
+     "mdd": -0.7472,
+     "sharpe": -1.015,
+     "trades": 235
+    },
+    "cost_50pct": {
+     "ann": -0.2004,
+     "is_ann": -0.2533,
+     "oos_ann": -0.1447,
+     "mdd": -0.7536,
+     "sharpe": -1.065,
+     "trades": 232
+    },
+    "cost_200pct": {
+     "ann": -0.2258,
+     "is_ann": -0.275,
+     "oos_ann": -0.1736,
+     "mdd": -0.7924,
+     "sharpe": -1.271,
+     "trades": 216
+    }
+   },
+   "ex_ante_conditions": [
+    {
+     "dim": "市场状态",
+     "desc": "回避尾号4+沪深300>MA250才开新仓",
+     "ann": 0.0029,
+     "is_ann": -0.0184,
+     "oos_ann": 0.019,
+     "trades": 317,
+     "mdd": -0.364,
+     "sharpe": 0.094,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    }
+   ],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -19.25%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅171/1199为正，正收益窗口占比低"
+   ],
+   "rule": "每20个交易日从流动性合格池中选代码尾号非4的10只等权持有（对照组）"
+  },
+  {
+   "id": "Q07",
+   "name": "高开>2%隔夜T+1",
+   "cat": "隔夜开盘",
+   "src": "quirky",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.4679,
+    "total": -0.9734,
+    "mdd": -0.9762,
+    "sharpe": -3.094,
+    "trades": 4730,
+    "cost_drag_approx": 1.1825
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 0,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2025-12-04",
+     "end": "2026-06-08",
+     "ann": -0.0163,
+     "bench_ann": 0.0973
+    },
+    "best_roll250": {
+     "start": "2025-08-08",
+     "end": "2026-08-20",
+     "ann": -0.0446,
+     "bench_ann": 0.1473
+    },
+    "up_swings": [
+     {
+      "start": "2021-03-25",
+      "end": "2021-05-26",
+      "days": 41,
+      "ann": 1.2096,
+      "total": 0.1341
+     },
+     {
+      "start": "2025-12-05",
+      "end": "2026-02-27",
+      "days": 53,
+      "ann": 0.0,
+      "total": 0.0
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.7314,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.8636,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.7111,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.4679,
+    "name": "高开>2%隔夜T+1",
+    "cost_100pct": {
+     "ann": -0.4679,
+     "is_ann": -0.6243,
+     "oos_ann": -0.2454,
+     "mdd": -0.9762,
+     "sharpe": -3.094,
+     "trades": 4730
+    },
+    "cost_0pct": {
+     "ann": -0.2789,
+     "is_ann": -0.1639,
+     "oos_ann": -0.3823,
+     "mdd": -0.9218,
+     "sharpe": -0.909,
+     "trades": 11022
+    },
+    "cost_50pct": {
+     "ann": -0.4169,
+     "is_ann": -0.5004,
+     "oos_ann": -0.3206,
+     "mdd": -0.9677,
+     "sharpe": -2.185,
+     "trades": 6992
+    },
+    "cost_200pct": {
+     "ann": -0.4907,
+     "is_ann": -0.7073,
+     "oos_ann": -0.1106,
+     "mdd": -0.9807,
+     "sharpe": -4.143,
+     "trades": 2792
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -27.89%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "高换手（4730笔往返，估算累计成本拖累约118.3%），需核验成本前提",
+    "250日滚动窗口仅0/1199为正，正收益窗口占比低"
+   ],
+   "rule": "T日开盘价>昨收×1.02 且非涨停开盘；T日收盘确认，T+1开盘买入，T+2开盘卖出（持1日）"
+  },
+  {
+   "id": "Q08",
+   "name": "一夜持股法·日线版",
+   "cat": "隔夜开盘",
+   "src": "quirky",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.4634,
+    "total": -0.9721,
+    "mdd": -0.9731,
+    "sharpe": -6.393,
+    "trades": 3408,
+    "cost_drag_approx": 0.852
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 0,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2026-07-01",
+     "end": "2026-12-24",
+     "ann": -0.0483,
+     "bench_ann": -0.3715
+    },
+    "best_roll250": {
+     "start": "2025-12-12",
+     "end": "2026-12-24",
+     "ann": -0.0894,
+     "bench_ann": -0.1245
+    },
+    "up_swings": []
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.6401,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.7781,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.71,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.4634,
+    "name": "一夜持股法·日线版",
+    "cost_100pct": {
+     "ann": -0.4634,
+     "is_ann": -0.6424,
+     "oos_ann": -0.1927,
+     "mdd": -0.9731,
+     "sharpe": -6.393,
+     "trades": 3408
+    },
+    "cost_0pct": {
+     "ann": -0.3026,
+     "is_ann": -0.3842,
+     "oos_ann": -0.2066,
+     "mdd": -0.8783,
+     "sharpe": -2.218,
+     "trades": 9013
+    },
+    "cost_50pct": {
+     "ann": -0.4153,
+     "is_ann": -0.5638,
+     "oos_ann": -0.2146,
+     "mdd": -0.956,
+     "sharpe": -4.643,
+     "trades": 5077
+    },
+    "cost_200pct": {
+     "ann": -0.5057,
+     "is_ann": -0.7065,
+     "oos_ann": -0.1647,
+     "mdd": -0.9831,
+     "sharpe": -7.627,
+     "trades": 2023
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -30.26%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "高换手（3408笔往返，估算累计成本拖累约85.2%），需核验成本前提",
+    "250日滚动窗口仅0/1199为正，正收益窗口占比低"
+   ],
+   "rule": "日线可算版：涨幅3%–5%、量比(vol/vol_ma5)>1、量能温和放大、收盘距日内高点≤2%、收盘>日内均价代理、强于大盘；T+1开盘买，T+2开盘卖"
+  },
+  {
+   "id": "Q09",
+   "name": "首板次日追",
+   "cat": "涨跌停情绪",
+   "src": "quirky",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.4914,
+    "total": -0.9795,
+    "mdd": -0.9799,
+    "sharpe": -3.643,
+    "trades": 3087,
+    "cost_drag_approx": 0.7718
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 0,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2025-12-24",
+     "end": "2026-06-29",
+     "ann": 0.0,
+     "bench_ann": 0.1529
+    },
+    "best_roll250": {
+     "start": "2025-11-18",
+     "end": "2026-11-30",
+     "ann": -0.0105,
+     "bench_ann": -0.0833
+    },
+    "up_swings": [
+     {
+      "start": "2025-07-11",
+      "end": "2025-09-16",
+      "days": 48,
+      "ann": 0.0148,
+      "total": 0.0028
+     },
+     {
+      "start": "2024-12-20",
+      "end": "2025-05-08",
+      "days": 89,
+      "ann": 0.0,
+      "total": 0.0
+     },
+     {
+      "start": "2025-05-12",
+      "end": "2025-07-09",
+      "days": 42,
+      "ann": 0.0,
+      "total": 0.0
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.4834,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.8241,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.7396,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.4914,
+    "name": "首板次日追",
+    "cost_100pct": {
+     "ann": -0.4914,
+     "is_ann": -0.7053,
+     "oos_ann": -0.119,
+     "mdd": -0.9799,
+     "sharpe": -3.643,
+     "trades": 3087
+    },
+    "cost_0pct": {
+     "ann": -0.4137,
+     "is_ann": -0.5865,
+     "oos_ann": -0.1666,
+     "mdd": -0.9606,
+     "sharpe": -2.214,
+     "trades": 5726
+    },
+    "cost_50pct": {
+     "ann": -0.4724,
+     "is_ann": -0.6648,
+     "oos_ann": -0.1672,
+     "mdd": -0.9768,
+     "sharpe": -3.083,
+     "trades": 4024
+    },
+    "cost_200pct": {
+     "ann": -0.5133,
+     "is_ann": -0.7308,
+     "oos_ann": -0.1164,
+     "mdd": -0.9844,
+     "sharpe": -4.587,
+     "trades": 2104
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -41.37%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "高换手（3087笔往返，估算累计成本拖累约77.2%），需核验成本前提",
+    "250日滚动窗口仅0/1199为正，正收益窗口占比低"
+   ],
+   "rule": "T日收盘首板涨停（pctChg≥9.8、非一字、前一日未涨停）、成交额≥3000万；T+1开盘买，T+2开盘卖"
+  },
+  {
+   "id": "Q10",
+   "name": "跌停次日抄底",
+   "cat": "涨跌停情绪",
+   "src": "quirky",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.5325,
+    "total": -0.9874,
+    "mdd": -0.9874,
+    "sharpe": -2.433,
+    "trades": 574,
+    "cost_drag_approx": 0.1435
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 159,
+    "roll120_n": 1329,
+    "roll250_pos": 172,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2024-09-11",
+     "end": "2025-03-18",
+     "ann": 0.0685,
+     "bench_ann": 0.6762
+    },
+    "best_roll250": {
+     "start": "2024-09-11",
+     "end": "2025-09-23",
+     "ann": 0.0323,
+     "bench_ann": 0.4829
+    },
+    "up_swings": [
+     {
+      "start": "2023-06-01",
+      "end": "2023-08-31",
+      "days": 64,
+      "ann": 0.8552,
+      "total": 0.1671
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.6252,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.8923,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.7448,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.5325,
+    "name": "跌停次日抄底",
+    "cost_100pct": {
+     "ann": -0.5325,
+     "is_ann": -0.6914,
+     "oos_ann": -0.2898,
+     "mdd": -0.9874,
+     "sharpe": -2.433,
+     "trades": 574
+    },
+    "cost_0pct": {
+     "ann": -0.5204,
+     "is_ann": -0.67,
+     "oos_ann": -0.3011,
+     "mdd": -0.9855,
+     "sharpe": -2.335,
+     "trades": 685
+    },
+    "cost_50pct": {
+     "ann": -0.5248,
+     "is_ann": -0.6722,
+     "oos_ann": -0.3095,
+     "mdd": -0.9862,
+     "sharpe": -2.41,
+     "trades": 665
+    },
+    "cost_200pct": {
+     "ann": -0.5742,
+     "is_ann": -0.7057,
+     "oos_ann": -0.3825,
+     "mdd": -0.9927,
+     "sharpe": -2.832,
+     "trades": 492
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -52.04%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅172/1199为正，正收益窗口占比低"
+   ],
+   "rule": "T日收盘跌停（pctChg≤−9.8、非一字跌停）；T+1开盘买，持有10个交易日开盘卖"
+  },
+  {
+   "id": "Q11",
+   "name": "急跌5日V字反抽",
+   "cat": "反转超跌",
+   "src": "quirky",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.495,
+    "total": -0.9803,
+    "mdd": -0.9804,
+    "sharpe": -2.632,
+    "trades": 382,
+    "cost_drag_approx": 0.0955
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 104,
+    "roll120_n": 1329,
+    "roll250_pos": 12,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2023-05-29",
+     "end": "2023-11-23",
+     "ann": 0.1944,
+     "bench_ann": -0.1167
+    },
+    "best_roll250": {
+     "start": "2025-11-18",
+     "end": "2026-11-30",
+     "ann": 0.0588,
+     "bench_ann": -0.0833
+    },
+    "up_swings": [
+     {
+      "start": "2024-02-07",
+      "end": "2024-04-23",
+      "days": 47,
+      "ann": 0.6997,
+      "total": 0.1017
+     },
+     {
+      "start": "2026-07-24",
+      "end": "2026-10-16",
+      "days": 55,
+      "ann": 0.0799,
+      "total": 0.0166
+     },
+     {
+      "start": "2024-09-06",
+      "end": "2024-12-27",
+      "days": 74,
+      "ann": 0.0303,
+      "total": 0.0087
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.6193,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.7463,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.731,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.495,
+    "name": "急跌5日V字反抽",
+    "cost_100pct": {
+     "ann": -0.495,
+     "is_ann": -0.6243,
+     "oos_ann": -0.3198,
+     "mdd": -0.9804,
+     "sharpe": -2.632,
+     "trades": 382
+    },
+    "cost_0pct": {
+     "ann": -0.4614,
+     "is_ann": -0.5918,
+     "oos_ann": -0.2887,
+     "mdd": -0.9715,
+     "sharpe": -2.267,
+     "trades": 463
+    },
+    "cost_50pct": {
+     "ann": -0.4858,
+     "is_ann": -0.5918,
+     "oos_ann": -0.352,
+     "mdd": -0.9782,
+     "sharpe": -2.412,
+     "trades": 445
+    },
+    "cost_200pct": {
+     "ann": -0.5088,
+     "is_ann": -0.6234,
+     "oos_ann": -0.3583,
+     "mdd": -0.9833,
+     "sharpe": -2.833,
+     "trades": 374
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -46.14%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅12/1199为正，正收益窗口占比低"
+   ],
+   "rule": "近5日跌幅∈[−35%,−20%]、当日最低价创10日新低、当日收盘>开盘；T+1开盘买，持有5日"
+  },
+  {
+   "id": "Q12",
+   "name": "缩量超跌反弹",
+   "cat": "反转超跌",
+   "src": "quirky",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.5396,
+    "total": -0.9884,
+    "mdd": -0.9884,
+    "sharpe": -2.798,
+    "trades": 491,
+    "cost_drag_approx": 0.1228
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 1,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2022-10-13",
+     "end": "2023-04-10",
+     "ann": 0.0023,
+     "bench_ann": 0.2241
+    },
+    "best_roll250": {
+     "start": "2024-07-18",
+     "end": "2025-07-30",
+     "ann": 0.0,
+     "bench_ann": 0.2226
+    },
+    "up_swings": [
+     {
+      "start": "2022-05-19",
+      "end": "2022-10-10",
+      "days": 96,
+      "ann": 0.0,
+      "total": 0.0
+     },
+     {
+      "start": "2023-05-19",
+      "end": "2023-12-15",
+      "days": 143,
+      "ann": 0.0,
+      "total": 0.0
+     },
+     {
+      "start": "2023-12-21",
+      "end": "2024-04-11",
+      "days": 72,
+      "ann": 0.0,
+      "total": 0.0
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.2068,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.3808,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.7848,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.5396,
+    "name": "缩量超跌反弹",
+    "cost_100pct": {
+     "ann": -0.5396,
+     "is_ann": -0.7663,
+     "oos_ann": -0.0886,
+     "mdd": -0.9884,
+     "sharpe": -2.798,
+     "trades": 491
+    },
+    "cost_0pct": {
+     "ann": -0.5248,
+     "is_ann": -0.7537,
+     "oos_ann": -0.0791,
+     "mdd": -0.9861,
+     "sharpe": -2.603,
+     "trades": 615
+    },
+    "cost_50pct": {
+     "ann": -0.5325,
+     "is_ann": -0.7592,
+     "oos_ann": -0.0881,
+     "mdd": -0.9874,
+     "sharpe": -2.619,
+     "trades": 614
+    },
+    "cost_200pct": {
+     "ann": -0.5439,
+     "is_ann": -0.7661,
+     "oos_ann": -0.1065,
+     "mdd": -0.989,
+     "sharpe": -2.932,
+     "trades": 455
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -52.48%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅0/1199为正，正收益窗口占比低"
+   ],
+   "rule": "5日跌幅<−6%、缩量系数=vol/MA5(vol)<0.75、波动骤降=std(vol,5)/ref(std(vol,5),5)<0.85；按超跌得分排序，T+1开盘买，止盈+5%/止损−3%/最多持5日"
+  },
+  {
+   "id": "T01",
+   "name": "双均线金叉(MA10/20)+MA60过滤",
+   "cat": "趋势跟踪",
+   "src": "classic",
+   "verdict": "B",
+   "verdict_reason": "仅存在低成本前提、短周期窗口或少数年份的正收益，样本不足或依赖事后择时",
+   "base": {
+    "ann": -0.2647,
+    "total": -0.8293,
+    "mdd": -0.8726,
+    "sharpe": -1.072,
+    "trades": 955,
+    "cost_drag_approx": 0.2388
+   },
+   "samples": {
+    "pos_years": [
+     "2021"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 292,
+    "roll120_n": 1329,
+    "roll250_pos": 93,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2024-08-13",
+     "end": "2025-02-17",
+     "ann": 0.9403,
+     "bench_ann": 0.4747
+    },
+    "best_roll250": {
+     "start": "2024-09-12",
+     "end": "2025-09-24",
+     "ann": 0.3106,
+     "bench_ann": 0.502
+    },
+    "up_swings": [
+     {
+      "start": "2021-03-10",
+      "end": "2021-11-22",
+      "days": 172,
+      "ann": 0.6665,
+      "total": 0.4142
+     },
+     {
+      "start": "2023-08-28",
+      "end": "2023-11-07",
+      "days": 46,
+      "ann": 0.4651,
+      "total": 0.0706
+     },
+     {
+      "start": "2024-02-01",
+      "end": "2024-04-19",
+      "days": 49,
+      "ann": 0.351,
+      "total": 0.059
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "2021年 +27.79%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.5081,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.6912,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.4091,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.2647,
+    "name": "双均线金叉(MA10/20)+MA60过滤",
+    "cost_100pct": {
+     "ann": -0.2647,
+     "is_ann": -0.2872,
+     "oos_ann": -0.2404,
+     "mdd": -0.8726,
+     "sharpe": -1.072,
+     "trades": 955
+    },
+    "cost_0pct": {
+     "ann": -0.2035,
+     "is_ann": -0.1836,
+     "oos_ann": -0.2256,
+     "mdd": -0.8113,
+     "sharpe": -0.726,
+     "trades": 960
+    },
+    "cost_50pct": {
+     "ann": -0.2518,
+     "is_ann": -0.2568,
+     "oos_ann": -0.2459,
+     "mdd": -0.8638,
+     "sharpe": -0.963,
+     "trades": 956
+    },
+    "cost_200pct": {
+     "ann": -0.3126,
+     "is_ann": -0.3391,
+     "oos_ann": -0.2877,
+     "mdd": -0.9001,
+     "sharpe": -1.395,
+     "trades": 952
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -20.35%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅93/1199为正，正收益窗口占比低"
+   ],
+   "rule": "T日MA10上穿MA20且MA20>MA60、流动性达标；T+1开盘买入持有20日或止损−8%"
+  },
+  {
+   "id": "T02",
+   "name": "均线多头排列(5>10>20>60)",
+   "cat": "趋势跟踪",
+   "src": "classic",
+   "verdict": "B",
+   "verdict_reason": "仅存在低成本前提、短周期窗口或少数年份的正收益，样本不足或依赖事后择时",
+   "base": {
+    "ann": -0.2967,
+    "total": -0.8679,
+    "mdd": -0.903,
+    "sharpe": -0.907,
+    "trades": 578,
+    "cost_drag_approx": 0.1445
+   },
+   "samples": {
+    "pos_years": [
+     "2021",
+     "2025"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 347,
+    "roll120_n": 1329,
+    "roll250_pos": 127,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2021-03-22",
+     "end": "2021-09-13",
+     "ann": 0.968,
+     "bench_ann": 0.0045
+    },
+    "best_roll250": {
+     "start": "2021-01-05",
+     "end": "2022-01-14",
+     "ann": 0.2136,
+     "bench_ann": -0.1156
+    },
+    "up_swings": [
+     {
+      "start": "2024-02-07",
+      "end": "2024-05-09",
+      "days": 56,
+      "ann": 2.6812,
+      "total": 0.329
+     },
+     {
+      "start": "2021-03-09",
+      "end": "2021-09-13",
+      "days": 130,
+      "ann": 1.1079,
+      "total": 0.4648
+     },
+     {
+      "start": "2025-04-30",
+      "end": "2026-01-12",
+      "days": 172,
+      "ann": 0.5072,
+      "total": 0.321
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "2021年 +21.63%",
+    "2025年 +5.56%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.4213,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.7017,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.4505,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.2967,
+    "name": "均线多头排列(5>10>20>60)",
+    "cost_100pct": {
+     "ann": -0.2967,
+     "is_ann": -0.3201,
+     "oos_ann": -0.2691,
+     "mdd": -0.903,
+     "sharpe": -0.907,
+     "trades": 578
+    },
+    "cost_0pct": {
+     "ann": -0.2687,
+     "is_ann": -0.2996,
+     "oos_ann": -0.233,
+     "mdd": -0.8864,
+     "sharpe": -0.726,
+     "trades": 601
+    },
+    "cost_50pct": {
+     "ann": -0.2724,
+     "is_ann": -0.3154,
+     "oos_ann": -0.2229,
+     "mdd": -0.8871,
+     "sharpe": -0.765,
+     "trades": 592
+    },
+    "cost_200pct": {
+     "ann": -0.3145,
+     "is_ann": -0.3305,
+     "oos_ann": -0.2952,
+     "mdd": -0.914,
+     "sharpe": -1.03,
+     "trades": 562
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -26.87%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅127/1199为正，正收益窗口占比低"
+   ],
+   "rule": "收盘>MA5>MA10>MA20>MA60，按20日动量取前10只，每20个交易日再平衡"
+  },
+  {
+   "id": "T03",
+   "name": "沪深300站上250日均线择时",
+   "cat": "趋势跟踪",
+   "src": "classic",
+   "verdict": "A",
+   "verdict_reason": "存在标准成本下可提前执行的正年化参数/筛选/状态条件",
+   "base": {
+    "ann": -0.0114,
+    "total": -0.064,
+    "mdd": -0.3231,
+    "sharpe": -0.012,
+    "trades": 25,
+    "cost_drag_approx": 0.0063
+   },
+   "samples": {
+    "pos_years": [
+     "2024",
+     "2025"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 377,
+    "roll120_n": 1329,
+    "roll250_pos": 452,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2025-04-10",
+     "end": "2025-10-09",
+     "ann": 0.7237,
+     "bench_ann": 0.7266
+    },
+    "best_roll250": {
+     "start": "2025-04-28",
+     "end": "2026-05-13",
+     "ann": 0.3709,
+     "bench_ann": 0.3722
+    },
+    "up_swings": [
+     {
+      "start": "2024-07-23",
+      "end": "2024-10-08",
+      "days": 49,
+      "ann": 1.6286,
+      "total": 0.2021
+     },
+     {
+      "start": "2021-03-25",
+      "end": "2021-05-27",
+      "days": 42,
+      "ann": 0.7206,
+      "total": 0.0923
+     },
+     {
+      "start": "2025-04-08",
+      "end": "2026-06-22",
+      "days": 292,
+      "ann": 0.3453,
+      "total": 0.4085
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "样本外 2024-01-01~2026-12-24（722交易日）年化 +5.91%",
+    "2024年 +3.85%",
+    "2025年 +20.68%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": 0.0986,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": 0.01,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.0226,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.0114,
+    "name": "沪深300站上250日均线择时",
+    "cost_100pct": {
+     "ann": -0.0114,
+     "is_ann": -0.0767,
+     "oos_ann": 0.059,
+     "mdd": -0.3231,
+     "sharpe": -0.012,
+     "trades": 25
+    },
+    "cost_0pct": {
+     "ann": -0.0005,
+     "is_ann": -0.067,
+     "oos_ann": 0.0713,
+     "mdd": -0.2921,
+     "sharpe": 0.067,
+     "trades": 25
+    },
+    "cost_50pct": {
+     "ann": -0.0061,
+     "is_ann": -0.0719,
+     "oos_ann": 0.0649,
+     "mdd": -0.3073,
+     "sharpe": 0.027,
+     "trades": 25
+    },
+    "cost_200pct": {
+     "ann": -0.0368,
+     "is_ann": -0.0874,
+     "oos_ann": 0.0169,
+     "mdd": -0.4079,
+     "sharpe": -0.211,
+     "trades": 25
+    }
+   },
+   "ex_ante_conditions": [
+    {
+     "dim": "标的筛选(ETF)",
+     "desc": "159915站上MA250择时",
+     "ann": 0.0792,
+     "is_ann": -0.0034,
+     "oos_ann": 0.1692,
+     "trades": 9,
+     "mdd": -0.3413,
+     "sharpe": 0.43,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    },
+    {
+     "dim": "标的筛选(ETF)",
+     "desc": "510500站上MA250择时",
+     "ann": 0.0203,
+     "is_ann": -0.0229,
+     "oos_ann": 0.0656,
+     "trades": 19,
+     "mdd": -0.2874,
+     "sharpe": 0.206,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    },
+    {
+     "dim": "参数(均线窗口)",
+     "desc": "510300站上200日均线择时",
+     "ann": 0.0041,
+     "is_ann": -0.0614,
+     "oos_ann": 0.0747,
+     "trades": 20,
+     "mdd": -0.2956,
+     "sharpe": 0.1,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    }
+   ],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -0.05%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "样本内为负、样本外为正，存在明显时段依赖，不能证明规则稳定有效"
+   ],
+   "rule": "510300收盘>MA250则T+1开盘满仓持有510300，跌破则T+1开盘清仓（ETF免印花税）"
+  },
+  {
+   "id": "B01",
+   "name": "唐奇安20日通道突破(海龟系统1)",
+   "cat": "突破",
+   "src": "classic",
+   "verdict": "B",
+   "verdict_reason": "仅存在低成本前提、短周期窗口或少数年份的正收益，样本不足或依赖事后择时",
+   "base": {
+    "ann": -0.437,
+    "total": -0.9632,
+    "mdd": -0.9656,
+    "sharpe": -2.178,
+    "trades": 2413,
+    "cost_drag_approx": 0.6033
+   },
+   "samples": {
+    "pos_years": [
+     "2026"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 56,
+    "roll120_n": 1329,
+    "roll250_pos": 25,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2026-06-04",
+     "end": "2026-11-30",
+     "ann": 0.0847,
+     "bench_ann": -0.2905
+    },
+    "best_roll250": {
+     "start": "2025-11-18",
+     "end": "2026-11-30",
+     "ann": 0.0386,
+     "bench_ann": -0.0833
+    },
+    "up_swings": [
+     {
+      "start": "2021-10-28",
+      "end": "2022-01-12",
+      "days": 54,
+      "ann": 2.3055,
+      "total": 0.2859
+     },
+     {
+      "start": "2022-05-26",
+      "end": "2022-07-22",
+      "days": 41,
+      "ann": 1.1328,
+      "total": 0.1278
+     },
+     {
+      "start": "2026-07-29",
+      "end": "2026-11-30",
+      "days": 83,
+      "ann": 0.3155,
+      "total": 0.0933
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "2026年 +2.00%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.6881,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.7857,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.6834,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.437,
+    "name": "唐奇安20日通道突破(海龟系统1)",
+    "cost_100pct": {
+     "ann": -0.437,
+     "is_ann": -0.598,
+     "oos_ann": -0.2097,
+     "mdd": -0.9656,
+     "sharpe": -2.178,
+     "trades": 2413
+    },
+    "cost_0pct": {
+     "ann": -0.3939,
+     "is_ann": -0.4575,
+     "oos_ann": -0.3195,
+     "mdd": -0.9455,
+     "sharpe": -1.493,
+     "trades": 3673
+    },
+    "cost_50pct": {
+     "ann": -0.4162,
+     "is_ann": -0.5069,
+     "oos_ann": -0.3063,
+     "mdd": -0.9547,
+     "sharpe": -1.756,
+     "trades": 3216
+    },
+    "cost_200pct": {
+     "ann": -0.4861,
+     "is_ann": -0.6724,
+     "oos_ann": -0.1912,
+     "mdd": -0.9782,
+     "sharpe": -2.869,
+     "trades": 1779
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -39.39%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "高换手（2413笔往返，估算累计成本拖累约60.3%），需核验成本前提",
+    "250日滚动窗口仅25/1199为正，正收益窗口占比低"
+   ],
+   "rule": "收盘>前20日最高价入场、收盘<前10日最低价出场；每日维持合格突破持仓前10只"
+  },
+  {
+   "id": "B02",
+   "name": "唐奇安55日通道突破(海龟系统2)",
+   "cat": "突破",
+   "src": "classic",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.4352,
+    "total": -0.9625,
+    "mdd": -0.9638,
+    "sharpe": -2.161,
+    "trades": 2449,
+    "cost_drag_approx": 0.6123
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 1,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2026-06-04",
+     "end": "2026-11-30",
+     "ann": 0.002,
+     "bench_ann": -0.2905
+    },
+    "best_roll250": {
+     "start": "2025-11-18",
+     "end": "2026-11-30",
+     "ann": -0.0349,
+     "bench_ann": -0.0833
+    },
+    "up_swings": [
+     {
+      "start": "2021-10-28",
+      "end": "2022-01-12",
+      "days": 54,
+      "ann": 2.6358,
+      "total": 0.3119
+     },
+     {
+      "start": "2025-01-06",
+      "end": "2025-03-26",
+      "days": 52,
+      "ann": 0.1224,
+      "total": 0.0236
+     },
+     {
+      "start": "2025-07-04",
+      "end": "2025-09-22",
+      "days": 57,
+      "ann": 0.0916,
+      "total": 0.0197
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.6688,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.7836,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.6771,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.4352,
+    "name": "唐奇安55日通道突破(海龟系统2)",
+    "cost_100pct": {
+     "ann": -0.4352,
+     "is_ann": -0.5957,
+     "oos_ann": -0.2091,
+     "mdd": -0.9638,
+     "sharpe": -2.161,
+     "trades": 2449
+    },
+    "cost_0pct": {
+     "ann": -0.3894,
+     "is_ann": -0.4563,
+     "oos_ann": -0.3112,
+     "mdd": -0.9435,
+     "sharpe": -1.453,
+     "trades": 3691
+    },
+    "cost_50pct": {
+     "ann": -0.4159,
+     "is_ann": -0.5255,
+     "oos_ann": -0.2794,
+     "mdd": -0.9546,
+     "sharpe": -1.827,
+     "trades": 3047
+    },
+    "cost_200pct": {
+     "ann": -0.4774,
+     "is_ann": -0.6716,
+     "oos_ann": -0.1659,
+     "mdd": -0.9761,
+     "sharpe": -2.819,
+     "trades": 1752
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -38.94%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "高换手（2449笔往返，估算累计成本拖累约61.2%），需核验成本前提",
+    "250日滚动窗口仅0/1199为正，正收益窗口占比低"
+   ],
+   "rule": "收盘>前55日最高价入场、收盘<前20日最低价出场；每日维持合格突破持仓前10只"
+  },
+  {
+   "id": "B03",
+   "name": "放量突破20日新高(量比2倍)",
+   "cat": "突破",
+   "src": "classic",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.4918,
+    "total": -0.9796,
+    "mdd": -0.9821,
+    "sharpe": -2.665,
+    "trades": 995,
+    "cost_drag_approx": 0.2488
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 2,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2024-04-26",
+     "end": "2024-10-28",
+     "ann": 0.021,
+     "bench_ann": 0.3183
+    },
+    "best_roll250": {
+     "start": "2025-09-23",
+     "end": "2026-10-13",
+     "ann": -0.0384,
+     "bench_ann": -0.0345
+    },
+    "up_swings": [
+     {
+      "start": "2024-11-14",
+      "end": "2025-02-11",
+      "days": 57,
+      "ann": 0.0,
+      "total": 0.0
+     },
+     {
+      "start": "2025-02-19",
+      "end": "2025-05-30",
+      "days": 69,
+      "ann": 0.0,
+      "total": 0.0
+     },
+     {
+      "start": "2025-09-23",
+      "end": "2026-03-27",
+      "days": 120,
+      "ann": 0.0,
+      "total": 0.0
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.3867,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.7764,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.74,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.4918,
+    "name": "放量突破20日新高(量比2倍)",
+    "cost_100pct": {
+     "ann": -0.4918,
+     "is_ann": -0.7245,
+     "oos_ann": -0.0586,
+     "mdd": -0.9821,
+     "sharpe": -2.665,
+     "trades": 995
+    },
+    "cost_0pct": {
+     "ann": -0.4785,
+     "is_ann": -0.7149,
+     "oos_ann": -0.0423,
+     "mdd": -0.9797,
+     "sharpe": -2.319,
+     "trades": 1239
+    },
+    "cost_50pct": {
+     "ann": -0.4836,
+     "is_ann": -0.7247,
+     "oos_ann": -0.027,
+     "mdd": -0.9806,
+     "sharpe": -2.444,
+     "trades": 1160
+    },
+    "cost_200pct": {
+     "ann": -0.4941,
+     "is_ann": -0.7333,
+     "oos_ann": -0.036,
+     "mdd": -0.9823,
+     "sharpe": -2.845,
+     "trades": 867
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -47.85%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅0/1199为正，正收益窗口占比低"
+   ],
+   "rule": "收盘>前20日最高价且成交量>2×前5日均量，排除涨停；T+1开盘买入持有5日/止损−6%"
+  },
+  {
+   "id": "B04",
+   "name": "抖音2560战法·基础突破版",
+   "cat": "突破",
+   "src": "classic",
+   "verdict": "B",
+   "verdict_reason": "仅存在低成本前提、短周期窗口或少数年份的正收益，样本不足或依赖事后择时",
+   "base": {
+    "ann": -0.2026,
+    "total": -0.7279,
+    "mdd": -0.7732,
+    "sharpe": -0.885,
+    "trades": 1416,
+    "cost_drag_approx": 0.354
+   },
+   "samples": {
+    "pos_years": [
+     "2021",
+     "2025"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 355,
+    "roll120_n": 1329,
+    "roll250_pos": 234,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2021-07-08",
+     "end": "2022-01-04",
+     "ann": 0.6651,
+     "bench_ann": -0.0639
+    },
+    "best_roll250": {
+     "start": "2025-01-13",
+     "end": "2026-01-23",
+     "ann": 0.2298,
+     "bench_ann": 0.3104
+    },
+    "up_swings": [
+     {
+      "start": "2024-02-05",
+      "end": "2024-05-09",
+      "days": 58,
+      "ann": 1.1176,
+      "total": 0.185
+     },
+     {
+      "start": "2025-06-20",
+      "end": "2025-12-19",
+      "days": 125,
+      "ann": 0.6827,
+      "total": 0.2918
+     },
+     {
+      "start": "2021-06-17",
+      "end": "2022-01-04",
+      "days": 136,
+      "ann": 0.6572,
+      "total": 0.3107
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "2021年 +16.61%",
+    "2025年 +17.60%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.469,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.5354,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.2871,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.2026,
+    "name": "抖音2560战法·基础突破版",
+    "cost_100pct": {
+     "ann": -0.2026,
+     "is_ann": -0.1712,
+     "oos_ann": -0.2338,
+     "mdd": -0.7732,
+     "sharpe": -0.885,
+     "trades": 1416
+    },
+    "cost_0pct": {
+     "ann": -0.1166,
+     "is_ann": -0.0796,
+     "oos_ann": -0.1538,
+     "mdd": -0.6376,
+     "sharpe": -0.415,
+     "trades": 1416
+    },
+    "cost_50pct": {
+     "ann": -0.1694,
+     "is_ann": -0.1211,
+     "oos_ann": -0.2161,
+     "mdd": -0.7263,
+     "sharpe": -0.672,
+     "trades": 1415
+    },
+    "cost_200pct": {
+     "ann": -0.3551,
+     "is_ann": -0.283,
+     "oos_ann": -0.4203,
+     "mdd": -0.9267,
+     "sharpe": -1.877,
+     "trades": 1413
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -11.66%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "高换手（1416笔往返，估算累计成本拖累约35.4%），需核验成本前提",
+    "250日滚动窗口仅234/1199为正，正收益窗口占比低"
+   ],
+   "rule": "T日收盘上穿MA25且5日均量上穿60日均量同日成立；T+1开盘买入持有10日（PandaAI最优持有期）"
+  },
+  {
+   "id": "B05",
+   "name": "抖音2560战法·回踩缩量版",
+   "cat": "突破",
+   "src": "classic",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.4972,
+    "total": -0.9808,
+    "mdd": -0.982,
+    "sharpe": -2.467,
+    "trades": 453,
+    "cost_drag_approx": 0.1133
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 0,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2023-03-29",
+     "end": "2023-09-21",
+     "ann": 0.0,
+     "bench_ann": -0.1386
+    },
+    "best_roll250": {
+     "start": "2023-12-27",
+     "end": "2025-01-09",
+     "ann": 0.0,
+     "bench_ann": 0.171
+    },
+    "up_swings": [
+     {
+      "start": "2023-03-29",
+      "end": "2023-12-11",
+      "days": 172,
+      "ann": 0.0,
+      "total": 0.0
+     },
+     {
+      "start": "2023-12-27",
+      "end": "2026-12-24",
+      "days": 725,
+      "ann": 0.0,
+      "total": 0.0
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.1962,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.8608,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.7455,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.4972,
+    "name": "抖音2560战法·回踩缩量版",
+    "cost_100pct": {
+     "ann": -0.4972,
+     "is_ann": -0.746,
+     "oos_ann": 0.0,
+     "mdd": -0.982,
+     "sharpe": -2.467,
+     "trades": 453
+    },
+    "cost_0pct": {
+     "ann": -0.4977,
+     "is_ann": -0.7465,
+     "oos_ann": 0.0,
+     "mdd": -0.9824,
+     "sharpe": -2.181,
+     "trades": 503
+    },
+    "cost_50pct": {
+     "ann": -0.4956,
+     "is_ann": -0.7444,
+     "oos_ann": 0.0,
+     "mdd": -0.9818,
+     "sharpe": -2.211,
+     "trades": 470
+    },
+    "cost_200pct": {
+     "ann": -0.4936,
+     "is_ann": -0.7384,
+     "oos_ann": -0.015,
+     "mdd": -0.9809,
+     "sharpe": -2.465,
+     "trades": 405
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -49.77%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅0/1199为正，正收益窗口占比低"
+   ],
+   "rule": "前期站上MA25后缩量回踩MA25附近(|close/MA25−1|≤3%, vol<0.8×vol_ma5)；T+1开盘买入持有10日"
+  },
+  {
+   "id": "M01",
+   "name": "菜场大妈均值回归(MA5±2σ)",
+   "cat": "均值回归",
+   "src": "classic",
+   "verdict": "C",
+   "verdict_reason": "0次触发，规则不可交易，不存在正收益前提",
+   "base": {
+    "ann": 0.0,
+    "total": 0.0,
+    "mdd": 0.0,
+    "sharpe": 0.0,
+    "trades": 0,
+    "cost_drag_approx": 0.0
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 0,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2021-01-04",
+     "end": "2021-07-05",
+     "ann": 0.0,
+     "bench_ann": -0.0606
+    },
+    "best_roll250": {
+     "start": "2021-01-04",
+     "end": "2022-01-13",
+     "ann": 0.0,
+     "bench_ann": -0.0882
+    },
+    "up_swings": [
+     {
+      "start": "2021-01-04",
+      "end": "2026-12-24",
+      "days": 1449,
+      "ann": 0.0,
+      "total": 0.0
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": 0.0,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": 0.0,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": 0.0,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "note": "0次触发，无成本敏感性",
+    "base_ann": 0.0,
+    "cost_0pct": {
+     "ann": 0.0,
+     "trades": 0,
+     "is_ann": 0.0,
+     "oos_ann": 0.0
+    },
+    "cost_50pct": {
+     "ann": 0.0,
+     "trades": 0,
+     "is_ann": 0.0,
+     "oos_ann": 0.0
+    },
+    "cost_100pct": {
+     "ann": 0.0,
+     "trades": 0,
+     "is_ann": 0.0,
+     "oos_ann": 0.0
+    },
+    "cost_200pct": {
+     "ann": 0.0,
+     "trades": 0,
+     "is_ann": 0.0,
+     "oos_ann": 0.0
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "0次触发，无法评估收益条件"
+   ],
+   "rule": "收盘<MA5−2×Std5买入，触及MA5+2×Std5或持有5日卖出，止损−8%"
+  },
+  {
+   "id": "M02",
+   "name": "布林带下轨+RSI超卖回归",
+   "cat": "均值回归",
+   "src": "classic",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.4957,
+    "total": -0.9805,
+    "mdd": -0.9807,
+    "sharpe": -2.33,
+    "trades": 193,
+    "cost_drag_approx": 0.0483
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 24,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2022-06-06",
+     "end": "2022-11-29",
+     "ann": 0.0133,
+     "bench_ann": -0.1412
+    },
+    "best_roll250": {
+     "start": "2023-02-01",
+     "end": "2024-02-05",
+     "ann": 0.0,
+     "bench_ann": -0.235
+    },
+    "up_swings": [
+     {
+      "start": "2022-02-16",
+      "end": "2022-04-21",
+      "days": 45,
+      "ann": 0.0,
+      "total": 0.0
+     },
+     {
+      "start": "2023-02-01",
+      "end": "2024-06-03",
+      "days": 325,
+      "ann": 0.0,
+      "total": 0.0
+     },
+     {
+      "start": "2024-06-05",
+      "end": "2026-12-24",
+      "days": 622,
+      "ann": 0.0,
+      "total": 0.0
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.1041,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.138,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.744,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.4957,
+    "name": "布林带下轨+RSI超卖回归",
+    "cost_100pct": {
+     "ann": -0.4957,
+     "is_ann": -0.7431,
+     "oos_ann": -0.0052,
+     "mdd": -0.9807,
+     "sharpe": -2.33,
+     "trades": 193
+    },
+    "cost_0pct": {
+     "ann": -0.4974,
+     "is_ann": -0.7401,
+     "oos_ann": -0.0235,
+     "mdd": -0.9813,
+     "sharpe": -2.172,
+     "trades": 194
+    },
+    "cost_50pct": {
+     "ann": -0.4982,
+     "is_ann": -0.7378,
+     "oos_ann": -0.0354,
+     "mdd": -0.9814,
+     "sharpe": -2.302,
+     "trades": 211
+    },
+    "cost_200pct": {
+     "ann": -0.4986,
+     "is_ann": -0.7474,
+     "oos_ann": 0.0,
+     "mdd": -0.9811,
+     "sharpe": -2.311,
+     "trades": 174
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -49.74%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅0/1199为正，正收益窗口占比低"
+   ],
+   "rule": "收盘<MA20−2×Std20 且 RSI14<35；T+1开盘买入持有5日/止损−8%"
+  },
+  {
+   "id": "M03",
+   "name": "20日跌幅前20%短期反转",
+   "cat": "均值回归",
+   "src": "classic",
+   "verdict": "A",
+   "verdict_reason": "存在标准成本下可提前执行的正年化参数/筛选/状态条件",
+   "base": {
+    "ann": -0.0936,
+    "total": -0.4318,
+    "mdd": -0.6571,
+    "sharpe": -0.176,
+    "trades": 699,
+    "cost_drag_approx": 0.1748
+   },
+   "samples": {
+    "pos_years": [
+     "2021",
+     "2025"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 614,
+    "roll120_n": 1329,
+    "roll250_pos": 406,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2021-02-09",
+     "end": "2021-08-10",
+     "ann": 2.0618,
+     "bench_ann": -0.2195
+    },
+    "best_roll250": {
+     "start": "2021-02-05",
+     "end": "2022-02-23",
+     "ann": 0.8696,
+     "bench_ann": -0.1575
+    },
+    "up_swings": [
+     {
+      "start": "2021-02-08",
+      "end": "2022-01-04",
+      "days": 219,
+      "ann": 1.2031,
+      "total": 0.9804
+     },
+     {
+      "start": "2024-09-18",
+      "end": "2026-04-20",
+      "days": 382,
+      "ann": 0.4044,
+      "total": 0.6711
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "样本内 2021-01-04~2023-12-31（727交易日）年化 +5.03%",
+    "2021年 +59.54%",
+    "2025年 +26.19%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.4155,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.3994,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.0677,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.0936,
+    "name": "20日跌幅前20%短期反转",
+    "cost_100pct": {
+     "ann": -0.0936,
+     "is_ann": 0.0502,
+     "oos_ann": -0.2172,
+     "mdd": -0.6571,
+     "sharpe": -0.176,
+     "trades": 699
+    },
+    "cost_0pct": {
+     "ann": -0.058,
+     "is_ann": 0.0936,
+     "oos_ann": -0.1883,
+     "mdd": -0.6159,
+     "sharpe": -0.044,
+     "trades": 703
+    },
+    "cost_50pct": {
+     "ann": -0.0733,
+     "is_ann": 0.0754,
+     "oos_ann": -0.2011,
+     "mdd": -0.6373,
+     "sharpe": -0.102,
+     "trades": 701
+    },
+    "cost_200pct": {
+     "ann": -0.1322,
+     "is_ann": 0.0118,
+     "oos_ann": -0.2555,
+     "mdd": -0.7116,
+     "sharpe": -0.322,
+     "trades": 696
+    }
+   },
+   "ex_ante_conditions": [
+    {
+     "dim": "参数(窗口+调仓)",
+     "desc": "40日跌幅反转/10日调仓",
+     "ann": 0.1707,
+     "is_ann": 0.201,
+     "oos_ann": 0.1454,
+     "trades": 1057,
+     "mdd": -0.4112,
+     "sharpe": 0.654,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    },
+    {
+     "dim": "参数(窗口+调仓)",
+     "desc": "40日跌幅反转/20日调仓",
+     "ann": 0.0617,
+     "is_ann": 0.2412,
+     "oos_ann": -0.0892,
+     "trades": 625,
+     "mdd": -0.4887,
+     "sharpe": 0.347,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    },
+    {
+     "dim": "市场状态",
+     "desc": "20日跌幅前20%反转+沪深300>MA250才持仓",
+     "ann": 0.044,
+     "is_ann": 0.0782,
+     "oos_ann": 0.0106,
+     "trades": 541,
+     "mdd": -0.3435,
+     "sharpe": 0.315,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    },
+    {
+     "dim": "参数(窗口+调仓)",
+     "desc": "60日跌幅反转/10日调仓",
+     "ann": 0.0238,
+     "is_ann": 0.0739,
+     "oos_ann": -0.0188,
+     "trades": 958,
+     "mdd": -0.42,
+     "sharpe": 0.23,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    }
+   ],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -5.80%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅406/1199为正，正收益窗口占比低",
+    "样本内为正、样本外转负，存在过拟合/失效风险"
+   ],
+   "rule": "每20个交易日按过去20日跌幅排序，取流动性合格池中最跌的10只等权持有"
+  },
+  {
+   "id": "M04",
+   "name": "20日负乖离率回归(BIAS<-10%)",
+   "cat": "均值回归",
+   "src": "classic",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.5012,
+    "total": -0.9817,
+    "mdd": -0.9817,
+    "sharpe": -2.1,
+    "trades": 81,
+    "cost_drag_approx": 0.0203
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 14,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2021-05-31",
+     "end": "2021-11-25",
+     "ann": 0.0825,
+     "bench_ann": -0.1475
+    },
+    "best_roll250": {
+     "start": "2022-05-30",
+     "end": "2023-06-07",
+     "ann": 0.0,
+     "bench_ann": -0.0452
+    },
+    "up_swings": [
+     {
+      "start": "2021-05-31",
+      "end": "2022-05-09",
+      "days": 227,
+      "ann": 0.043,
+      "total": 0.0384
+     },
+     {
+      "start": "2022-05-30",
+      "end": "2026-12-24",
+      "days": 1112,
+      "ann": 0.0,
+      "total": 0.0
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": 0.0,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.1285,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.7496,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.5012,
+    "name": "20日负乖离率回归(BIAS<-10%)",
+    "cost_100pct": {
+     "ann": -0.5012,
+     "is_ann": -0.75,
+     "oos_ann": 0.0,
+     "mdd": -0.9817,
+     "sharpe": -2.1,
+     "trades": 81
+    },
+    "cost_0pct": {
+     "ann": -0.5038,
+     "is_ann": -0.7441,
+     "oos_ann": -0.0335,
+     "mdd": -0.9822,
+     "sharpe": -1.849,
+     "trades": 77
+    },
+    "cost_50pct": {
+     "ann": -0.5002,
+     "is_ann": -0.749,
+     "oos_ann": 0.0,
+     "mdd": -0.9815,
+     "sharpe": -2.039,
+     "trades": 88
+    },
+    "cost_200pct": {
+     "ann": -0.5032,
+     "is_ann": -0.752,
+     "oos_ann": 0.0,
+     "mdd": -0.9822,
+     "sharpe": -2.13,
+     "trades": 79
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -50.38%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅0/1199为正，正收益窗口占比低"
+   ],
+   "rule": "收盘/MA20−1<−10%且流动性达标；T+1开盘买入持有5日/止损−8%"
+  },
+  {
+   "id": "D01",
+   "name": "20日横截面动量前10",
+   "cat": "动量",
+   "src": "classic",
+   "verdict": "B",
+   "verdict_reason": "仅存在低成本前提、短周期窗口或少数年份的正收益，样本不足或依赖事后择时",
+   "base": {
+    "ann": -0.2612,
+    "total": -0.8247,
+    "mdd": -0.8485,
+    "sharpe": -0.714,
+    "trades": 585,
+    "cost_drag_approx": 0.1463
+   },
+   "samples": {
+    "pos_years": [
+     "2025"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 416,
+    "roll120_n": 1329,
+    "roll250_pos": 203,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2024-08-20",
+     "end": "2025-02-24",
+     "ann": 0.9826,
+     "bench_ann": 0.4829
+    },
+    "best_roll250": {
+     "start": "2024-02-05",
+     "end": "2025-02-25",
+     "ann": 0.4912,
+     "bench_ann": 0.2736
+    },
+    "up_swings": [
+     {
+      "start": "2024-02-05",
+      "end": "2024-10-31",
+      "days": 175,
+      "ann": 1.0798,
+      "total": 0.658
+     },
+     {
+      "start": "2021-03-09",
+      "end": "2021-09-13",
+      "days": 130,
+      "ann": 0.8935,
+      "total": 0.3866
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "2025年 +8.34%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.2095,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.624,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.3863,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.2612,
+    "name": "20日横截面动量前10",
+    "cost_100pct": {
+     "ann": -0.2612,
+     "is_ann": -0.3593,
+     "oos_ann": -0.1442,
+     "mdd": -0.8485,
+     "sharpe": -0.714,
+     "trades": 585
+    },
+    "cost_0pct": {
+     "ann": -0.2303,
+     "is_ann": -0.3342,
+     "oos_ann": -0.1066,
+     "mdd": -0.8299,
+     "sharpe": -0.56,
+     "trades": 602
+    },
+    "cost_50pct": {
+     "ann": -0.2335,
+     "is_ann": -0.3501,
+     "oos_ann": -0.092,
+     "mdd": -0.8312,
+     "sharpe": -0.58,
+     "trades": 594
+    },
+    "cost_200pct": {
+     "ann": -0.3003,
+     "is_ann": -0.3898,
+     "oos_ann": -0.1941,
+     "mdd": -0.8865,
+     "sharpe": -0.926,
+     "trades": 549
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -23.03%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅203/1199为正，正收益窗口占比低"
+   ],
+   "rule": "每20个交易日按过去20日涨幅排序取前10只等权持有"
+  },
+  {
+   "id": "D02",
+   "name": "中期动量(120日剔除近20日)",
+   "cat": "动量",
+   "src": "classic",
+   "verdict": "B",
+   "verdict_reason": "仅存在低成本前提、短周期窗口或少数年份的正收益，样本不足或依赖事后择时",
+   "base": {
+    "ann": -0.2022,
+    "total": -0.7272,
+    "mdd": -0.8366,
+    "sharpe": -0.651,
+    "trades": 474,
+    "cost_drag_approx": 0.1185
+   },
+   "samples": {
+    "pos_years": [
+     "2021",
+     "2025"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 291,
+    "roll120_n": 1329,
+    "roll250_pos": 307,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2021-03-24",
+     "end": "2021-09-15",
+     "ann": 2.0873,
+     "bench_ann": 0.0056
+    },
+    "best_roll250": {
+     "start": "2024-09-25",
+     "end": "2025-10-13",
+     "ann": 0.3781,
+     "bench_ann": 0.4038
+    },
+    "up_swings": [
+     {
+      "start": "2021-03-24",
+      "end": "2021-09-14",
+      "days": 120,
+      "ann": 2.1922,
+      "total": 0.73
+     },
+     {
+      "start": "2025-04-08",
+      "end": "2025-10-28",
+      "days": 136,
+      "ann": 1.1703,
+      "total": 0.5145
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "2021年 +24.97%",
+    "2025年 +19.52%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.4944,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.5655,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.3287,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.2022,
+    "name": "中期动量(120日剔除近20日)",
+    "cost_100pct": {
+     "ann": -0.2022,
+     "is_ann": -0.2463,
+     "oos_ann": -0.1496,
+     "mdd": -0.8366,
+     "sharpe": -0.651,
+     "trades": 474
+    },
+    "cost_0pct": {
+     "ann": -0.1896,
+     "is_ann": -0.2248,
+     "oos_ann": -0.1466,
+     "mdd": -0.8214,
+     "sharpe": -0.585,
+     "trades": 489
+    },
+    "cost_50pct": {
+     "ann": -0.1978,
+     "is_ann": -0.2328,
+     "oos_ann": -0.1558,
+     "mdd": -0.8329,
+     "sharpe": -0.634,
+     "trades": 480
+    },
+    "cost_200pct": {
+     "ann": -0.2082,
+     "is_ann": -0.2744,
+     "oos_ann": -0.1293,
+     "mdd": -0.8476,
+     "sharpe": -0.68,
+     "trades": 465
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -18.96%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅307/1199为正，正收益窗口占比低"
+   ],
+   "rule": "每20个交易日按 t−120 至 t−20 累计涨幅排序取前10只等权持有"
+  },
+  {
+   "id": "D03",
+   "name": "风险调整动量(20日收益/波动)",
+   "cat": "动量",
+   "src": "classic",
+   "verdict": "A",
+   "verdict_reason": "存在标准成本下可提前执行的正年化参数/筛选/状态条件",
+   "base": {
+    "ann": -0.1507,
+    "total": -0.6089,
+    "mdd": -0.7048,
+    "sharpe": -0.353,
+    "trades": 650,
+    "cost_drag_approx": 0.1625
+   },
+   "samples": {
+    "pos_years": [
+     "2021",
+     "2023",
+     "2025"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 573,
+    "roll120_n": 1329,
+    "roll250_pos": 504,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2025-07-16",
+     "end": "2026-01-12",
+     "ann": 1.0349,
+     "bench_ann": 0.5022
+    },
+    "best_roll250": {
+     "start": "2024-12-30",
+     "end": "2026-01-12",
+     "ann": 0.4357,
+     "bench_ann": 0.2381
+    },
+    "up_swings": [
+     {
+      "start": "2025-04-07",
+      "end": "2026-01-12",
+      "days": 189,
+      "ann": 0.8828,
+      "total": 0.6033
+     },
+     {
+      "start": "2021-03-10",
+      "end": "2022-01-06",
+      "days": 204,
+      "ann": 0.6489,
+      "total": 0.4961
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "2021年 +17.82%",
+    "2023年 +16.84%",
+    "2025年 +32.38%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": 0.1752,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.4579,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.2186,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.1507,
+    "name": "风险调整动量(20日收益/波动)",
+    "cost_100pct": {
+     "ann": -0.1507,
+     "is_ann": -0.2189,
+     "oos_ann": -0.0758,
+     "mdd": -0.7048,
+     "sharpe": -0.353,
+     "trades": 650
+    },
+    "cost_0pct": {
+     "ann": -0.1324,
+     "is_ann": -0.1992,
+     "oos_ann": -0.0594,
+     "mdd": -0.6745,
+     "sharpe": -0.282,
+     "trades": 657
+    },
+    "cost_50pct": {
+     "ann": -0.1445,
+     "is_ann": -0.2061,
+     "oos_ann": -0.0776,
+     "mdd": -0.6957,
+     "sharpe": -0.331,
+     "trades": 651
+    },
+    "cost_200pct": {
+     "ann": -0.2262,
+     "is_ann": -0.2783,
+     "oos_ann": -0.1702,
+     "mdd": -0.8143,
+     "sharpe": -0.687,
+     "trades": 616
+    }
+   },
+   "ex_ante_conditions": [
+    {
+     "dim": "市场状态",
+     "desc": "风险调整动量(20日收益/波动)+沪深300>MA250才持仓",
+     "ann": 0.0206,
+     "is_ann": 0.0665,
+     "oos_ann": -0.0237,
+     "trades": 525,
+     "mdd": -0.3856,
+     "sharpe": 0.206,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    }
+   ],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -13.24%，亏损不能归因于成本，信号本身在本区间无正 alpha"
+   ],
+   "rule": "每20个交易日按 20日收益/20日日收益波动率 排序取前10只等权持有"
+  },
+  {
+   "id": "D04",
+   "name": "大小盘二八轮动(20日动量+空仓)",
+   "cat": "动量",
+   "src": "classic",
+   "verdict": "A",
+   "verdict_reason": "存在标准成本下可提前执行的正年化参数/筛选/状态条件",
+   "base": {
+    "ann": -0.0417,
+    "total": -0.2171,
+    "mdd": -0.412,
+    "sharpe": -0.061,
+    "trades": 134,
+    "cost_drag_approx": 0.0335
+   },
+   "samples": {
+    "pos_years": [
+     "2021",
+     "2024",
+     "2025"
+    ],
+    "n_years": 6,
+    "is_days": 726,
+    "oos_days": 722,
+    "roll120_pos": 502,
+    "roll120_n": 1328,
+    "roll250_pos": 541,
+    "roll250_n": 1198,
+    "best_roll120": {
+     "start": "2025-04-10",
+     "end": "2025-10-09",
+     "ann": 1.6301,
+     "bench_ann": 0.7266
+    },
+    "best_roll250": {
+     "start": "2024-09-23",
+     "end": "2025-10-09",
+     "ann": 0.9008,
+     "bench_ann": 0.5326
+    },
+    "up_swings": [
+     {
+      "start": "2021-04-13",
+      "end": "2021-07-21",
+      "days": 68,
+      "ann": 1.6797,
+      "total": 0.2996
+     },
+     {
+      "start": "2024-09-25",
+      "end": "2025-10-09",
+      "days": 249,
+      "ann": 0.9263,
+      "total": 0.9064
+     },
+     {
+      "start": "2023-11-28",
+      "end": "2024-03-18",
+      "days": 73,
+      "ann": 0.5064,
+      "total": 0.1242
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "样本外 2024-01-01~2026-12-24（722交易日）年化 +0.20%",
+    "2021年 +4.09%",
+    "2024年 +11.35%",
+    "2025年 +27.01%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.0389,
+     "days": 289,
+     "share": 0.2
+    },
+    "bear": {
+     "ann": -0.16,
+     "days": 431,
+     "share": 0.298
+    },
+    "sideways": {
+     "ann": -0.0592,
+     "days": 728,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.0417,
+    "name": "大小盘二八轮动(20日动量+空仓)",
+    "cost_100pct": {
+     "ann": -0.0417,
+     "is_ann": -0.0832,
+     "oos_ann": 0.002,
+     "mdd": -0.412,
+     "sharpe": -0.061,
+     "trades": 134
+    },
+    "cost_0pct": {
+     "ann": 0.0159,
+     "is_ann": -0.037,
+     "oos_ann": 0.072,
+     "mdd": -0.3458,
+     "sharpe": 0.183,
+     "trades": 134
+    },
+    "cost_50pct": {
+     "ann": -0.0132,
+     "is_ann": -0.0604,
+     "oos_ann": 0.0367,
+     "mdd": -0.3784,
+     "sharpe": 0.061,
+     "trades": 134
+    },
+    "cost_200pct": {
+     "ann": -0.0715,
+     "is_ann": -0.1061,
+     "oos_ann": -0.0354,
+     "mdd": -0.4622,
+     "sharpe": -0.193,
+     "trades": 125
+    }
+   },
+   "ex_ante_conditions": [
+    {
+     "dim": "交易成本",
+     "desc": "成本降至标准的0%（佣金/滑点/印花税同比缩放）",
+     "ann": 0.0159,
+     "is_ann": -0.037,
+     "oos_ann": 0.072,
+     "trades": 134,
+     "mdd": -0.3458,
+     "sharpe": 0.183,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    },
+    {
+     "dim": "参数(动量窗口)",
+     "desc": "大小盘40日动量+空仓",
+     "ann": 0.0074,
+     "is_ann": -0.1081,
+     "oos_ann": 0.1385,
+     "trades": 77,
+     "mdd": -0.3854,
+     "sharpe": 0.144,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    }
+   ],
+   "limitations": [
+    "样本内为负、样本外为正，存在明显时段依赖，不能证明规则稳定有效"
+   ],
+   "rule": "每日收盘比较510300与159915过去20日涨幅，持有强者；两者均<0则空仓；T+1开盘切换"
+  },
+  {
+   "id": "A01",
+   "name": "配对价差回归(仅多低估腿)",
+   "cat": "统计套利",
+   "src": "classic",
+   "verdict": "B",
+   "verdict_reason": "全期仅9笔交易，样本量极小，无法认定为可复现正收益前提",
+   "base": {
+    "ann": -0.4782,
+    "total": -0.9763,
+    "mdd": -0.9765,
+    "sharpe": -2.074,
+    "trades": 9,
+    "cost_drag_approx": 0.0022
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 18,
+    "roll120_n": 1329,
+    "roll250_pos": 13,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2023-03-29",
+     "end": "2023-09-21",
+     "ann": 0.0193,
+     "bench_ann": -0.1386
+    },
+    "best_roll250": {
+     "start": "2023-03-29",
+     "end": "2024-04-11",
+     "ann": 0.0092,
+     "bench_ann": -0.1176
+    },
+    "up_swings": []
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.5091,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.5927,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.726,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.4782,
+    "name": "配对价差回归(仅多低估腿)",
+    "cost_100pct": {
+     "ann": -0.4782,
+     "is_ann": -0.7265,
+     "oos_ann": 0.0,
+     "mdd": -0.9765,
+     "sharpe": -2.074,
+     "trades": 9
+    },
+    "cost_0pct": {
+     "ann": -0.4842,
+     "is_ann": -0.7327,
+     "oos_ann": 0.0,
+     "mdd": -0.9781,
+     "sharpe": -2.734,
+     "trades": 8
+    },
+    "cost_50pct": {
+     "ann": -0.4767,
+     "is_ann": -0.725,
+     "oos_ann": 0.0,
+     "mdd": -0.9762,
+     "sharpe": -2.737,
+     "trades": 9
+    },
+    "cost_200pct": {
+     "ann": -0.4779,
+     "is_ann": -0.7262,
+     "oos_ann": 0.0,
+     "mdd": -0.9764,
+     "sharpe": -2.719,
+     "trades": 8
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -48.42%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅13/1199为正，正收益窗口占比低"
+   ],
+   "rule": "每月按60日收益相关性>0.85在流动性Top120中筛配对；log价差Z<−2时买入相对低估股，Z≥−0.5或持有20日卖出"
+  },
+  {
+   "id": "R01",
+   "name": "双均线+ATR波动率目标仓位",
+   "cat": "仓位与风控",
+   "src": "classic",
+   "verdict": "C",
+   "verdict_reason": "在标准成本、全部年度、样本内外及受控参数/成本扫描中均未出现明确正年化前提",
+   "base": {
+    "ann": -0.4295,
+    "total": -0.9603,
+    "mdd": -0.9604,
+    "sharpe": -2.046,
+    "trades": 2626,
+    "cost_drag_approx": 0.6565
+   },
+   "samples": {
+    "pos_years": [],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 3,
+    "roll120_n": 1329,
+    "roll250_pos": 0,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2026-06-04",
+     "end": "2026-11-30",
+     "ann": 0.0349,
+     "bench_ann": -0.2905
+    },
+    "best_roll250": {
+     "start": "2025-11-18",
+     "end": "2026-11-30",
+     "ann": -0.0189,
+     "bench_ann": -0.0833
+    },
+    "up_swings": [
+     {
+      "start": "2022-04-26",
+      "end": "2022-07-18",
+      "days": 56,
+      "ann": 1.2411,
+      "total": 0.1926
+     },
+     {
+      "start": "2025-11-07",
+      "end": "2026-03-19",
+      "days": 87,
+      "ann": 0.1298,
+      "total": 0.0425
+     },
+     {
+      "start": "2026-04-01",
+      "end": "2026-06-03",
+      "days": 42,
+      "ann": 0.0,
+      "total": 0.0
+     }
+    ]
+   },
+   "ex_post_windows": [],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.6971,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.7741,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.6694,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.4295,
+    "name": "双均线+ATR波动率目标仓位",
+    "cost_100pct": {
+     "ann": -0.4295,
+     "is_ann": -0.583,
+     "oos_ann": -0.2176,
+     "mdd": -0.9604,
+     "sharpe": -2.046,
+     "trades": 2626
+    },
+    "cost_0pct": {
+     "ann": -0.3238,
+     "is_ann": -0.384,
+     "oos_ann": -0.2551,
+     "mdd": -0.8993,
+     "sharpe": -1.011,
+     "trades": 4452
+    },
+    "cost_50pct": {
+     "ann": -0.4013,
+     "is_ann": -0.5036,
+     "oos_ann": -0.2751,
+     "mdd": -0.9485,
+     "sharpe": -1.627,
+     "trades": 3391
+    },
+    "cost_200pct": {
+     "ann": -0.4766,
+     "is_ann": -0.6683,
+     "oos_ann": -0.1714,
+     "mdd": -0.9758,
+     "sharpe": -2.785,
+     "trades": 1828
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -32.38%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "高换手（2626笔往返，估算累计成本拖累约65.6%），需核验成本前提",
+    "250日滚动窗口仅0/1199为正，正收益窗口占比低"
+   ],
+   "rule": "MA10>MA20且MA20>MA60候选按动量取前10；单股权重=min(10%,1.25%/(ATR20/close))；2×ATR跟踪止损"
+  },
+  {
+   "id": "R02",
+   "name": "大盘过滤+8%移动止盈",
+   "cat": "仓位与风控",
+   "src": "classic",
+   "verdict": "A",
+   "verdict_reason": "存在标准成本下可提前执行的正年化参数/筛选/状态条件",
+   "base": {
+    "ann": -0.1688,
+    "total": -0.6546,
+    "mdd": -0.736,
+    "sharpe": -0.687,
+    "trades": 2986,
+    "cost_drag_approx": 0.7465
+   },
+   "samples": {
+    "pos_years": [
+     "2024"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 369,
+    "roll120_n": 1329,
+    "roll250_pos": 301,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2024-05-24",
+     "end": "2024-11-20",
+     "ann": 0.8742,
+     "bench_ann": 0.3104
+    },
+    "best_roll250": {
+     "start": "2023-10-27",
+     "end": "2024-11-08",
+     "ann": 0.284,
+     "bench_ann": 0.1884
+    },
+    "up_swings": [
+     {
+      "start": "2024-07-31",
+      "end": "2024-11-08",
+      "days": 66,
+      "ann": 4.2136,
+      "total": 0.531
+     },
+     {
+      "start": "2025-10-17",
+      "end": "2026-01-12",
+      "days": 60,
+      "ann": 2.3399,
+      "total": 0.3262
+     },
+     {
+      "start": "2021-12-07",
+      "end": "2022-03-30",
+      "days": 76,
+      "ann": 1.6835,
+      "total": 0.3415
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "2024年 +9.39%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.2862,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.3531,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.3061,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.1688,
+    "name": "大盘过滤+8%移动止盈",
+    "cost_100pct": {
+     "ann": -0.1688,
+     "is_ann": -0.2841,
+     "oos_ann": -0.0255,
+     "mdd": -0.736,
+     "sharpe": -0.687,
+     "trades": 2986
+    },
+    "cost_0pct": {
+     "ann": 0.1519,
+     "is_ann": -0.1012,
+     "oos_ann": 0.4947,
+     "mdd": -0.499,
+     "sharpe": 0.661,
+     "trades": 3334
+    },
+    "cost_50pct": {
+     "ann": 0.0045,
+     "is_ann": -0.2041,
+     "oos_ann": 0.2829,
+     "mdd": -0.594,
+     "sharpe": 0.145,
+     "trades": 3258
+    },
+    "cost_200pct": {
+     "ann": -0.3599,
+     "is_ann": -0.455,
+     "oos_ann": -0.2422,
+     "mdd": -0.9256,
+     "sharpe": -2.349,
+     "trades": 1985
+    }
+   },
+   "ex_ante_conditions": [
+    {
+     "dim": "交易成本",
+     "desc": "成本降至标准的0%（佣金/滑点/印花税同比缩放）",
+     "ann": 0.1519,
+     "is_ann": -0.1012,
+     "oos_ann": 0.4947,
+     "trades": 3334,
+     "mdd": -0.499,
+     "sharpe": 0.661,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    },
+    {
+     "dim": "参数(止盈)",
+     "desc": "大盘MA20过滤+移动止盈None",
+     "ann": 0.0146,
+     "is_ann": -0.1892,
+     "oos_ann": 0.2835,
+     "trades": 1556,
+     "mdd": -0.5729,
+     "sharpe": 0.183,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    },
+    {
+     "dim": "交易成本",
+     "desc": "成本降至标准的50%（佣金/滑点/印花税同比缩放）",
+     "ann": 0.0045,
+     "is_ann": -0.2041,
+     "oos_ann": 0.2829,
+     "trades": 3258,
+     "mdd": -0.594,
+     "sharpe": 0.145,
+     "sample": "全区间1449交易日",
+     "ex_ante": true
+    }
+   ],
+   "limitations": [
+    "高换手（2986笔往返，估算累计成本拖累约74.7%），需核验成本前提",
+    "250日滚动窗口仅301/1199为正，正收益窗口占比低"
+   ],
+   "rule": "仅当510300>MA20时开仓；20日动量前10等权；持仓最高收盘回撤≥8%或跌破MA10则次日开盘卖出"
+  },
+  {
+   "id": "R03",
+   "name": "半凯利动态仓位+20日动量",
+   "cat": "仓位与风控",
+   "src": "classic",
+   "verdict": "B",
+   "verdict_reason": "仅存在低成本前提、短周期窗口或少数年份的正收益，样本不足或依赖事后择时",
+   "base": {
+    "ann": -0.0958,
+    "total": -0.4396,
+    "mdd": -0.4765,
+    "sharpe": -0.701,
+    "trades": 521,
+    "cost_drag_approx": 0.1303
+   },
+   "samples": {
+    "pos_years": [
+     "2023"
+    ],
+    "n_years": 6,
+    "is_days": 727,
+    "oos_days": 722,
+    "roll120_pos": 375,
+    "roll120_n": 1329,
+    "roll250_pos": 147,
+    "roll250_n": 1199,
+    "best_roll120": {
+     "start": "2024-08-21",
+     "end": "2025-02-25",
+     "ann": 0.4176,
+     "bench_ann": 0.4643
+    },
+    "best_roll250": {
+     "start": "2024-02-05",
+     "end": "2025-02-25",
+     "ann": 0.149,
+     "bench_ann": 0.2736
+    },
+    "up_swings": [
+     {
+      "start": "2024-02-05",
+      "end": "2024-05-09",
+      "days": 58,
+      "ann": 0.794,
+      "total": 0.1413
+     },
+     {
+      "start": "2024-08-27",
+      "end": "2025-02-25",
+      "days": 117,
+      "ann": 0.4559,
+      "total": 0.1888
+     },
+     {
+      "start": "2021-03-09",
+      "end": "2021-06-01",
+      "days": 57,
+      "ann": 0.2875,
+      "total": 0.0578
+     }
+    ]
+   },
+   "ex_post_windows": [
+    "2023年 +0.41%"
+   ],
+   "regime_segments": {
+    "bull": {
+     "ann": -0.1522,
+     "days": 289,
+     "share": 0.199
+    },
+    "bear": {
+     "ann": -0.2517,
+     "days": 431,
+     "share": 0.297
+    },
+    "sideways": {
+     "ann": -0.1602,
+     "days": 729,
+     "share": 0.503
+    }
+   },
+   "cost_sweep": {
+    "base_ann": -0.0958,
+    "name": "半凯利动态仓位+20日动量",
+    "cost_100pct": {
+     "ann": -0.0958,
+     "is_ann": -0.1049,
+     "oos_ann": -0.0856,
+     "mdd": -0.4765,
+     "sharpe": -0.701,
+     "trades": 521
+    },
+    "cost_0pct": {
+     "ann": -0.0679,
+     "is_ann": -0.086,
+     "oos_ann": -0.0483,
+     "mdd": -0.3986,
+     "sharpe": -0.453,
+     "trades": 537
+    },
+    "cost_50pct": {
+     "ann": -0.0819,
+     "is_ann": -0.0928,
+     "oos_ann": -0.0698,
+     "mdd": -0.4257,
+     "sharpe": -0.589,
+     "trades": 531
+    },
+    "cost_200pct": {
+     "ann": -0.1038,
+     "is_ann": -0.1238,
+     "oos_ann": -0.0827,
+     "mdd": -0.4812,
+     "sharpe": -0.902,
+     "trades": 502
+    }
+   },
+   "ex_ante_conditions": [],
+   "limitations": [
+    "即使把交易成本整体降为 0，全期年化仍为 -6.79%，亏损不能归因于成本，信号本身在本区间无正 alpha",
+    "250日滚动窗口仅147/1199为正，正收益窗口占比低"
+   ],
+   "rule": "20日动量前10；用最近60笔已平仓交易胜率p与盈亏比b按半凯利f=0.5×(b·p−q)/b动态缩放权重，限[3%,10%]"
+  }
+ ]
+}
