@@ -18,6 +18,7 @@
 import argparse
 import base64
 import hashlib
+import http.client
 import json
 import os
 import sys
@@ -51,19 +52,22 @@ def request(method, path, token, body=None, timeout=45):
         data = json.dumps(body, ensure_ascii=False).encode("utf-8")
         headers["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=data, headers=headers, method=method)
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            raw = resp.read()
-            return resp.status, json.loads(raw) if raw else None, dict(resp.headers)
-    except urllib.error.HTTPError as exc:
-        raw = exc.read().decode("utf-8", "replace")
+    for attempt in range(3):
         try:
-            msg = json.loads(raw).get("message", raw[:200])
-        except Exception:
-            msg = raw[:200]
-        raise GitHubError(exc.code, msg, url)
-    except urllib.error.URLError as exc:
-        raise GitHubError(0, str(exc.reason), url)
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                raw = resp.read()
+                return resp.status, json.loads(raw) if raw else None, dict(resp.headers)
+        except urllib.error.HTTPError as exc:
+            raw = exc.read().decode("utf-8", "replace")
+            try:
+                msg = json.loads(raw).get("message", raw[:200])
+            except Exception:
+                msg = raw[:200]
+            raise GitHubError(exc.code, msg, url)
+        except (http.client.IncompleteRead, ConnectionError, TimeoutError, urllib.error.URLError) as exc:
+            if attempt == 2:
+                raise GitHubError(0, str(exc), url)
+            time.sleep(1.5 * (attempt + 1))
 
 
 def git_blob_sha(data: bytes) -> str:
@@ -168,9 +172,18 @@ def main():
                             time.sleep(2 ** attempt)
                             continue
                         raise
-            # 回读校验
-            _, confirmed, _ = request("GET", f"{api_path}?ref={args.branch}", token)
-            remote_sha = confirmed.get("sha")
+            # 回读校验（GitHub Contents API 新写入偶发瞬时 404/不一致，重试确认）
+            confirmed = None
+            for attempt in range(4):
+                try:
+                    _, confirmed, _ = request("GET", f"{api_path}?ref={args.branch}", token)
+                    break
+                except GitHubError as e:
+                    if e.status in (404, 429, 500, 502, 503, 504) and attempt < 3:
+                        time.sleep(1.5 * (attempt + 1))
+                        continue
+                    raise
+            remote_sha = confirmed.get("sha") if isinstance(confirmed, dict) else None
             remote_size = confirmed.get("size")
             sha_ok = remote_sha == local_sha
             size_ok = remote_size == len(data)
@@ -181,7 +194,6 @@ def main():
         except GitHubError as exc:
             results.append((rel, "FAILED", False, local_sha, None, len(data), None))
             print(f"[{idx}/{len(files)}] FAILED {path}: {exc}", file=sys.stderr)
-            return 1
 
     # 列远端目录，确认无遗漏
     try:
@@ -198,8 +210,10 @@ def main():
     all_ok = all(r[2] for r in results)
     for rel, action, ok, lsha, rsha, lsize, rsize in results:
         print(f"  {rel}: {action}, sha={lsha[:12]}, {lsize}B, {'校验通过' if ok else '校验失败'}")
-    missing = [r[0] for r in results if os.path.basename(r[0]) not in remote_names]
-    print(f"远端目录条目数：{len(remote_names)}；目标文件在远端缺失：{missing if missing else '无'}")
+    # 根目录列表只含顶层条目：子目录文件以单文件回读 sha 为准，只需确认其顶层目录存在
+    missing = [r[0] for r in results
+               if (r[0].split("/", 1)[0] if "/" in r[0] else os.path.basename(r[0])) not in remote_names]
+    print(f"远端根目录条目数：{len(remote_names)}；目标文件在远端缺失：{missing if missing else '无'}")
     verdict = all_ok and not missing
     print(f"ALL_MATCH = {verdict}")
     return 0 if verdict else 1
