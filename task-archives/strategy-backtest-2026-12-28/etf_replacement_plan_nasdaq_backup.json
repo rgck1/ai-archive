@@ -1,0 +1,1142 @@
+[
+  {
+    "original": {
+      "code": "158000",
+      "name": "港股金融",
+      "first_date": "2026-08-26",
+      "last_date": "2026-12-25",
+      "days": 121,
+      "rows": 82
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158001",
+      "name": "价值嘉实",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158003",
+      "name": "港医嘉实",
+      "first_date": "2026-08-19",
+      "last_date": "2026-12-25",
+      "days": 128,
+      "rows": 87
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158005",
+      "name": "机械博时",
+      "first_date": "2026-08-24",
+      "last_date": "2026-12-25",
+      "days": 123,
+      "rows": 84
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158006",
+      "name": "化工博时",
+      "first_date": "2026-08-07",
+      "last_date": "2026-12-25",
+      "days": 140,
+      "rows": 95
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158008",
+      "name": "能源电池",
+      "first_date": "2026-08-28",
+      "last_date": "2026-12-25",
+      "days": 119,
+      "rows": 80
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158009",
+      "name": "航天南方",
+      "first_date": "2026-08-06",
+      "last_date": "2026-12-25",
+      "days": 141,
+      "rows": 96
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158010",
+      "name": "医疗嘉实",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "alternatives": [
+      {
+        "code": "159928",
+        "name": "消费ETF",
+        "type_match": 3,
+        "history_days": 4848,
+        "first_date": "2013-09-16",
+        "last_date": "2026-12-25",
+        "rows": 3227
+      },
+      {
+        "code": "159929",
+        "name": "医药ETF",
+        "type_match": 6,
+        "history_days": 4848,
+        "first_date": "2013-09-16",
+        "last_date": "2026-12-25",
+        "rows": 3227
+      },
+      {
+        "code": "159930",
+        "name": "能源ETF",
+        "type_match": 3,
+        "history_days": 4848,
+        "first_date": "2013-09-16",
+        "last_date": "2026-12-25",
+        "rows": 3223
+      },
+      {
+        "code": "159931",
+        "name": "金融ETF",
+        "type_match": 3,
+        "history_days": 4848,
+        "first_date": "2013-09-16",
+        "last_date": "2026-12-25",
+        "rows": 3223
+      },
+      {
+        "code": "512010",
+        "name": "医药ETF易方达",
+        "type_match": 4,
+        "history_days": 4806,
+        "first_date": "2013-10-28",
+        "last_date": "2026-12-25",
+        "rows": 3202
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158011",
+      "name": "国泰创软",
+      "first_date": "2026-09-04",
+      "last_date": "2026-12-25",
+      "days": 112,
+      "rows": 75
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158012",
+      "name": "云计算CS",
+      "first_date": "2026-08-20",
+      "last_date": "2026-12-25",
+      "days": 127,
+      "rows": 86
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158013",
+      "name": "航天E",
+      "first_date": "2026-09-07",
+      "last_date": "2026-12-25",
+      "days": 109,
+      "rows": 74
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158017",
+      "name": "化工E",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158019",
+      "name": "电池MW",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158022",
+      "name": "创综ETF",
+      "first_date": "2026-09-18",
+      "last_date": "2026-12-25",
+      "days": 98,
+      "rows": 65
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158023",
+      "name": "红利WJ",
+      "first_date": "2026-09-07",
+      "last_date": "2026-12-25",
+      "days": 109,
+      "rows": 74
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158025",
+      "name": "创成长PH",
+      "first_date": "2026-09-28",
+      "last_date": "2026-12-25",
+      "days": 88,
+      "rows": 60
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158026",
+      "name": "国证成长",
+      "first_date": "2026-09-23",
+      "last_date": "2026-12-25",
+      "days": 93,
+      "rows": 62
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158027",
+      "name": "工互联网",
+      "first_date": "2026-09-02",
+      "last_date": "2026-12-25",
+      "days": 114,
+      "rows": 77
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158028",
+      "name": "稀金招商",
+      "first_date": "2026-09-11",
+      "last_date": "2026-12-25",
+      "days": 105,
+      "rows": 70
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  },
+  {
+    "original": {
+      "code": "158030",
+      "name": "航天基金",
+      "first_date": "2026-10-09",
+      "last_date": "2026-12-25",
+      "days": 77,
+      "rows": 56
+    },
+    "alternatives": [
+      {
+        "code": "513100",
+        "name": "纳指ETF国泰",
+        "type_match": 4,
+        "history_days": 4972,
+        "first_date": "2013-05-15",
+        "last_date": "2026-12-25",
+        "rows": 3311
+      },
+      {
+        "code": "513500",
+        "name": "标普500ETF博时",
+        "type_match": 4,
+        "history_days": 4727,
+        "first_date": "2014-01-15",
+        "last_date": "2026-12-25",
+        "rows": 3147
+      },
+      {
+        "code": "513030",
+        "name": "德国ETF华安",
+        "type_match": 4,
+        "history_days": 4494,
+        "first_date": "2014-09-05",
+        "last_date": "2026-12-25",
+        "rows": 2989
+      },
+      {
+        "code": "513600",
+        "name": "恒生指数ETF南方",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2896
+      },
+      {
+        "code": "513660",
+        "name": "恒生ETF华夏",
+        "type_match": 4,
+        "history_days": 4351,
+        "first_date": "2015-01-26",
+        "last_date": "2026-12-25",
+        "rows": 2894
+      }
+    ]
+  }
+]
