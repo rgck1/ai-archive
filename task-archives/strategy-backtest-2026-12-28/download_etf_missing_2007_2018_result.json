@@ -1,0 +1,12 @@
+{
+  "data_type": "etf",
+  "target_period": "2007-2018",
+  "total_checked": 50,
+  "total_needed": 50,
+  "success": 50,
+  "skip": 0,
+  "empty": 0,
+  "fail": 0,
+  "elapsed_time": 121.59339380264282,
+  "timestamp": "2026-12-26T09:59:39.538458"
+}
