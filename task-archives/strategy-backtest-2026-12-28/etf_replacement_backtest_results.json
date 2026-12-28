@@ -1,0 +1,312 @@
+[
+  {
+    "original": {
+      "code": "158000",
+      "name": "港股金融ETF",
+      "first_date": "2026-08-26",
+      "last_date": "2026-12-25",
+      "days": 121,
+      "rows": 82
+    },
+    "alternatives": [
+      {
+        "code": "512880",
+        "name": "ETF 512880",
+        "first_date": "2016-08-08",
+        "last_date": "2026-12-25",
+        "days": 3791,
+        "rows": 2522
+      }
+    ],
+    "backtest": [
+      {
+        "code": "512880",
+        "name": "替代_512880",
+        "annual_return": -0.037115911094861676,
+        "max_drawdown": -0.408823529411766,
+        "trading_days": 970,
+        "is_original": false
+      }
+    ],
+    "test_period": "2020-01-01 至 2023-12-31"
+  },
+  {
+    "original": {
+      "code": "158001",
+      "name": "价值嘉实ETF",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "alternatives": [
+      {
+        "code": "515390",
+        "name": "ETF 515390",
+        "first_date": "2020-01-10",
+        "last_date": "2026-12-25",
+        "days": 2541,
+        "rows": 1687
+      }
+    ],
+    "backtest": [
+      {
+        "code": "515390",
+        "name": "替代_515390",
+        "annual_return": -0.016060382258186734,
+        "max_drawdown": -0.3707787732598185,
+        "trading_days": 964,
+        "is_original": false
+      }
+    ],
+    "test_period": "2020-01-01 至 2023-12-31"
+  },
+  {
+    "original": {
+      "code": "158005",
+      "name": "机械博时ETF",
+      "first_date": "2026-08-24",
+      "last_date": "2026-12-25",
+      "days": 123,
+      "rows": 84
+    },
+    "alternatives": [
+      {
+        "code": "512640",
+        "name": "ETF 512640",
+        "first_date": "2014-07-25",
+        "last_date": "2026-12-25",
+        "days": 4536,
+        "rows": 2757
+      }
+    ],
+    "backtest": [
+      {
+        "code": "512640",
+        "name": "替代_512640",
+        "annual_return": -0.053308732161559846,
+        "max_drawdown": -0.33418475947211723,
+        "trading_days": 968,
+        "is_original": false
+      }
+    ],
+    "test_period": "2020-01-01 至 2023-12-31"
+  },
+  {
+    "original": {
+      "code": "158006",
+      "name": "化工博时ETF",
+      "first_date": "2026-08-07",
+      "last_date": "2026-12-25",
+      "days": 140,
+      "rows": 95
+    },
+    "alternatives": [
+      {
+        "code": "512640",
+        "name": "ETF 512640",
+        "first_date": "2014-07-25",
+        "last_date": "2026-12-25",
+        "days": 4536,
+        "rows": 2757
+      }
+    ],
+    "backtest": [
+      {
+        "code": "512640",
+        "name": "替代_512640",
+        "annual_return": -0.053308732161559846,
+        "max_drawdown": -0.33418475947211723,
+        "trading_days": 968,
+        "is_original": false
+      }
+    ],
+    "test_period": "2020-01-01 至 2023-12-31"
+  },
+  {
+    "original": {
+      "code": "158008",
+      "name": "能源电池ETF",
+      "first_date": "2026-08-28",
+      "last_date": "2026-12-25",
+      "days": 119,
+      "rows": 80
+    },
+    "alternatives": [
+      {
+        "code": "515050",
+        "name": "ETF 515050",
+        "first_date": "2019-10-16",
+        "last_date": "2026-12-25",
+        "days": 2627,
+        "rows": 1748
+      }
+    ],
+    "backtest": [
+      {
+        "code": "515050",
+        "name": "替代_515050",
+        "annual_return": -0.026765375382008072,
+        "max_drawdown": -0.5120967741935476,
+        "trading_days": 970,
+        "is_original": false
+      }
+    ],
+    "test_period": "2020-01-01 至 2023-12-31"
+  },
+  {
+    "original": {
+      "code": "158009",
+      "name": "航天南方ETF",
+      "first_date": "2026-08-06",
+      "last_date": "2026-12-25",
+      "days": 141,
+      "rows": 96
+    },
+    "alternatives": [
+      {
+        "code": "515630",
+        "name": "ETF 515630",
+        "first_date": "2020-04-03",
+        "last_date": "2026-12-25",
+        "days": 2457,
+        "rows": 1633
+      }
+    ],
+    "backtest": [
+      {
+        "code": "515630",
+        "name": "替代_515630",
+        "annual_return": 0.01811512425403694,
+        "max_drawdown": -0.3656069364161833,
+        "trading_days": 910,
+        "is_original": false
+      }
+    ],
+    "test_period": "2020-01-01 至 2023-12-31"
+  },
+  {
+    "original": {
+      "code": "158010",
+      "name": "医疗嘉实ETF",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "alternatives": [
+      {
+        "code": "512660",
+        "name": "ETF 512660",
+        "first_date": "2016-08-08",
+        "last_date": "2026-12-25",
+        "days": 3791,
+        "rows": 2522
+      }
+    ],
+    "backtest": [
+      {
+        "code": "512660",
+        "name": "替代_512660",
+        "annual_return": 0.05646041089808618,
+        "max_drawdown": -0.41598915989159857,
+        "trading_days": 970,
+        "is_original": false
+      }
+    ],
+    "test_period": "2020-01-01 至 2023-12-31"
+  },
+  {
+    "original": {
+      "code": "158012",
+      "name": "云计算CS ETF",
+      "first_date": "2026-08-20",
+      "last_date": "2026-12-25",
+      "days": 127,
+      "rows": 86
+    },
+    "alternatives": [
+      {
+        "code": "159801",
+        "name": "跨境ETF 159801",
+        "first_date": "2020-02-18",
+        "last_date": "2026-12-25",
+        "days": 2502,
+        "rows": 1666
+      }
+    ],
+    "backtest": [
+      {
+        "code": "159801",
+        "name": "替代_159801",
+        "annual_return": -0.054859492929842824,
+        "max_drawdown": -0.5104052573932091,
+        "trading_days": 943,
+        "is_original": false
+      }
+    ],
+    "test_period": "2020-01-01 至 2023-12-31"
+  },
+  {
+    "original": {
+      "code": "158013",
+      "name": "航天E ETF",
+      "first_date": "2026-09-07",
+      "last_date": "2026-12-25",
+      "days": 109,
+      "rows": 74
+    },
+    "alternatives": [
+      {
+        "code": "515630",
+        "name": "ETF 515630",
+        "first_date": "2020-04-03",
+        "last_date": "2026-12-25",
+        "days": 2457,
+        "rows": 1633
+      }
+    ],
+    "backtest": [
+      {
+        "code": "515630",
+        "name": "替代_515630",
+        "annual_return": 0.01811512425403694,
+        "max_drawdown": -0.3656069364161833,
+        "trading_days": 910,
+        "is_original": false
+      }
+    ],
+    "test_period": "2020-01-01 至 2023-12-31"
+  },
+  {
+    "original": {
+      "code": "158017",
+      "name": "化工E ETF",
+      "first_date": "2026-08-27",
+      "last_date": "2026-12-25",
+      "days": 120,
+      "rows": 81
+    },
+    "alternatives": [
+      {
+        "code": "512640",
+        "name": "ETF 512640",
+        "first_date": "2014-07-25",
+        "last_date": "2026-12-25",
+        "days": 4536,
+        "rows": 2757
+      }
+    ],
+    "backtest": [
+      {
+        "code": "512640",
+        "name": "替代_512640",
+        "annual_return": -0.053308732161559846,
+        "max_drawdown": -0.33418475947211723,
+        "trading_days": 968,
+        "is_original": false
+      }
+    ],
+    "test_period": "2020-01-01 至 2023-12-31"
+  }
+]
