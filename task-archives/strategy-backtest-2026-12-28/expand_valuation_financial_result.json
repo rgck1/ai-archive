@@ -1,0 +1,12 @@
+{
+  "val_ok": 2655,
+  "val_skip": 0,
+  "val_fail": 0,
+  "fin_ok": 2682,
+  "fin_skip": 0,
+  "fin_fail": 21,
+  "pool": 2817,
+  "valuation_files": 2817,
+  "financial_codes": 2796,
+  "elapsed_sec": 1625.1
+}
