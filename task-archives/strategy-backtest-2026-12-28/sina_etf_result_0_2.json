@@ -1,0 +1,15 @@
+{
+  "kind": "etf",
+  "shard": "0/2",
+  "time": "2026-12-22 22:48:06",
+  "total": 878,
+  "stats": {
+    "ok": 395,
+    "skip": 483,
+    "empty": 0,
+    "fail": 0
+  },
+  "fail_codes": [],
+  "elapsed": 150.2,
+  "datalen": 1500
+}
