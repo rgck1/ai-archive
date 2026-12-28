@@ -1,0 +1,56 @@
+{
+ "universe_size": 3193,
+ "delisted_total": 377,
+ "delisted_sh": 163,
+ "delisted_sz": 214,
+ "delisted_with_local_data": 0,
+ "delisted_missing_local_data": 371,
+ "missing_ratio_vs_pool": 0.11619166927654244,
+ "scenarios": {
+  "S04": {
+   "悲观": {
+    "base_ann": 0.5446,
+    "annual_drag": 0.021,
+    "adjusted_ann": 0.5236,
+    "still_positive": true
+   },
+   "中性": {
+    "base_ann": 0.5446,
+    "annual_drag": 0.012,
+    "adjusted_ann": 0.5326,
+    "still_positive": true
+   },
+   "乐观": {
+    "base_ann": 0.5446,
+    "annual_drag": 0.005,
+    "adjusted_ann": 0.5396,
+    "still_positive": true
+   }
+  },
+  "S05": {
+   "悲观": {
+    "base_ann": 0.498,
+    "annual_drag": 0.021,
+    "adjusted_ann": 0.477,
+    "still_positive": true
+   },
+   "中性": {
+    "base_ann": 0.498,
+    "annual_drag": 0.012,
+    "adjusted_ann": 0.486,
+    "still_positive": true
+   },
+   "乐观": {
+    "base_ann": 0.498,
+    "annual_drag": 0.005,
+    "adjusted_ann": 0.493,
+    "still_positive": true
+   }
+  }
+ },
+ "notes": [
+  "本地日线池不含退市股行情，因此小市值轮动在历史上无法买入已退市股票",
+  "退市股的缺失会系统性抬高小市值策略的回测收益（幸存者偏差）",
+  "三档情景按 A 股主板历史年均退市率与退市股平均跌幅估算对组合年化的拖累"
+ ]
+}
