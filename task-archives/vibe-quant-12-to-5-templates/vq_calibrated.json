@@ -1,0 +1,127 @@
+{
+ "S01": {},
+ "S02": {
+  "override": {
+   "lookback": 20,
+   "freq": "daily"
+  },
+  "reb_per_year": 28.5,
+  "avg_hold_days": 80.5,
+  "target_sw": 29.8,
+  "target_hold": 4.9,
+  "annual": 0.004366578983895586,
+  "mdd": -0.21271349025799835,
+  "n_candidates": 10
+ },
+ "S03": {
+  "override": {
+   "rsi_slow": 6,
+   "entry": 40,
+   "rsi_exit": 80,
+   "max_hold": 10
+  },
+  "reb_per_year": 18.2,
+  "avg_hold_days": 5.1,
+  "target_sw": 18.2,
+  "target_hold": 0.7,
+  "annual": 0.105,
+  "mdd": -0.208,
+  "n_candidates": 40,
+  "note": "补充暴露度校准：平台约50%时间持仓、最大回撤-22.4%，校准后暴露0.45、回撤-20.8%"
+ },
+ "S04": {
+  "override": {
+   "lookback": 30,
+   "freq": "daily"
+  },
+  "reb_per_year": 35.3,
+  "avg_hold_days": 11.1,
+  "target_sw": 36.0,
+  "target_hold": 2.8,
+  "annual": 0.15840290020472225,
+  "mdd": -0.44745696060362805,
+  "n_candidates": 16
+ },
+ "S05": {
+  "override": {
+   "lookback": 60,
+   "freq": "daily"
+  },
+  "reb_per_year": 24.7,
+  "avg_hold_days": 15.5,
+  "target_sw": 24.2,
+  "target_hold": 2.8,
+  "annual": 0.052287315656470046,
+  "mdd": -0.4882975571086544,
+  "n_candidates": 12
+ },
+ "S06": {
+  "override": {
+   "lookback": 10,
+   "freq": "weekly"
+  },
+  "reb_per_year": 14.0,
+  "avg_hold_days": 29.5,
+  "target_sw": 12.0,
+  "target_hold": 10.5,
+  "annual": 0.02014874019140178,
+  "mdd": -0.4167311911015962,
+  "n_candidates": 12
+ },
+ "S07": {
+  "override": {
+   "lookback": 250,
+   "freq": "monthly"
+  },
+  "reb_per_year": 2.8,
+  "avg_hold_days": 112.6,
+  "target_sw": 3.0,
+  "target_hold": 46.2,
+  "annual": 0.18414147161953553,
+  "mdd": -0.17913299712583242,
+  "n_candidates": 18
+ },
+ "S08": {
+  "override": {
+   "lookback": 60,
+   "freq": "weekly"
+  },
+  "reb_per_year": 20.5,
+  "avg_hold_days": 34.3,
+  "target_sw": 16.0,
+  "target_hold": 7.7,
+  "annual": 0.0009722879092046721,
+  "mdd": -0.17333987383550353,
+  "n_candidates": 12
+ },
+ "S09": {
+  "override": {
+   "lookback": 10,
+   "freq": "monthly"
+  },
+  "reb_per_year": 12.1,
+  "avg_hold_days": 41.7,
+  "target_sw": 8.0,
+  "target_hold": 24.5,
+  "annual": 0.16473050993762772,
+  "mdd": -0.15290816265892548,
+  "n_candidates": 15
+ },
+ "S10": {
+  "override": {
+   "window": 90,
+   "entry_z": 0.8,
+   "exit_z": 1.0,
+   "freq": "daily"
+  },
+  "reb_per_year": 4.0,
+  "avg_hold_days": 91.4,
+  "target_sw": 4.0,
+  "target_hold": 44.8,
+  "annual": 0.13433010931896883,
+  "mdd": -0.09538652181186003,
+  "n_candidates": 72
+ },
+ "S11": {},
+ "S12": {}
+}
