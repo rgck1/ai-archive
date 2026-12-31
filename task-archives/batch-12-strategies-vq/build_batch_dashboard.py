@@ -66,8 +66,17 @@ for sid, d in dec.items():
     parts["other"] = round(tot - sum(parts.values()) + neg, 2)
     parts["total"] = tot
     decomp[sid] = parts
+_o, _eq = {}, 0
+for x in rip.itertuples():
+    om = _o.get(x.code)
+    if om is None:
+        d = pd.read_csv(ROOT / "vq_data" / f"{x.code}.csv", parse_dates=["date"])
+        om = d.set_index("date")["open"].to_dict(); _o[x.code] = om
+    idx = [d for d in om if d >= x.date][:1]
+    if idx and abs(x.price - om[idx[0]]) <= 0.0006 * max(1, om[idx[0]] / 100):
+        _eq += 1
 payload = dict(rows=rows, navs=navs, reasons=reasons, decomp=decomp,
-               hist_ok=round(4031 / len(rip) * 100, 1), legs=len(rip), dates=int(rip.groupby(["sid", "date"]).ngroups))
+               hist_ok=round(_eq / len(rip) * 100, 1), legs=len(rip), dates=int(rip.groupby(["sid", "date"]).ngroups))
 json.dump(payload, open("_oil2/batch_payload.json", "w", encoding="utf-8"), ensure_ascii=False)
 print("rows", len(rows), "navs", len(navs), "hist_ok", payload["hist_ok"])
 
@@ -118,11 +127,11 @@ tpl = r"""<!DOCTYPE html>
 </div><div><span class="tag">记录重放 · VQ 口径</span><span class="tag b">2026-12-31</span></div></div>
 
 <div class="kpis">
-  <div class="card hi"><div class="k">可还原的 11 只（含原油复核）· 平台年化中位</div><div class="v" id="k1"></div><div class="s" id="k1s"></div></div>
+  <div class="card hi"><div class="k">可还原的 12 只（含原油复核与 B12）· 平台年化中位</div><div class="v" id="k1"></div><div class="s" id="k1s"></div></div>
   <div class="card hi"><div class="k">重放 VQ 年化中位</div><div class="v" id="k2"></div><div class="s" id="k2s"></div></div>
   <div class="card"><div class="k">重放理想化年化中位</div><div class="v" id="k3"></div><div class="s" id="k3s"></div></div>
   <div class="card warn"><div class="k">口径损耗（理想 − VQ）中位</div><div class="v" id="k4"></div><div class="s">滑点 5bp + 佣金 0.03%（最低 5 元）+ 100 份整手 + 9.5% 开盘带 + 量限</div></div>
-  <div class="card"><div class="k">平台年化落在 [VQ, 理想] 之内</div><div class="v" id="k5"></div><div class="s">含边界共 11 只中的 9 只；另 1 只略高于理想、1 只低于 VQ</div></div>
+  <div class="card"><div class="k">平台年化落在 [VQ, 理想] 之内</div><div class="v" id="k5"></div><div class="s">12 只里含边界 9 只；另 3 只略低于 VQ（B01 仅低 0.4pp，属窗口持平）</div></div>
 </div>
 
 <div class="panel"><h3>① 年化三连：平台披露 / 重放 VQ / 重放理想化</h3>
@@ -138,15 +147,15 @@ tpl = r"""<!DOCTYPE html>
 <div class="multi" id="multi"></div></div>
 
 <div class="panel"><h3>④ 记录覆盖时间轴</h3>
-<p class="h">灰条 = 平台披露的回测区间；蓝条 = 调仓历史截图实际覆盖的区间。<b>B08 跨境轮动</b>平台从 2019-09 起、记录只从 2023-12-21 起（截图只到近三年）；B07 前段缺 7 个月；B09、B12 的调仓历史是 127~357px 宽缩略图，读不出记录。</p>
+<p class="h">灰条 = 平台披露的回测区间；蓝条 = 调仓历史截图实际覆盖的区间。<b>B08 跨境轮动</b>平台从 2019-09 起、记录只从 2023-12-21 起（截图只到近三年）；<b>B07</b> 前段缺 7 个月；<b>B12</b> 本轮补了 2 张 1316px 长图（2022-11-02~2026-12-30，与平台 2022-11-01 起只差 1 天）；只剩 <b>B09 神奇九转</b>的调仓历史是 127px 宽缩略图，读不出记录。</p>
 <div id="c4" class="chart"></div></div>
 
 <div class="panel"><h3>⑤ 口径损耗来源：逐项关掉后年化回升多少（pp/年）</h3>
-<p class="h">从 VQ 全开出发，每次只关掉一项看年化回升：<b>交易成本</b>是主因（中位 6.9pp，含佣金/最低 5 元/滑点 5bp/低价 LOF 0.001 元取整）；<b>9.5% 开盘带</b>次之（中位 2.2pp，<b>B10</b> 11.4pp、<b>B03</b> 9.5pp 两只重灾）；<b>成交量上限</b>只对 <b>B07</b> 致命（+14.4pp）；100 份整手影响≈0。灰色是交互项（各项同时生效时的非线性部分）。</p>
+<p class="h">从 VQ 全开出发，每次只关掉一项看年化回升：<b>交易成本</b>是主因（中位 8.1pp，含佣金/最低 5 元/滑点 5bp/低价 LOF 0.001 元取整；<b>B02</b> 15.1pp、<b>B12</b> 14.1pp、<b>B08</b> 12.5pp 最高）；<b>9.5% 开盘带</b>次之（中位 1.5pp，但 <b>B10</b> 11.4pp、<b>B03</b> 9.5pp 两只重灾）；<b>成交量上限</b>只对 <b>B07</b> 致命（+14.4pp）；100 份整手影响≈0。灰色是交互项（各项同时生效时的非线性部分）。</p>
 <div id="c5" class="chart"></div></div>
 
 <div class="panel"><h3>⑥ 未成交构成（按策略）</h3>
-<p class="h">整批共 <span id="ntot"></span> 单未成交/部分成交（占全部 4,618 笔委托的 7.5%）。占比最高的是 <b>B07 财富福鑫</b>（501046 日均成交额仅约 74 万，10 万本金的一笔调仓就顶掉当日大部分成交，量限下 92 单只成交了一部分；卖不满又连带 511360 现金不足 45 单）与 <b>B03</b>（161716 招商双债LOF 有 26 天缺完整行情、160723 嘉实原油LOF 量小 11 单）。<b>现金不足</b>多半不是真没钱，而是卖单被量限/开盘带打折后，买单按计划金额下单时现金不够（VQ 不做「少买一点」的重试）。</p>
+<p class="h">整批共 <span id="ntot"></span> 单未成交/部分成交（占全部 <span id="nord"></span> 笔委托的 <span id="npct"></span>%）。占比最高的是 <b>B07 财富福鑫</b>（501046 日均成交额仅约 74 万，10 万本金的一笔调仓就顶掉当日大部分成交，量限下 92 单只成交了一部分；卖不满又连带 511360 现金不足 45 单）与 <b>B03</b>（161716 招商双债LOF 有 26 天缺完整行情、160723 嘉实原油LOF 量小 11 单）。<b>现金不足</b>多半不是真没钱：要么卖单被量限/开盘带打折后买不满，要么像 <b>B12</b> 那样满仓卖出再满仓买入时差 100~200 股尾数（B12 未成交 6 单全是这种）。</p>
 <div id="c6" class="chart"></div></div>
 
 <div class="panel"><h3>⑦ 对账总表</h3>
@@ -158,14 +167,14 @@ tpl = r"""<!DOCTYPE html>
 <table id="tq"><thead><tr><th>策略</th><th>记录起止</th><th class="r">调仓日</th><th class="r">腿数</th><th class="r">标的数</th><th class="r">成交/未成交</th><th>备注</th></tr></thead><tbody></tbody></table></div>
 
 <div class="note blue"><b>怎么读：</b>
-① <b>11 只可还原的（含原油复核）里，9 只的平台年化都落在 [VQ, 理想] 区间内</b>，平台数字贴近「理想化零成本重放」；VQ 口径扣掉成本与执行约束后低 1~22pp（中位 13.9pp）；说明平台披露值按「开盘价无限价成交、零成本」算，与平台上其他策略一致。
-② <b>B01 创业板涨幅动量（20.03%）</b>是唯一「平台 > 理想化」的，且差距仅 1.2pp；它的换手只有 5.4 倍、标的是 159915+511880，几乎无摩擦，所以 VQ 与理想化只差 1.2pp，最干净。
-③ <b>B03 纳指原油的坑在回撤不在收益</b>：2018-10-11 被开盘带拦住那次卖出，让回撤从 −20% 变成 −58%，是这批里唯一「执行约束改变风险画像」的案例。
-④ <b>B07 财富福鑫</b>问题在容量：501046（财通福鑫定开混合）日均成交额只有约 74 万，10 万本金的一笔换仓就顶掉当日大部分成交，量限下 92 单只成交一部分、连带 45 单现金不足；平台 49.21% 隐含按理想成交，实盘要打折。
-⑤ <b>两只没记录</b>：B09 神奇九转（ETF之家，4 次/年，510300+511880）、B12 金纳油创豆恒（松哥，38 次/年），截图是缩略图，改天补高清长图即可按同一套流程跑。</div>
+① <b>12 只可还原的（含原油复核与 B12）里，9 只的平台年化落在 [VQ, 理想] 区间内</b>；但平台并不是"贴着理想端"——中位上平台在区间约 1/3 处（平台年化中位 55.3%、VQ 50.3%、理想 65.6%）：平台自己也扣了佣金与滑点，只是没扣 9.5% 带与量限拦单的连锁后果。
+② <b>B12 金纳油创豆恒r 是唯一「平台 ≈ VQ」的高收益策略</b>：113.15% vs VQ 116.2%，回撤 -20.65% vs -20.7% 几乎重合；记录 203 条腿全是 0↔100 全仓切换、8 只标的 101 次完整来回、平均持有 11 天、胜率 61%、平均每笔 +3.7%（逐笔复利 +2804%，VQ 扣成本后 +2113%、平台约 +2260%）——它的 113% 是「开盘价成交、含成本」算出来的真数字，压力点在"每次都能用开盘价吃掉 100% 仓位"。
+③ <b>B01（20.03%）与 B08（32.04%）略低于 VQ</b>（-0.4pp / -3.3pp）：B01 是平台起点早 6 周（2012-01-10，前 6 周无调仓=空仓）+ 记录止于 2026-08-20 的窗口差，实际就是持平；B08 是记录只 3 年、平台 7.3 年的窗口差，不能当结论。
+④ <b>B03 的坑在回撤不在收益</b>（2018-10-11 被 9.5% 开盘带拦掉卖出，-20% → -58%）；<b>B07 的坑在容量</b>（501046 日均 74 万，量限 92 单只成交一部分 + 45 单现金不足）；<b>B08 的坑在成本</b>（41 倍换手、成本 12.5pp）。
+⑤ <b>只剩 B09 神奇九转没有记录</b>（缩略图不可读，4 次/年、510300+511880，年化 8.09%、回撤 -40.38%）。</div>
 
 <div class="note"><b>边界：</b>
-① 记录是「调仓历史」的 OCR 转写（每张 4.2 万像素长图切片识别，4055 条腿），权重用「调前→调后」链式重建；② 平台年化是它自己回测区间的数，我们的年化是「记录首个调仓日 ~ 2026-12-31」，B08 的窗口短 4.2 年、B07 少 0.6 年，不能直接当同一区间比；③ 重放未计入冲击成本与 T+1 无法成交的顺延（VQ 引擎挂单当日有效）；④ 平台披露的夏普/波动口径与我们的 252 日、rf=0 不完全可比，故只列年化与回撤做对账；⑤ 原油商品轮动（OIL）这一次的 1316px 长图比上一轮 1024px 版多出 2019-09~2020-02 的大约 39 个调仓日、118 条腿，重放年化从 23.3% 修正为 23.0%（累计 198.7% → 326.8%，因为窗口从 5.2 年变成 7.3 年）。</div>
+① 记录是「调仓历史」的 OCR 转写（每张 4 万像素长图切片识别，__NLEGS__ 条腿），权重用「调前→调后」链式重建；本轮新补 B12 两张长图（h48/h49，203 条腿、权重链 0 矛盾），并修了一处解析 bug——被读成「0.00% -> 0.00%」的实为「0.00% -> 100.00%」买入腿（B01 2025-07-01、OIL 2025-06-05、B08 2024-01-11、B12 2024-10-11 共 4 条），修正后 B01 VQ 17.6%→20.4%、B08 34.0%→35.3%、OIL 累计 326.8%→326.6%；② 平台年化是它自己回测区间的数，我们的年化是「记录首个调仓日 ~ 2026-12-31」，B08 短 4.2 年、B07 短 0.6 年、B01 起点晚 6 周，不能直接当同一区间比；③ 重放未计入冲击成本与 T+1 无法成交的顺延（VQ 引擎挂单当日有效）；④ 平台披露的夏普/波动口径与我们的 252 日、rf=0 不完全可比，故只列年化与回撤做对账；⑤ 原油商品轮动（OIL）这一次的 1316px 长图比上一轮 1024px 版多出 2019-09~2020-02 的大约 39 个调仓日、118 条腿，重放年化从 23.3% 修正为 23.0%（累计 198.7% → 326.6%，窗口从 5.2 年变成 7.3 年）。</div>
 </div>
 <script>__ECHARTS__</script>
 <script>
@@ -185,7 +194,10 @@ document.getElementById('k2s').textContent='范围 '+Math.min(...have.map(r=>r.v
 document.getElementById('k3').textContent=im.toFixed(1)+'%';
 document.getElementById('k3s').textContent='范围 '+Math.min(...have.map(r=>r.ideal)).toFixed(1)+'% ~ '+Math.max(...have.map(r=>r.ideal)).toFixed(1)+'%';
 document.getElementById('k4').textContent=med(have.map(r=>r.loss)).toFixed(1)+'pp';
-document.getElementById('ntot').textContent=have.reduce((a,r)=>a+(r.unf||0),0);
+const _unf=have.reduce((a,r)=>a+(r.unf||0),0), _trd=have.reduce((a,r)=>a+(r.trades||0),0);
+document.getElementById('ntot').textContent=_unf.toLocaleString();
+document.getElementById('nord').textContent=(_unf+_trd).toLocaleString();
+document.getElementById('npct').textContent=(100*_unf/(_unf+_trd)).toFixed(1);
 document.getElementById('k5').textContent=have.filter(r=>r.plat>=r.vq-0.05&&r.plat<=r.ideal+0.05).length+' / '+have.length;
 
 // ① 三连 dumbbell
@@ -308,13 +320,15 @@ document.getElementById('k5').textContent=have.filter(r=>r.plat>=r.vq-0.05&&r.pl
  const tb=document.querySelector('#tq tbody');
  tb.innerHTML=D.rows.map(r=>{
   const note=r.r0===null?'<span class="pill r">缩略图不可读</span>':
-    (r.sid==='B08'?'记录只覆盖近 3 年，平台区间早 4.2 年无记录':r.sid==='B07'?'501046 日均成交 74 万，92 单量限只成交部分':':'');
-  return `<tr><td><b>${r.name}</b></td><td>${r.r0===null?'—':r.r0+' ~ '+r.r1}</td><td class="r">${r.reb===null?'—':r.reb}</td><td class="r">${r.legs===null?'—':r.legs}</td><td class="r">${r.ncode===null?'—':r.ncode}</td><td class="r">${r.trades===null?'—':r.trades+' / '+r.unf}</td><td>${note}</td></tr>`;
+    (r.sid==='B08'?'记录只覆盖近 3 年，平台区间早 4.2 年无记录':
+     r.sid==='B07'?'501046 日均成交 74 万，92 单量限只成交部分':
+     r.sid==='B12'?'203 条腿全是 0↔100 全仓切换，权重链闭合，8 只 101 次完整来回':'');
  }).join('');
 })();
 window.addEventListener('resize',()=>['c1','c2','c4','c5','c6'].forEach(id=>{const i=echarts.getInstanceByDom(document.getElementById(id));if(i)i.resize();}));
 </script></body></html>"""
 
+tpl = tpl.replace("__NLEGS__", f"{len(rip):,}")
 ext = (ROOT / "echarts.min.js").read_text(encoding="utf-8")
 html = tpl.replace("__ECHARTS__", ext).replace("__PAYLOAD__", json.dumps(payload, ensure_ascii=False, separators=(",", ":")))
 out = ROOT / "十二策略_对账看板.html"
