@@ -21,6 +21,7 @@ def canon(raw):
 
 
 df.loc[df.name == "豆ETF华夏", "name"] = "豆粕ETF华夏"
+df.loc[df.name == "豆粮ETF华夏", "name"] = "豆粕ETF华夏"
 df["cname"] = df.name.map(canon)
 miss = df[df.cname.isna()]
 print("unmatched rows", len(miss))
