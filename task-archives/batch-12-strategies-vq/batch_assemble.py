@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """合并记录：img→策略 映射、去重叠、价格核对（对当日开盘价）"""
+import re
 import pandas as pd
 import numpy as np
 from pathlib import Path
@@ -10,7 +11,7 @@ GROUP = {
     "B01": ["h05"], "B02": ["h07", "h08", "h09"], "B03": ["h11", "h12", "h13"],
     "B04": ["h15", "h16"], "B05": ["h19", "h20"], "B06": ["h23", "h24"],
     "B07": ["h27", "h28"], "B08": ["h31", "h32", "h33", "h34", "h35"],
-    "B09": [], "B10": ["h40", "h41"], "B11": ["h44", "h45"], "B12": [],
+    "B09": [], "B10": ["h40", "h41"], "B11": ["h44", "h45"], "B12": ["h48", "h49"],
 }
 IMG2SID = {img: sid for sid, imgs in GROUP.items() for img in imgs}
 
@@ -47,6 +48,18 @@ for i, r in df.iterrows():
     o = om[idx[0]]
     if r.price is None or np.isnan(r.price) or not (0.9 * o <= r.price <= 1.1 * o):
         bad.append((i, r.sid, str(r.date.date()), r.code, r.price, f"open={o}"))
+
+# 买入腿被 OCR 读成 "0.00% -> 0.00%"（多为重影粘连）→ 用原文箭头右侧第一个非零百分数恢复
+fixed00 = []
+_zz = df[(df.wf.fillna(-1) == 0) & (df.wt.fillna(-1) == 0)]
+for i, r in _zz.iterrows():
+    m = re.search(r"->\s*(\d+(?:\.\d+)?)\s*%", str(r.raw))
+    if m:
+        v = float(m.group(1))
+        if 0 < v <= 100:
+            df.at[i, "wt"] = v
+            fixed00.append((r.sid, str(r.date.date()), r.name, v))
+print("fixed_zero0", len(fixed00), fixed00)
 
 # 少量 OCR 把 "100.00% -> 0.00%" 读成 "100.00% -> 100.00%"（与同日的买入腿矛盾）→ 纠正为卖出
 fixed_w = []
