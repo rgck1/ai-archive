@@ -30,6 +30,9 @@ MAP = {
  "h44":"9a00703d656f711a139a5153a533d8a1.jpg","h45":"2e366d1ff2647763fdbfcb11d54d23f5.jpg",
  "d47":"10759f0bad6fe687e5e76de4a96a7d24.png",
  "h48":"cf3a8051222f5f3139645fb090507d4b.jpg","h49":"3cc6406ccfb62c7634774b8e5aed65f9.jpg",
+ "d50":"c4ae571ceaa7712f469eb1bdecf1fc8f.png","h51":"d08e4ffb440d4b75acd4021a661f0a49.jpg",
+ "h52":"661212f30b8236d82cc4e072494b2bff.jpg","h53":"1d1d678a73b895154df17c53cd291ed5.jpg",
+ "d54":"e2c50786f0aadd61564225c6bc6338ae.png","h55":"7652d0c8e9a39972e3f3169558baf35b.jpg",
 }
 tags = sys.argv[1].split(",") if len(sys.argv) > 1 else list(MAP)
 ocr = RapidOCR()
