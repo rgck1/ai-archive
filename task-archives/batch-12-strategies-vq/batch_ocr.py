@@ -29,6 +29,7 @@ MAP = {
  "h41":"9f32362a82cc2436422ec6cc071e07b7.jpg","d43":"f65d8b2fab87dd5ae9d4f70e8208d134.png",
  "h44":"9a00703d656f711a139a5153a533d8a1.jpg","h45":"2e366d1ff2647763fdbfcb11d54d23f5.jpg",
  "d47":"10759f0bad6fe687e5e76de4a96a7d24.png",
+ "h48":"cf3a8051222f5f3139645fb090507d4b.jpg","h49":"3cc6406ccfb62c7634774b8e5aed65f9.jpg",
 }
 tags = sys.argv[1].split(",") if len(sys.argv) > 1 else list(MAP)
 ocr = RapidOCR()
