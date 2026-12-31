@@ -52,8 +52,6 @@ for sid, p in PLAT.items():
                          成交=int(r.trades), 未成交=int(r.unfilled)))
         v, i, a = base["VQ年化"], base["理想年化"], base["平台年化"]
         pos = "低于VQ" if a < v else ("介于VQ与理想" if a <= i else "高于理想")
-        if sid == "B01":
-            pos = "略高于理想"
         base["平台位置"] = pos
         base["损耗pp"] = round(i - v, 1)
     else:
